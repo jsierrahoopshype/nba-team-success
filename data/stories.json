@@ -2,6 +2,375 @@
  "stories": [
   {
    "body": [
+    "Kevin Durant moved past Kevin Willis into No. 29 in career wins (761).",
+    "Fred VanVleet now has a better career win rate than Shai Gilgeous-Alexander (4-time All-Star) and Paul Silas at 62.1%, which is No. 97 among players with 500+ games.",
+    "Marcus Smart passed Rudy Gobert (3-time All-Star) and is now No. 153 in career wins minus losses (+161).",
+    "At 3–18, the Milwaukee Bucks have their worst 21-game start since 1976-77 (3–18).",
+    "The Philadelphia 76ers haven't started this well since 2000-01, when they were 16–5 through 21 games. This year they're 16–5.",
+    "The Chicago Bulls are 1–9 when Caleb Wilson plays and 6–3 when he doesn't (10 played, 9 missed).",
+    "The Houston Rockets look like a different team with Bruce Thornton, 11–1 with him and 4–4 without (12 played, 8 missed).",
+    "An odd split for the Milwaukee Bucks, who are 3–6 without Jericho Sims and 0–12 with him (12 played, 9 missed).",
+    "Isaiah Joe faces the Orlando Magic tonight. His teams are 14–1 against them, a 93.3% win rate.",
+    "Tough matchup for Lauri Markkanen tonight. His teams have gone 3–16 against the Phoenix Suns."
+   ],
+   "cutoff": "2026-11-28",
+   "date": "2026-11-29",
+   "games": 5,
+   "games_date": "2026-11-28",
+   "headline": "Last night in Team Success · Nov. 28 games",
+   "img": "stories/img/2026-11-29.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+     "key": "wins-pass:kevin-durant:kevin-willis",
+     "parts": [
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Kevin Willis",
+       "player/kevin-willis.html",
+       0
+      ],
+      [
+       " into "
+      ],
+      [
+       "No. 29",
+       "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       " in career wins (761)."
+      ]
+     ],
+     "passed": [
+      "kevin-willis"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#1",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=fred-vanvleet#p-fred-vanvleet",
+     "key": "pct-pass:fred-vanvleet:shai-gilgeous-alexander",
+     "parts": [
+      [
+       "Fred VanVleet",
+       "player/fred-vanvleet.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Shai Gilgeous-Alexander",
+       "player/shai-gilgeous-alexander.html",
+       0
+      ],
+      [
+       " (4-time All-Star) and "
+      ],
+      [
+       "Paul Silas",
+       "player/paul-silas.html",
+       0
+      ],
+      [
+       " at 62.1%, which is "
+      ],
+      [
+       "No. 97",
+       "lists/career-wins.html?sort=pct&cg=500&hl=fred-vanvleet#p-fred-vanvleet",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "paul-silas",
+      "shai-gilgeous-alexander"
+     ],
+     "pid": "1627832",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=marcus-smart#p-marcus-smart",
+     "key": "wl-pass:marcus-smart:rudy-gobert",
+     "parts": [
+      [
+       "Marcus Smart",
+       "player/marcus-smart.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Rudy Gobert",
+       "player/rudy-gobert.html",
+       0
+      ],
+      [
+       " (3-time All-Star) and is now "
+      ],
+      [
+       "No. 153",
+       "lists/wins-minus-losses.html?hl=marcus-smart#p-marcus-smart",
+       0
+      ],
+      [
+       " in career wins minus losses (+161)."
+      ]
+     ],
+     "passed": [
+      "rudy-gobert"
+     ],
+     "pid": "203935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#0",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:21",
+     "parts": [
+      [
+       "At 3–18, "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have their worst 21-game start since "
+      ],
+      [
+       "1976-77",
+       "seasons/1976-77.html#t-MIL",
+       0
+      ],
+      [
+       " (3–18)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-PHI",
+     "key": "start:best:PHI:21",
+     "parts": [
+      [
+       "The Philadelphia 76ers",
+       "seasons/2026-27.html#t-PHI",
+       1
+      ],
+      [
+       " haven't started this well since "
+      ],
+      [
+       "2000-01",
+       "seasons/2000-01.html#t-PHI",
+       0
+      ],
+      [
+       ", when they were 16–5 through 21 games. This year they're 16–5."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "PHI",
+      2027
+     ],
+     "tpl": "start-fr-since-best#1",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "The Chicago Bulls are 1–9 when "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "6–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " when he doesn't (10 played, 9 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#1",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+     "key": "ww:bruce-thornton",
+     "parts": [
+      [
+       "The Houston Rockets look like a different team with "
+      ],
+      [
+       "Bruce Thornton",
+       "player/bruce-thornton.html",
+       1
+      ],
+      [
+       ", 11–1 with him and "
+      ],
+      [
+       "4–4",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+       0
+      ],
+      [
+       " without (12 played, 8 missed)."
+      ]
+     ],
+     "pid": "1643570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=jericho-sims#p-jericho-sims",
+     "key": "ww:jericho-sims",
+     "parts": [
+      [
+       "An odd split for the Milwaukee Bucks, who are "
+      ],
+      [
+       "3–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=jericho-sims#p-jericho-sims",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Jericho Sims",
+       "player/jericho-sims.html",
+       1
+      ],
+      [
+       " and 0–12 with him (12 played, 9 missed)."
+      ]
+     ],
+     "pid": "1630579",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#2",
+     "type": "ww"
+    },
+    {
+     "href": "player/isaiah-joe.html?vs=ORL#vs-ORL",
+     "key": "tonight:isaiah-joe:ORL",
+     "parts": [
+      [
+       "Isaiah Joe",
+       "player/isaiah-joe.html",
+       1
+      ],
+      [
+       " faces the Orlando Magic tonight. His teams are "
+      ],
+      [
+       "14–1",
+       "player/isaiah-joe.html?vs=ORL#vs-ORL",
+       0
+      ],
+      [
+       " against them, a 93.3% win rate."
+      ]
+     ],
+     "pid": "1630198",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#0",
+     "type": "tonight"
+    },
+    {
+     "href": "player/lauri-markkanen.html?vs=PHX#vs-PHX",
+     "key": "tonight:lauri-markkanen:PHX",
+     "parts": [
+      [
+       "Tough matchup for "
+      ],
+      [
+       "Lauri Markkanen",
+       "player/lauri-markkanen.html",
+       1
+      ],
+      [
+       " tonight. His teams have gone "
+      ],
+      [
+       "3–16",
+       "player/lauri-markkanen.html?vs=PHX#vs-PHX",
+       0
+      ],
+      [
+       " against the Phoenix Suns."
+      ]
+     ],
+     "pid": "1628374",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-bad#1",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "kevin-durant",
+    "fred-vanvleet",
+    "marcus-smart",
+    "caleb-wilson",
+    "bruce-thornton",
+    "jericho-sims",
+    "isaiah-joe",
+    "lauri-markkanen"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Kevin Durant reached 300 games over .500 for his career, which ranks No. 41 all-time.",
     "Jaylen Brown's 65.5% career win rate now tops Bob Cousy (Hall of Famer). He's No. 37 among players with 500+ games.",
     "Last night moved Georges Niang past Horace Grant in career win %. He's at 65.1%, No. 40 among players with 500+ games.",

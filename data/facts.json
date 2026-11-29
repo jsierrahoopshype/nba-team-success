@@ -1,119 +1,135 @@
 {
- "against": "2026-11-26|2026-11-25",
- "cutoff": "2026-11-25",
+ "against": "2026-11-29|2026-11-28",
+ "cutoff": "2026-11-28",
  "date": "2026-11-29",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:17|Team=The Atlanta Hawks/n=17/rec=11–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 11–6",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:18|Team=The Sacramento Kings/k=79/n=18/rec=2–16/team=the Sacramento Kings",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "Through 18 games, "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " haven't started this well since "
-    ],
-    [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
-     0
-    ],
-    [
-     ", when they were also 11–6 through 17 games. This year they're 11–6."
+     " are 2–16, worse than any start in their 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "ATL",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-best#1",
+   "tpl": "start-fr-ever-worst#5",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MEM",
-   "key": "start:best:MEM:19|Team=The Memphis Grizzlies/n=19/rec=14–5/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=15–4",
+   "href": "seasons/2026-27.html#t-UTA",
+   "key": "start:worst:UTA:20|Team=The Utah Jazz/n=20/rec=3–17/team=the Utah Jazz/then=the 1979-80 Utah Jazz/then_rec=2–18",
    "parts": [
     [
-     "The Memphis Grizzlies",
-     "seasons/2026-27.html#t-MEM",
+     "The Utah Jazz",
+     "seasons/2026-27.html#t-UTA",
      1
     ],
     [
-     " are 14–5 through 19 games. You have to go back to "
+     " sit at 3–17, a start they haven't seen through 20 games since "
     ],
     [
-     "the 2014-15 Memphis Grizzlies",
-     "seasons/2014-15.html#t-MEM",
+     "the 1979-80 Utah Jazz",
+     "seasons/1979-80.html#t-UTA",
      0
     ],
     [
-     " (15–4) to find a start this good."
+     " (2–18)."
     ]
    ],
    "pid": null,
    "team": [
-    "MEM",
+    "UTA",
     2027
    ],
-   "tpl": "start-fr-since-best#3",
+   "tpl": "start-fr-since-worst#7",
    "type": "start"
   },
   {
-   "href": "player/pascal-siakam.html?vs=CHI#vs-CHI",
-   "key": "matchup:pascal-siakam:CHI|Opp=The Chicago Bulls/P=Pascal Siakam/a=a/opp=the Chicago Bulls/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
    "parts": [
     [
-     "Pascal Siakam",
-     "player/pascal-siakam.html",
+     "The Minnesota Timberwolves are 10–0 in the games "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
      1
     ],
     [
-     " has owned the Chicago Bulls, going "
+     " has played this season."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#0",
+   "type": "split"
+  },
+  {
+   "href": "player/jusuf-nurkic.html?vs=PHX#vs-PHX",
+   "key": "matchup:jusuf-nurkic:PHX|Opp=The Phoenix Suns/P=Jusuf Nurkic/a=a/opp=the Phoenix Suns/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
+   "parts": [
+    [
+     "Tonight "
     ],
     [
-     "20–8",
-     "player/pascal-siakam.html?vs=CHI#vs-CHI",
+     "Jusuf Nurkic",
+     "player/jusuf-nurkic.html",
+     1
+    ],
+    [
+     " sees the Phoenix Suns again. His teams have won 73.9% of those games ("
+    ],
+    [
+     "17–6",
+     "player/jusuf-nurkic.html?vs=PHX#vs-PHX",
+     0
+    ],
+    [
+     ")."
+    ]
+   ],
+   "pid": "203994",
+   "team": null,
+   "tpl": "tonight-good#5",
+   "type": "matchup"
+  },
+  {
+   "href": "player/rudy-gobert.html?vs=SAC#vs-SAC",
+   "key": "matchup:rudy-gobert:SAC|Opp=The Sacramento Kings/P=Rudy Gobert/a=a/opp=the Sacramento Kings/pct=72.1%/rec=31–12/tries=only 31 times in 43 tries/won=31 of 43",
+   "parts": [
+    [
+     "Rudy Gobert",
+     "player/rudy-gobert.html",
+     1
+    ],
+    [
+     " has owned the Sacramento Kings, going "
+    ],
+    [
+     "31–12",
+     "player/rudy-gobert.html?vs=SAC#vs-SAC",
      0
     ],
     [
      " in his career. They meet again tonight."
     ]
    ],
-   "pid": "1627783",
+   "pid": "203497",
    "team": null,
    "tpl": "tonight-good#2",
-   "type": "matchup"
-  },
-  {
-   "href": "player/goga-bitadze.html?vs=WAS#vs-WAS",
-   "key": "matchup:goga-bitadze:WAS|Opp=The Washington Wizards/P=Goga Bitadze/a=a/opp=the Washington Wizards/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
-   "parts": [
-    [
-     "Good sign for "
-    ],
-    [
-     "Goga Bitadze",
-     "player/goga-bitadze.html",
-     1
-    ],
-    [
-     " tonight. His teams are "
-    ],
-    [
-     "15–6",
-     "player/goga-bitadze.html?vs=WAS#vs-WAS",
-     0
-    ],
-    [
-     " against the Washington Wizards."
-    ]
-   ],
-   "pid": "1629048",
-   "team": null,
-   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
@@ -140,35 +156,6 @@
    "pid": "1627826",
    "team": null,
    "tpl": "career-winning#3",
-   "type": "streak"
-  },
-  {
-   "href": "player/lauri-markkanen.html#cap-seasons",
-   "key": "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
-   "parts": [
-    [
-     "It's been "
-    ],
-    [
-     "9 seasons",
-     "player/lauri-markkanen.html#cap-seasons",
-     0
-    ],
-    [
-     " since "
-    ],
-    [
-     "Lauri Markkanen",
-     "player/lauri-markkanen.html",
-     1
-    ],
-    [
-     " played for a playoff team (2017-18 to 2025-26). That's the longest active drought."
-    ]
-   ],
-   "pid": "1628374",
-   "team": null,
-   "tpl": "career-drought#2",
    "type": "streak"
   },
   {
@@ -207,7 +194,7 @@
   },
   {
    "href": "player/derrick-white.html#mates",
-   "key": "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=313/rec=229–84 (73.2%)/tag=No. 5 among current teammates with 200+ games",
+   "key": "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=314/rec=229–85 (72.9%)/tag=No. 5 among current teammates with 200+ games",
    "parts": [
     [
      "Derrick White",
@@ -223,10 +210,10 @@
      1
     ],
     [
-     " have played 313 games together and gone "
+     " have played 314 games together and gone "
     ],
     [
-     "229–84 (73.2%)",
+     "229–85 (72.9%)",
      "player/derrick-white.html#mates",
      0
     ],
@@ -332,14 +319,14 @@
    "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%"
   ],
   "2026-11-29": [
-   "start:best:ATL:17|Team=The Atlanta Hawks/n=17/rec=11–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 11–6",
-   "start:best:MEM:19|Team=The Memphis Grizzlies/n=19/rec=14–5/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=15–4",
-   "matchup:pascal-siakam:CHI|Opp=The Chicago Bulls/P=Pascal Siakam/a=a/opp=the Chicago Bulls/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
-   "matchup:goga-bitadze:WAS|Opp=The Washington Wizards/P=Goga Bitadze/a=a/opp=the Washington Wizards/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "start:worst:SAC:18|Team=The Sacramento Kings/k=79/n=18/rec=2–16/team=the Sacramento Kings",
+   "start:worst:UTA:20|Team=The Utah Jazz/n=20/rec=3–17/team=the Utah Jazz/then=the 1979-80 Utah Jazz/then_rec=2–18",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
+   "matchup:jusuf-nurkic:PHX|Opp=The Phoenix Suns/P=Jusuf Nurkic/a=a/opp=the Phoenix Suns/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
+   "matchup:rudy-gobert:SAC|Opp=The Sacramento Kings/P=Rudy Gobert/a=a/opp=the Sacramento Kings/pct=72.1%/rec=31–12/tries=only 31 times in 43 tries/won=31 of 43",
    "streak:winning:ivica-zubac|P=Ivica Zubac/n=7 seasons/span=2019-20 to 2025-26/tag=No. 9 among active players",
-   "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
    "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=26.1/o=18–30/op=37.5%/t=68–39/tag=the No. 6 drop for an active player/tp=63.6%",
-   "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=313/rec=229–84 (73.2%)/tag=No. 5 among current teammates with 200+ games"
+   "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=314/rec=229–85 (72.9%)/tag=No. 5 among current teammates with 200+ games"
   ]
  }
 }
