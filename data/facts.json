@@ -1,114 +1,130 @@
 {
  "against": "2026-11-29|2026-11-28",
  "cutoff": "2026-11-28",
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:18|Team=The Sacramento Kings/k=79/n=18/rec=2–16/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:18|Team=The LA Clippers/n=18/rec=4–14/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=3–15",
    "parts": [
     [
      "Through 18 games, "
     ],
     [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "the LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " are 2–16, worse than any start in their 79 seasons."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#5",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-UTA",
-   "key": "start:worst:UTA:20|Team=The Utah Jazz/n=20/rec=3–17/team=the Utah Jazz/then=the 1979-80 Utah Jazz/then_rec=2–18",
-   "parts": [
-    [
-     "The Utah Jazz",
-     "seasons/2026-27.html#t-UTA",
-     1
+     " are 4–14. The last time they started this poorly was "
     ],
     [
-     " sit at 3–17, a start they haven't seen through 20 games since "
-    ],
-    [
-     "the 1979-80 Utah Jazz",
-     "seasons/1979-80.html#t-UTA",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     " (2–18)."
+     " (3–15)."
     ]
    ],
    "pid": null,
    "team": [
-    "UTA",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#7",
+   "tpl": "start-fr-since-worst#5",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:18|Team=The Atlanta Hawks/n=18/rec=12–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 12–6",
    "parts": [
     [
-     "The Minnesota Timberwolves are 10–0 in the games "
+     "At 12–6, "
     ],
     [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "the Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " has played this season."
+     " have their best 18-game start since "
+    ],
+    [
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
+     0
+    ],
+    [
+     " (also 12–6)."
     ]
    ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#0",
-   "type": "split"
+   "pid": null,
+   "team": [
+    "ATL",
+    2027
+   ],
+   "tpl": "start-fr-since-best#2",
+   "type": "start"
   },
   {
-   "href": "player/jusuf-nurkic.html?vs=PHX#vs-PHX",
-   "key": "matchup:jusuf-nurkic:PHX|Opp=The Phoenix Suns/P=Jusuf Nurkic/a=a/opp=the Phoenix Suns/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
+   "href": "player/kevin-huerter.html?vs=ORL#vs-ORL",
+   "key": "matchup:kevin-huerter:ORL|Opp=The Orlando Magic/P=Kevin Huerter/a=a/opp=the Orlando Magic/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
    "parts": [
     [
      "Tonight "
     ],
     [
-     "Jusuf Nurkic",
-     "player/jusuf-nurkic.html",
+     "Kevin Huerter",
+     "player/kevin-huerter.html",
      1
     ],
     [
-     " sees the Phoenix Suns again. His teams have won 73.9% of those games ("
+     " sees the Orlando Magic again. His teams have won 71.4% of those games ("
     ],
     [
-     "17–6",
-     "player/jusuf-nurkic.html?vs=PHX#vs-PHX",
+     "15–6",
+     "player/kevin-huerter.html?vs=ORL#vs-ORL",
      0
     ],
     [
      ")."
     ]
    ],
-   "pid": "203994",
+   "pid": "1628989",
    "team": null,
    "tpl": "tonight-good#5",
    "type": "matchup"
   },
   {
-   "href": "player/rudy-gobert.html?vs=SAC#vs-SAC",
-   "key": "matchup:rudy-gobert:SAC|Opp=The Sacramento Kings/P=Rudy Gobert/a=a/opp=the Sacramento Kings/pct=72.1%/rec=31–12/tries=only 31 times in 43 tries/won=31 of 43",
+   "href": "player/brook-lopez.html?vs=GSW#vs-GSW",
+   "key": "matchup:brook-lopez:GSW|Opp=The Golden State Warriors/P=Brook Lopez/a=a/opp=the Golden State Warriors/pct=31.2%/rec=10–22/tries=only 10 times in 32 tries/won=10 of 32",
+   "parts": [
+    [
+     "Brook Lopez",
+     "player/brook-lopez.html",
+     1
+    ],
+    [
+     " faces the Golden State Warriors tonight. He's been on the winning side "
+    ],
+    [
+     "only 10 times in 32 tries",
+     "player/brook-lopez.html?vs=GSW#vs-GSW",
+     0
+    ],
+    [
+     "."
+    ]
+   ],
+   "pid": "201572",
+   "team": null,
+   "tpl": "tonight-bad#6",
+   "type": "matchup"
+  },
+  {
+   "href": "player/rudy-gobert.html#cap-seasons",
+   "key": "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
    "parts": [
     [
      "Rudy Gobert",
@@ -116,85 +132,59 @@
      1
     ],
     [
-     " has owned the Sacramento Kings, going "
+     "'s run of winning seasons is up to "
     ],
     [
-     "31–12",
-     "player/rudy-gobert.html?vs=SAC#vs-SAC",
+     "10 seasons",
+     "player/rudy-gobert.html#cap-seasons",
      0
     ],
     [
-     " in his career. They meet again tonight."
+     " (2016-17 to 2025-26), No. 2 among active players."
     ]
    ],
    "pid": "203497",
    "team": null,
-   "tpl": "tonight-good#2",
-   "type": "matchup"
-  },
-  {
-   "href": "player/ivica-zubac.html#cap-seasons",
-   "key": "streak:winning:ivica-zubac|P=Ivica Zubac/n=7 seasons/span=2019-20 to 2025-26/tag=No. 9 among active players",
-   "parts": [
-    [
-     "Ivica Zubac",
-     "player/ivica-zubac.html",
-     1
-    ],
-    [
-     " hasn't played for a losing team in his last "
-    ],
-    [
-     "7 seasons",
-     "player/ivica-zubac.html#cap-seasons",
-     0
-    ],
-    [
-     " (2019-20 to 2025-26), No. 9 among active players."
-    ]
-   ],
-   "pid": "1627826",
-   "team": null,
-   "tpl": "career-winning#3",
+   "tpl": "career-winning#5",
    "type": "streak"
   },
   {
-   "href": "lists/teammate-swings.html#as-gui-santos--stephen-curry",
-   "key": "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=26.1/o=18–30/op=37.5%/t=68–39/tag=the No. 6 drop for an active player/tp=63.6%",
+   "href": "lists/teammate-swings.html#as-tyrese-maxey--joel-embiid",
+   "key": "mates:drop:tyrese-maxey:joel-embiid|P=Tyrese Maxey/Q=Joel Embiid/gap=24.9/o=59–76/op=43.7%/t=175–80/tag=the No. 7 drop for an active player/tp=68.6%",
    "parts": [
     [
-     "Gui Santos",
-     "player/gui-santos.html",
+     "Tyrese Maxey",
+     "player/tyrese-maxey.html",
      1
     ],
     [
-     "' record with "
+     " wins a lot more with "
     ],
     [
-     "Stephen Curry",
-     "player/stephen-curry.html",
+     "Joel Embiid",
+     "player/joel-embiid.html",
      0
     ],
     [
-     " is 68–39. Without him it's 18–30, a 26.1-point difference and "
+     " around. His teams are 175–80 with him and 59–76 without, a 24.9-point drop, "
     ],
     [
-     "the No. 6 drop for an active player",
-     "lists/teammate-swings.html#as-gui-santos--stephen-curry",
+     "the No. 7 drop for an active player",
+     "lists/teammate-swings.html#as-tyrese-maxey--joel-embiid",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1630611",
+   "pid": "1630178",
    "team": null,
-   "tpl": "mates-drop#6",
+   "tpl": "mates-drop#1",
    "type": "mates"
   },
   {
    "href": "player/derrick-white.html#mates",
-   "key": "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=314/rec=229–85 (72.9%)/tag=No. 5 among current teammates with 200+ games",
+   "key": "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=324/rec=236–88 (72.8%)/tag=No. 6 among current teammates with 200+ games",
    "parts": [
     [
      "Derrick White",
@@ -205,26 +195,50 @@
      " and "
     ],
     [
-     "Payton Pritchard",
-     "player/payton-pritchard.html",
+     "Sam Hauser",
+     "player/sam-hauser.html",
      1
     ],
     [
-     " have played 314 games together and gone "
+     " make a winning pair, "
     ],
     [
-     "229–85 (72.9%)",
+     "236–88 (72.8%)",
      "player/derrick-white.html#mates",
      0
     ],
     [
-     ", No. 5 among current teammates with 200+ games."
+     " in 324 games together, No. 6 among current teammates with 200+ games."
     ]
    ],
    "pid": "1628401",
    "team": null,
-   "tpl": "mates-together#0",
+   "tpl": "mates-together#4",
    "type": "mates"
+  },
+  {
+   "href": "seasons/2005-06.html#t-DET",
+   "key": "onthisday:2006:DET|AP=A/ap=a/final=64–18/pace=64/rec=11–2/season=2005-06/team=Detroit Pistons",
+   "parts": [
+    [
+     "Looking back to 2005-06, the "
+    ],
+    [
+     "Detroit Pistons",
+     "seasons/2005-06.html#t-DET",
+     1
+    ],
+    [
+     " were 11–2 on this date. They finished 64–18, a 64-win pace over 82 games."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "DET",
+    2006
+   ],
+   "tpl": "archive-pace#6",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -327,6 +341,16 @@
    "streak:winning:ivica-zubac|P=Ivica Zubac/n=7 seasons/span=2019-20 to 2025-26/tag=No. 9 among active players",
    "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=26.1/o=18–30/op=37.5%/t=68–39/tag=the No. 6 drop for an active player/tp=63.6%",
    "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=314/rec=229–85 (72.9%)/tag=No. 5 among current teammates with 200+ games"
+  ],
+  "2026-11-30": [
+   "start:worst:LAC:18|Team=The LA Clippers/n=18/rec=4–14/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=3–15",
+   "start:best:ATL:18|Team=The Atlanta Hawks/n=18/rec=12–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 12–6",
+   "matchup:kevin-huerter:ORL|Opp=The Orlando Magic/P=Kevin Huerter/a=a/opp=the Orlando Magic/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "matchup:brook-lopez:GSW|Opp=The Golden State Warriors/P=Brook Lopez/a=a/opp=the Golden State Warriors/pct=31.2%/rec=10–22/tries=only 10 times in 32 tries/won=10 of 32",
+   "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "mates:drop:tyrese-maxey:joel-embiid|P=Tyrese Maxey/Q=Joel Embiid/gap=24.9/o=59–76/op=43.7%/t=175–80/tag=the No. 7 drop for an active player/tp=68.6%",
+   "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=324/rec=236–88 (72.8%)/tag=No. 6 among current teammates with 200+ games",
+   "onthisday:2006:DET|AP=A/ap=a/final=64–18/pace=64/rec=11–2/season=2005-06/team=Detroit Pistons"
   ]
  }
 }
