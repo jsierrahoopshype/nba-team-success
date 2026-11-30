@@ -51,7 +51,9 @@ def test_stored_sentences_say_no():
         for it in st.get("items", []):
             if it["type"].endswith("-pass"):
                 txt = "".join(p[0] for p in it["parts"])
-                assert re.search(r"No\. [\d,]+ (in career|among)", txt), txt
+                # "No. 128" anywhere in the sentence ("No. 40 in career ...", "... at No. 70."), never "T-128"
+                assert re.search(r"No\. [\d,]+", txt), txt
+                assert not re.search(r"\bT-\d", txt), txt
                 assert not re.search(r"#\d", txt), txt
 
 

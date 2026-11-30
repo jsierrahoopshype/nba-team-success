@@ -83,10 +83,12 @@ def test_list_pass_names_a_notable_player():
             o = _notable(other)
             if o[0] or o[2] or o[1] >= 3 or _board_rank(it["href"], other) <= 100:
                 assert o <= best, (it["key"], other)
+        # "Last night" names every player passed (no "and N others" since Nov 24)
         txt = "".join(p[0] for p in it["parts"])
-        n = len(it.get("passed", [])) - 1
-        if n > 0:
-            assert f" and {n} other" in txt
+        names = {v["slug"]: v["name"] for v in json.loads(read("data/player_ids.json")).values()}
+        for other in it.get("passed", []):
+            assert names[other] in txt, (it["key"], other)
+        assert " other" not in txt, (it["key"], txt)
 
 
 def test_list_passes_are_notable():
