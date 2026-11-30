@@ -1,0 +1,141 @@
+# (c) 2026 HoopsMatic. All rights reserved.
+# Team Success late-data warning, hm-ts-7f3a91c2-stale. Every 2 hours, scripts/stale_check.py compares
+# data/current.json's "through" date with the public schedule CSV (the one daily_story.py reads).
+#   LATE  -> one GitHub issue labeled "stale-data" (GitHub emails the repo owner). Never a second issue
+#            or a repeat comment while one is open, so one email per incident.
+#   OK    -> an open "stale-data" issue gets one "Caught up" comment and is closed.
+#   ERROR -> logged only. An issue is opened only when every run for 12+ hours (3 or more in a row)
+#            ended in ERROR, read from this workflow's own run history (the "Record ERROR" step).
+# Read-only on the code; GITHUB_TOKEN only (issues: write, actions: read for the run history).
+# Never touches nightly.yml / watch-and-update.yml or the data. No secrets; the NBA's CDN is never called.
+name: Late-data check
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the issue it would post; touch no issues"
+        type: boolean
+        default: false
+      pretend_through:
+        description: "Test only: pretend the site is through this date (YYYY-MM-DD). Forces a dry run."
+        required: false
+        default: ""
+      pretend_now:
+        description: "Test only: pretend it is this UTC time (YYYY-MM-DDTHH:MM:SSZ). Forces a dry run."
+        required: false
+        default: ""
+permissions:
+  contents: read
+  issues: write
+  actions: read
+concurrency:
+  group: stale-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check
+        id: check
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          PRETEND_THROUGH: ${{ inputs.pretend_through }}
+          PRETEND_NOW: ${{ inputs.pretend_now }}
+        run: |
+          args=()
+          dry=no
+          if [ "$DRY_RUN" = "true" ]; then dry=yes; fi
+          if [ -n "$PRETEND_THROUGH" ]; then
+            if ! printf '%s' "$PRETEND_THROUGH" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'; then
+              echo "::error::pretend_through must look like 2026-11-25"; exit 1; fi
+            args+=(--through "$PRETEND_THROUGH"); dry=yes
+          fi
+          if [ -n "$PRETEND_NOW" ]; then
+            if ! printf '%s' "$PRETEND_NOW" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?Z$'; then
+              echo "::error::pretend_now must look like 2026-11-29T03:00:00Z"; exit 1; fi
+            args+=(--now "$PRETEND_NOW"); dry=yes
+          fi
+          python scripts/stale_check.py "${args[@]}" --json-out "$RUNNER_TEMP/stale.json"
+          state=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["state"])' "$RUNNER_TEMP/stale.json")
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+          echo "dry=$dry" >> "$GITHUB_OUTPUT"
+          if [ "$dry" = "yes" ]; then echo "DRY RUN: no issue will be touched"; fi
+
+      # Marker read by later runs (actions/runs/{id}/jobs) to count ERROR runs in a row. Keep the name.
+      - name: Record ERROR
+        if: steps.check.outputs.state == 'ERROR'
+        run: echo "This run ended in ERROR"
+
+      - name: Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          STATE: ${{ steps.check.outputs.state }}
+          DRY: ${{ steps.check.outputs.dry }}
+        run: |
+          f="$RUNNER_TEMP/stale.json"
+          title=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["title"])' "$f")
+          # the POST payload is built as JSON by Python, never by pasting text into a shell command
+          python -c 'import json,sys;d=json.load(open(sys.argv[1]));json.dump({"title":d["title"],"body":d["body"],"labels":["stale-data"]},open(sys.argv[2],"w"))' "$f" "$RUNNER_TEMP/issue.json"
+
+          if [ "$DRY" = "yes" ]; then
+            open=""
+          else
+            gh api "repos/$REPO/labels/stale-data" --silent 2>/dev/null || \
+              gh api -X POST "repos/$REPO/labels" -f name=stale-data -f color=d93f0b \
+                -f description="Team Success data is late (opened by the late-data check)" --silent
+            open=$(gh api "repos/$REPO/issues?state=open&labels=stale-data&per_page=100" \
+              --jq '.[] | select(.pull_request == null) | .number')
+          fi
+
+          want_issue=no
+          if [ "$STATE" = "LATE" ]; then
+            want_issue=yes
+          elif [ "$STATE" = "ERROR" ]; then
+            # ERROR runs in a row, newest first, from this workflow's completed runs (this run counts as 1)
+            streak=1; oldest=$(date +%s)
+            rows=$(gh api "repos/$REPO/actions/workflows/stale-check.yml/runs?status=completed&per_page=30" \
+              --jq '.workflow_runs[] | "\(.id) \(.created_at)"' || true)
+            while read -r id created; do
+              [ -n "$id" ] || continue
+              [ "$id" != "$RUN_ID" ] || continue
+              marked=$(gh api "repos/$REPO/actions/runs/$id/jobs" \
+                --jq '[.jobs[].steps[]? | select(.name == "Record ERROR" and .conclusion == "success")] | length' || echo 0)
+              [ "${marked:-0}" -gt 0 ] || break
+              streak=$((streak + 1)); oldest=$(date -d "$created" +%s)
+            done <<< "$rows"
+            hours=$(( ($(date +%s) - oldest) / 3600 ))
+            echo "ERROR runs in a row: $streak, over $hours hours"
+            if [ "$streak" -ge 3 ] && [ "$hours" -ge 12 ]; then want_issue=yes; fi
+          fi
+
+          if [ "$want_issue" = "yes" ]; then
+            if [ -n "$open" ]; then
+              echo "A stale-data issue is already open (#$(echo $open | tr ' ' ',')): nothing posted."
+            elif [ "$DRY" = "yes" ]; then
+              echo "WOULD OPEN ISSUE"; echo "Title: $title"; echo "Body:"
+              python -c 'import json,sys;print(json.load(open(sys.argv[1]))["body"])' "$RUNNER_TEMP/issue.json"
+            else
+              gh api -X POST "repos/$REPO/issues" --input "$RUNNER_TEMP/issue.json" --jq '"Opened issue #\(.number)"'
+            fi
+          elif [ "$STATE" = "OK" ]; then
+            for n in $open; do
+              gh api -X POST "repos/$REPO/issues/$n/comments" -f body="$title" --silent
+              gh api -X PATCH "repos/$REPO/issues/$n" -f state=closed --silent
+              echo "Closed issue #$n: $title"
+            done
+            if [ "$DRY" = "yes" ]; then echo "Dry run: would comment \"$title\" and close any open stale-data issue."; fi
+            [ -n "$open" ] || echo "No open stale-data issue."
+          else
+            echo "ERROR logged; no issue yet."
+          fi

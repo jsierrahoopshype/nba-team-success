@@ -52,6 +52,18 @@ two current-season boards, the active players' pages, A-Z, search and the sitema
 only when something changed. `data/sitemap_lastmod.json` keeps each page's content hash, so a
 `<lastmod>` date moves only when that page's content changes.
 
+## Late-data warning
+
+`.github/workflows/stale-check.yml` runs `scripts/stale_check.py` every 2 hours. It compares the site's
+"games through" date with the public schedule CSV and opens one GitHub issue labeled `stale-data`
+(GitHub emails the repo owner) when a game night is still missing at 21:00 UTC the day after (22:00
+Madrid); nights with no games never count. The issue says which nights are missing and whose side is
+late: Ramiro's files have not changed (nothing to fix, the site updates within ~10 minutes of his
+files), our pipeline missed his update (links to both workflows' runs), or his files could not be read.
+No repeat comments while it is open; once the games are live it gets one "Caught up" comment and closes.
+A failing check (schedule CSV down) only opens an issue after 12+ hours of failed runs in a row. Test
+by hand: Actions > Late-data check > Run workflow with dry_run, pretend_through and pretend_now.
+
 ## When a season ends
 
 Add the season to `data/team_standings.csv`, bump `LAST_COMPLETE` and `CURRENT_SEASON` in
