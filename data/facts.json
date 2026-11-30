@@ -1,126 +1,173 @@
 {
- "against": "2026-11-29|2026-11-28",
- "cutoff": "2026-11-28",
+ "against": "2026-11-30|2026-11-29",
+ "cutoff": "2026-11-29",
  "date": "2026-11-30",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:18|Team=The LA Clippers/n=18/rec=4–14/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=3–15",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:21|Team=The Milwaukee Bucks/n=21/rec=3–18/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=also 3–18",
    "parts": [
     [
-     "Through 18 games, "
-    ],
-    [
-     "the LA Clippers",
-     "seasons/2026-27.html#t-LAC",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " are 4–14. The last time they started this poorly was "
+     " are off to a 3–18 start, the franchise's worst through 21 games since "
     ],
     [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
+     "the 1976-77 Milwaukee Bucks",
+     "seasons/1976-77.html#t-MIL",
      0
     ],
     [
-     " (3–15)."
+     " (also 3–18)."
     ]
    ],
    "pid": null,
    "team": [
-    "LAC",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-since-worst#5",
+   "tpl": "start-fr-since-worst#4",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:18|Team=The Atlanta Hawks/n=18/rec=12–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 12–6",
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
    "parts": [
     [
-     "At 12–6, "
+     "It's been a while since "
     ],
     [
-     "the Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "the Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
      1
     ],
     [
-     " have their best 18-game start since "
+     " looked this good. They're 16–5 through 21 games, their best start since "
     ],
     [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
+     "the 2000-01 Philadelphia 76ers",
+     "seasons/2000-01.html#t-PHI",
      0
     ],
     [
-     " (also 12–6)."
+     " (also 16–5)."
     ]
    ],
    "pid": null,
    "team": [
-    "ATL",
+    "PHI",
     2027
    ],
-   "tpl": "start-fr-since-best#2",
+   "tpl": "start-fr-since-best#6",
    "type": "start"
   },
   {
-   "href": "player/kevin-huerter.html?vs=ORL#vs-ORL",
-   "key": "matchup:kevin-huerter:ORL|Opp=The Orlando Magic/P=Kevin Huerter/a=a/opp=the Orlando Magic/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "Tonight "
+     "The Milwaukee Bucks are winless in "
     ],
     [
-     "Kevin Huerter",
-     "player/kevin-huerter.html",
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " sees the Orlando Magic again. His teams have won 71.4% of those games ("
+     "' 12 games this season (0–12)."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#5",
+   "type": "split"
+  },
+  {
+   "href": "player/anthony-davis.html?vs=CHA#vs-CHA",
+   "key": "matchup:anthony-davis:CHA|Opp=The Charlotte Hornets/P=Anthony Davis/a=an/opp=the Charlotte Hornets/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "parts": [
+    [
+     "History favors "
     ],
     [
-     "15–6",
-     "player/kevin-huerter.html?vs=ORL#vs-ORL",
+     "Anthony Davis",
+     "player/anthony-davis.html",
+     1
+    ],
+    [
+     " tonight against the Charlotte Hornets, with his teams at "
+    ],
+    [
+     "16–4",
+     "player/anthony-davis.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     ")."
+     " in the regular season."
     ]
    ],
-   "pid": "1628989",
+   "pid": "203076",
    "team": null,
-   "tpl": "tonight-good#5",
+   "tpl": "tonight-good#6",
    "type": "matchup"
   },
   {
-   "href": "player/brook-lopez.html?vs=GSW#vs-GSW",
-   "key": "matchup:brook-lopez:GSW|Opp=The Golden State Warriors/P=Brook Lopez/a=a/opp=the Golden State Warriors/pct=31.2%/rec=10–22/tries=only 10 times in 32 tries/won=10 of 32",
+   "href": "player/royce-o-neale.html?vs=WAS#vs-WAS",
+   "key": "matchup:royce-o-neale:WAS|Opp=The Washington Wizards/P=Royce O'Neale/a=a/opp=the Washington Wizards/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
    "parts": [
     [
-     "Brook Lopez",
-     "player/brook-lopez.html",
+     "Good sign for "
+    ],
+    [
+     "Royce O'Neale",
+     "player/royce-o-neale.html",
      1
     ],
     [
-     " faces the Golden State Warriors tonight. He's been on the winning side "
+     " tonight. His teams are "
     ],
     [
-     "only 10 times in 32 tries",
-     "player/brook-lopez.html?vs=GSW#vs-GSW",
+     "17–5",
+     "player/royce-o-neale.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     "."
+     " against the Washington Wizards."
     ]
    ],
-   "pid": "201572",
+   "pid": "1626220",
    "team": null,
-   "tpl": "tonight-bad#6",
+   "tpl": "tonight-good#3",
    "type": "matchup"
+  },
+  {
+   "href": "player/lauri-markkanen.html#cap-seasons",
+   "key": "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
+   "parts": [
+    [
+     "Lauri Markkanen",
+     "player/lauri-markkanen.html",
+     1
+    ],
+    [
+     "'s teams have missed the playoffs in each of his last "
+    ],
+    [
+     "9 seasons",
+     "player/lauri-markkanen.html#cap-seasons",
+     0
+    ],
+    [
+     " (2017-18 to 2025-26), the longest active drought."
+    ]
+   ],
+   "pid": "1628374",
+   "team": null,
+   "tpl": "career-drought#3",
+   "type": "streak"
   },
   {
    "href": "player/rudy-gobert.html#cap-seasons",
@@ -181,64 +228,6 @@
    "team": null,
    "tpl": "mates-drop#1",
    "type": "mates"
-  },
-  {
-   "href": "player/derrick-white.html#mates",
-   "key": "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=324/rec=236–88 (72.8%)/tag=No. 6 among current teammates with 200+ games",
-   "parts": [
-    [
-     "Derrick White",
-     "player/derrick-white.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " make a winning pair, "
-    ],
-    [
-     "236–88 (72.8%)",
-     "player/derrick-white.html#mates",
-     0
-    ],
-    [
-     " in 324 games together, No. 6 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628401",
-   "team": null,
-   "tpl": "mates-together#4",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/2005-06.html#t-DET",
-   "key": "onthisday:2006:DET|AP=A/ap=a/final=64–18/pace=64/rec=11–2/season=2005-06/team=Detroit Pistons",
-   "parts": [
-    [
-     "Looking back to 2005-06, the "
-    ],
-    [
-     "Detroit Pistons",
-     "seasons/2005-06.html#t-DET",
-     1
-    ],
-    [
-     " were 11–2 on this date. They finished 64–18, a 64-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "DET",
-    2006
-   ],
-   "tpl": "archive-pace#6",
-   "type": "onthisday"
   }
  ],
  "history": {
@@ -343,14 +332,14 @@
    "mates:together:derrick-white:payton-pritchard|P=Derrick White/Q=Payton Pritchard/n=314/rec=229–85 (72.9%)/tag=No. 5 among current teammates with 200+ games"
   ],
   "2026-11-30": [
-   "start:worst:LAC:18|Team=The LA Clippers/n=18/rec=4–14/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=3–15",
-   "start:best:ATL:18|Team=The Atlanta Hawks/n=18/rec=12–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 12–6",
-   "matchup:kevin-huerter:ORL|Opp=The Orlando Magic/P=Kevin Huerter/a=a/opp=the Orlando Magic/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
-   "matchup:brook-lopez:GSW|Opp=The Golden State Warriors/P=Brook Lopez/a=a/opp=the Golden State Warriors/pct=31.2%/rec=10–22/tries=only 10 times in 32 tries/won=10 of 32",
+   "start:worst:MIL:21|Team=The Milwaukee Bucks/n=21/rec=3–18/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=also 3–18",
+   "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "matchup:anthony-davis:CHA|Opp=The Charlotte Hornets/P=Anthony Davis/a=an/opp=the Charlotte Hornets/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "matchup:royce-o-neale:WAS|Opp=The Washington Wizards/P=Royce O'Neale/a=a/opp=the Washington Wizards/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
    "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
-   "mates:drop:tyrese-maxey:joel-embiid|P=Tyrese Maxey/Q=Joel Embiid/gap=24.9/o=59–76/op=43.7%/t=175–80/tag=the No. 7 drop for an active player/tp=68.6%",
-   "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=324/rec=236–88 (72.8%)/tag=No. 6 among current teammates with 200+ games",
-   "onthisday:2006:DET|AP=A/ap=a/final=64–18/pace=64/rec=11–2/season=2005-06/team=Detroit Pistons"
+   "mates:drop:tyrese-maxey:joel-embiid|P=Tyrese Maxey/Q=Joel Embiid/gap=24.9/o=59–76/op=43.7%/t=175–80/tag=the No. 7 drop for an active player/tp=68.6%"
   ]
  }
 }

@@ -2,6 +2,431 @@
  "stories": [
   {
    "body": [
+    "Georges Niang is up to No. 40 in career win % among players with 500+ games at 65.1%, after passing Horace Grant and James Jones.",
+    "Last night moved Draymond Green past John Havlicek (Hall of Famer) and Josh Howard in career win %. He's at 64.9%, No. 44 among players with 500+ games.",
+    "At +234, Klay Thompson now ranks ahead of Jason Kidd (Hall of Famer) and Jeff Hornacek in career wins minus losses, at No. 70.",
+    "Giannis Antetokounmpo's teams are now +127 with him playing, which moves him past Hal Greer (Hall of Famer), Hot Rod Williams, David Benoit and DeJuan Blair to No. 238 all-time.",
+    "The Sacramento Kings have never been here before. They're 2–17 through 19 games, their worst start in 79 seasons.",
+    "Through 19 games, the LA Clippers are 4–15. The last time they started this poorly was 2010-11 (4–15).",
+    "At 13–6, the Atlanta Hawks have their best 19-game start since 2014-15 (13–6).",
+    "The Minnesota Timberwolves have gone 10–0 in the 10 games Cody Williams has played and 5–6 in the 11 he's missed.",
+    "An odd split for the Golden State Warriors, who are 7–1 without Malevy Leons and 4–8 with him (12 played, 8 missed).",
+    "Without Chris Cenac Jr., the Boston Celtics are 8–2. With him, 4–6 (10 played, 10 missed)."
+   ],
+   "cutoff": "2026-11-29",
+   "date": "2026-11-30",
+   "games": 10,
+   "games_date": "2026-11-29",
+   "headline": "Last night in Team Success · Nov. 29 games",
+   "img": "stories/img/2026-11-30.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+     "key": "pct-pass:georges-niang:horace-grant",
+     "parts": [
+      [
+       "Georges Niang",
+       "player/georges-niang.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 40",
+       "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+       0
+      ],
+      [
+       " in career win % among players with 500+ games at 65.1%, after passing "
+      ],
+      [
+       "Horace Grant",
+       "player/horace-grant.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "James Jones",
+       "player/james-jones.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "horace-grant",
+      "james-jones"
+     ],
+     "pid": "1627777",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#5",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=draymond-green#p-draymond-green",
+     "key": "pct-pass:draymond-green:john-havlicek",
+     "parts": [
+      [
+       "Last night moved "
+      ],
+      [
+       "Draymond Green",
+       "player/draymond-green.html",
+       1
+      ],
+      [
+       " past "
+      ],
+      [
+       "John Havlicek",
+       "player/john-havlicek.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Josh Howard",
+       "player/josh-howard.html",
+       0
+      ],
+      [
+       " in career win %. He's at 64.9%, "
+      ],
+      [
+       "No. 44",
+       "lists/career-wins.html?sort=pct&cg=500&hl=draymond-green#p-draymond-green",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "josh-howard",
+      "john-havlicek"
+     ],
+     "pid": "203110",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#6",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=klay-thompson#p-klay-thompson",
+     "key": "wl-pass:klay-thompson:jason-kidd",
+     "parts": [
+      [
+       "At +234, "
+      ],
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       " now ranks ahead of "
+      ],
+      [
+       "Jason Kidd",
+       "player/jason-kidd.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Jeff Hornacek",
+       "player/jeff-hornacek.html",
+       0
+      ],
+      [
+       " in career wins minus losses, at "
+      ],
+      [
+       "No. 70",
+       "lists/wins-minus-losses.html?hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "jason-kidd",
+      "jeff-hornacek"
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#4",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=giannis-antetokounmpo#p-giannis-antetokounmpo",
+     "key": "wl-pass:giannis-antetokounmpo:hal-greer",
+     "parts": [
+      [
+       "Giannis Antetokounmpo",
+       "player/giannis-antetokounmpo.html",
+       1
+      ],
+      [
+       "'s teams are now +127 with him playing, which moves him past "
+      ],
+      [
+       "Hal Greer",
+       "player/hal-greer.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Hot Rod Williams",
+       "player/hot-rod-williams.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "David Benoit",
+       "player/david-benoit.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "DeJuan Blair",
+       "player/dejuan-blair.html",
+       0
+      ],
+      [
+       " to "
+      ],
+      [
+       "No. 238",
+       "lists/wins-minus-losses.html?hl=giannis-antetokounmpo#p-giannis-antetokounmpo",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "hal-greer",
+      "hot-rod-williams",
+      "david-benoit",
+      "dejuan-blair"
+     ],
+     "pid": "203507",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#2",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:19",
+     "parts": [
+      [
+       "The Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " have never been here before. They're 2–17 through 19 games, their worst start in 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#6",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:19",
+     "parts": [
+      [
+       "Through 19 games, "
+      ],
+      [
+       "the LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are 4–15. The last time they started this poorly was "
+      ],
+      [
+       "2010-11",
+       "seasons/2010-11.html#t-LAC",
+       0
+      ],
+      [
+       " (4–15)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#5",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:19",
+     "parts": [
+      [
+       "At 13–6, "
+      ],
+      [
+       "the Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " have their best 19-game start since "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-ATL",
+       0
+      ],
+      [
+       " (13–6)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#2",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves have gone 10–0 in the 10 games "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " has played and "
+      ],
+      [
+       "5–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " in the 11 he's missed."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#4",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=malevy-leons#p-malevy-leons",
+     "key": "ww:malevy-leons",
+     "parts": [
+      [
+       "An odd split for the Golden State Warriors, who are "
+      ],
+      [
+       "7–1",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=malevy-leons#p-malevy-leons",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Malevy Leons",
+       "player/malevy-leons.html",
+       1
+      ],
+      [
+       " and 4–8 with him (12 played, 8 missed)."
+      ]
+     ],
+     "pid": "1642502",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#2",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       ", the Boston Celtics are "
+      ],
+      [
+       "8–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       ". With him, 4–6 (10 played, 10 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "georges-niang",
+    "draymond-green",
+    "klay-thompson",
+    "giannis-antetokounmpo",
+    "cody-williams",
+    "malevy-leons",
+    "chris-cenac-jr"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Kevin Durant moved past Kevin Willis into No. 29 in career wins (761).",
     "Fred VanVleet now has a better career win rate than Shai Gilgeous-Alexander (4-time All-Star) and Paul Silas at 62.1%, which is No. 97 among players with 500+ games.",
     "Marcus Smart passed Rudy Gobert (3-time All-Star) and is now No. 153 in career wins minus losses (+161).",
