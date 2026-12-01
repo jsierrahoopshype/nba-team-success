@@ -49,7 +49,7 @@ def test_long_sentence_nowhere():
     assert out == ""
     for rel in ("compare/karl-malone--michael-jordan.html", "assets/compare.js"):
         t = read(rel)
-        assert "Lower is better for finish and help. With vs without isn't counted. Team results, not who was better." in t
+        assert "Lower is better for finish and help. With vs without: the bigger gap between with him and without him leads. Team results, not who was better." in t
 
 
 def _rows(data, board, q):
@@ -70,7 +70,7 @@ def test_scoreboard_links_resolve(data):
         t = read(rel)
         sb = t[t.index('<table class="sbt"'):t.index("</table>", t.index('<table class="sbt"'))]
         links = [unescape(h) for h in re.findall(r'<a class="cl" href="([^"]+)"', sb)]
-        assert len(links) == 8 * 3, rel
+        assert len(links) == 10 * 3, rel      # ten categories, each with its two values
         for h in links:
             u = urlsplit(h)
             path = os.path.normpath(os.path.join(ROOT, "compare", u.path))

@@ -32,7 +32,7 @@
   if (!box) return;
   var up = box.getAttribute("data-up"), A = null;
   var OG = "https://hoopsmatic.com/og/team-success/";
-  var SB_NOTE = "Lower is better for finish and help. With vs without isn't counted. Team results, not who was better.";
+  var SB_NOTE = "Lower is better for finish and help. With vs without: the bigger gap between with him and without him leads. Team results, not who was better.";
   var board = null, names = null;
   var SCOPE_LIVE = box.getAttribute("data-scope-live") || "", SCOPE_DONE = box.getAttribute("data-scope-done") || "";
   function getJSON(u) { return fetch(u, { credentials: "same-origin" }).then(function (r) { return r.json(); }); }
@@ -112,6 +112,8 @@
     "Playoff trips": ["playoff-trips", "", function () { return true; }],
     "Deepest run": ["deepest-run", "", function () { return true; }],
     "Average finish": ["average-finish", "", function (c) { return c.seasons >= 5; }],
+    "Playoff wins": ["playoff-wins", "", function (c) { return ((c.pw || 0) + (c.pl || 0)) > 0; }],
+    "Playoff win %": ["playoff-wins", "sort=ppct", function (c) { return ((c.pw || 0) + (c.pl || 0)) >= 50; }],
     "With vs without": ["gap-career", "", function (c) { return c.w + c.l >= 200 && (c.gm || 0) >= 50; }]
   };
   function sbHrefs(lab, ca, cb) {
@@ -135,15 +137,31 @@
     });
     sec.appendChild(head);
     function rec(c) { var f = document.createDocumentFragment(); f.appendChild(document.createTextNode(wl(c.w, c.l))); f.appendChild(el("small", pct1(c.pct))); return f; }
+    // build_site.py scoreboard(): the same cells, values and lead rule
+    function rk(c, key) { var r = (c.rk || {})[key]; return r ? el("small", "No. " + r[0].toLocaleString("en-US") + " of " + r[1].toLocaleString("en-US")) : null; }
+    function withRk(text, c, key) { var f = document.createDocumentFragment(); f.appendChild(document.createTextNode(text)); var r = rk(c, key); if (r) f.appendChild(r); return f; }
+    function ppctCell(c) {
+      if (c.ppct === null || c.ppct === undefined) return "N/A";
+      var f = document.createDocumentFragment(); f.appendChild(document.createTextNode(pct1(c.ppct))); f.appendChild(el("small", wl(c.pw, c.pl)));
+      var r = rk(c, "playoff-win-pct"); if (r) f.appendChild(r); return f;
+    }
+    function wwCell(c) {
+      if (c.gap === null || c.gap === undefined || !c.gm) return "N/A";
+      var f = document.createDocumentFragment(); f.appendChild(document.createTextNode(pct1(c.pct) + " with him")); f.appendChild(el("small", pct1(c.ow / c.gm) + " without")); return f;
+    }
+    function gapV(c) { return (c.gap === null || c.gap === undefined || !c.gm) ? null : parseFloat(fix1(100 * c.gap)); }
+    function p3(c) { return (c.ppct === null || c.ppct === undefined) ? null : Math.round(c.ppct * 1000) / 1000; }
     // [label, how, value A, value B, text A, text B, lower leads (null = shown, never a lead)]
     var cats = [
       ["Career record", "win % in his games, " + SCOPE_LIVE, Math.round((ca.pct || 0) * 1000) / 1000, Math.round((cb.pct || 0) * 1000) / 1000, rec(ca), rec(cb), false],
       ["W " + MINUS + " L", SCOPE_LIVE, ca.wl, cb.wl, signed(ca.wl), signed(cb.wl), false],
-      ["Titles", SCOPE_DONE, ca.titles, cb.titles, String(ca.titles), String(cb.titles), false],
-      ["Playoff trips", "", ca.trips, cb.trips, String(ca.trips), String(cb.trips), false],
+      ["Titles", SCOPE_DONE, ca.titles, cb.titles, withRk(String(ca.titles), ca, "titles"), withRk(String(cb.titles), cb, "titles"), false],
+      ["Playoff trips", "", ca.trips, cb.trips, withRk(String(ca.trips), ca, "playoff-trips"), withRk(String(cb.trips), cb, "playoff-trips"), false],
+      ["Playoff wins", "in the playoff games he played, " + SCOPE_DONE, ca.pw || 0, cb.pw || 0, withRk((ca.pw || 0).toLocaleString("en-US"), ca, "playoff-wins"), withRk((cb.pw || 0).toLocaleString("en-US"), cb, "playoff-wins"), false],
+      ["Playoff win %", "in the playoff games he played, " + SCOPE_DONE, p3(ca), p3(cb), ppctCell(ca), ppctCell(cb), false],
       ["Deepest run", "", ca.deep, cb.deep, ca.deepLabel, cb.deepLabel, false],
       ["Average finish", "adjusted for league size, lower leads, " + SCOPE_DONE, r1(ca.adj30), r1(cb.adj30), fix1(ca.adj30) + " of 30", fix1(cb.adj30) + " of 30", true],
-      ["With vs without", "win-rate gap in points, not a lead category, " + SCOPE_LIVE, null, null, pp(ca.gap), pp(cb.gap), null],
+      ["With vs without", "win % with him and without him, the bigger gap leads, " + SCOPE_LIVE, gapV(ca), gapV(cb), wwCell(ca), wwCell(cb), false],
       ["Help per season", "teammates' honors, less help leads, " + SCOPE_DONE, r1(ca.help), r1(cb.help), hfmt(ca.help), hfmt(cb.help), true]
     ];
     var tbl = el("table", undefined, "sbt"), thead = el("thead"), hr = el("tr");

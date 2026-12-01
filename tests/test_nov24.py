@@ -127,9 +127,9 @@ def test_playoff_and_combined_boards():
     sec = h[h.index('<h2 id="leaderboards">'):]
     sec = sec[:sec.index("</section>")]
     heads = re.findall(r'<div class="boxhead">([^<]+?) <a href="([^"]+)">', sec)
-    assert len(heads) == 12
-    assert [x[0] for x in heads[-3:]] == ["Most playoff wins", "Playoff W − L", "Regular season + playoffs win %"]
-    assert heads[-2][1] == "lists/playoff-wins.html?sort=pwl"
+    assert len(heads) == 13
+    assert [x[0] for x in heads[-4:]] == ["Most playoff wins", "Playoff W − L", "Playoff win %", "Regular season + playoffs win %"]
+    assert heads[-3][1] == "lists/playoff-wins.html?sort=pwl" and heads[-2][1] == "lists/playoff-wins.html?sort=ppct"
 
 
 # ---- teammate help: same season only ---------------------------------------------------------
