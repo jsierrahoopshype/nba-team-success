@@ -8,6 +8,7 @@
 #   3. again: re-dispatch this workflow with GITHUB_TOKEN (allowed to start workflow_dispatch runs),
 #      so one watcher is always waiting. After 3 failed updates in a row (the new data still did not land)
 #      it stops and the nightly schedule stays as the fallback.
+#   4. late-check: the late-data warning (stale-check.yml via workflow_call), once per watcher run.
 # One watcher at a time (concurrency, never cancelled). No secrets, no personal tokens; the repo is
 # public, so Actions minutes are free (about 24 runner-hours a day, almost all of it sleeping).
 name: Watch and update
@@ -110,3 +111,15 @@ jobs:
           gh api -X POST "repos/$REPO/actions/workflows/watch-and-update.yml/dispatches" \
             -f ref=main -f "inputs[failures]=$failures"
           echo "next watcher dispatched (failures=$failures)"
+
+  # The late-data warning (stale-check.yml: same script, same issue open/close rules), after the next
+  # watcher is dispatched. GitHub's cron does not fire reliably in this repo, so the watcher chain runs it
+  # too; stale-check.yml's own schedule stays as a fallback. Runs even if "again" stopped the chain.
+  late-check:
+    needs: again
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+    uses: ./.github/workflows/stale-check.yml
