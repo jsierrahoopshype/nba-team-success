@@ -1,68 +1,89 @@
 {
- "against": "2026-11-30|2026-11-29",
- "cutoff": "2026-11-29",
+ "against": "2026-12-01|2026-11-30",
+ "cutoff": "2026-11-30",
  "date": "2026-12-01",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MEM",
-   "key": "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:19|Team=The LA Clippers/n=19/rec=4–15/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 4–15",
    "parts": [
     [
-     "At 15–6, "
-    ],
-    [
-     "the Memphis Grizzlies",
-     "seasons/2026-27.html#t-MEM",
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " have their best 21-game start since "
+     " haven't started this badly since "
     ],
     [
-     "the 2014-15 Memphis Grizzlies",
-     "seasons/2014-15.html#t-MEM",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     " (17–4)."
+     ", when they were also 4–15 through 19 games. This year they're 4–15."
     ]
    ],
    "pid": null,
    "team": [
-    "MEM",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-since-best#2",
+   "tpl": "start-fr-since-worst#1",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:20|Team=The Portland Trail Blazers/n=20/rec=14–6/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=16–4",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:19|Team=The Atlanta Hawks/n=19/rec=13–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 13–6",
    "parts": [
     [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
+     "It's been a while since "
+    ],
+    [
+     "the Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " keep rolling at 14–6, their best mark after 20 games since "
+     " looked this good. They're 13–6 through 19 games, their best start since "
     ],
     [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
      0
     ],
     [
-     " (16–4)."
+     " (also 13–6)."
     ]
    ],
    "pid": null,
    "team": [
-    "POR",
+    "ATL",
     2027
    ],
-   "tpl": "start-fr-since-best#7",
+   "tpl": "start-fr-since-best#6",
    "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "When "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " plays, the Minnesota Timberwolves win. They're 10–0 with him this season."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#4",
+   "type": "split"
   },
   {
    "href": "player/norman-powell.html?vs=NYK#vs-NYK",
@@ -91,27 +112,27 @@
    "type": "matchup"
   },
   {
-   "href": "player/stephen-curry.html?vs=UTA#vs-UTA",
-   "key": "matchup:stephen-curry:UTA|Opp=The Utah Jazz/P=Stephen Curry/a=a/opp=the Utah Jazz/pct=72.1%/rec=31–12/tries=only 31 times in 43 tries/won=31 of 43",
+   "href": "player/klay-thompson.html?vs=ATL#vs-ATL",
+   "key": "matchup:klay-thompson:ATL|Opp=The Atlanta Hawks/P=Klay Thompson/a=a/opp=the Atlanta Hawks/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
    "parts": [
     [
-     "Stephen Curry",
-     "player/stephen-curry.html",
+     "Klay Thompson",
+     "player/klay-thompson.html",
      1
     ],
     [
      "'s teams are "
     ],
     [
-     "31–12",
-     "player/stephen-curry.html?vs=UTA#vs-UTA",
+     "16–6",
+     "player/klay-thompson.html?vs=ATL#vs-ATL",
      0
     ],
     [
-     " against the Utah Jazz, who they play tonight."
+     " against the Atlanta Hawks, who they play tonight."
     ]
    ],
-   "pid": "201939",
+   "pid": "202691",
    "team": null,
    "tpl": "tonight-good#1",
    "type": "matchup"
@@ -181,7 +202,7 @@
   },
   {
    "href": "player/derrick-white.html#mates",
-   "key": "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=325/rec=236–89 (72.6%)/tag=No. 6 among current teammates with 200+ games",
+   "key": "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=326/rec=237–89 (72.7%)/tag=No. 6 among current teammates with 200+ games",
    "parts": [
     [
      "Derrick White",
@@ -200,42 +221,18 @@
      " keep winning together. They're "
     ],
     [
-     "236–89 (72.6%)",
+     "237–89 (72.7%)",
      "player/derrick-white.html#mates",
      0
     ],
     [
-     " in 325 games, No. 6 among current teammates with 200+ games."
+     " in 326 games, No. 6 among current teammates with 200+ games."
     ]
    ],
    "pid": "1628401",
    "team": null,
    "tpl": "mates-together#1",
    "type": "mates"
-  },
-  {
-   "href": "seasons/2008-09.html#t-CLE",
-   "key": "onthisday:2009:CLE|AP=A/ap=a/final=66–16/pace=66/rec=14–3/season=2008-09/team=Cleveland Cavaliers",
-   "parts": [
-    [
-     "The "
-    ],
-    [
-     "Cleveland Cavaliers",
-     "seasons/2008-09.html#t-CLE",
-     1
-    ],
-    [
-     " were 14–3 on this date in 2008-09 and finished 66–16, a 66-win pace."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "CLE",
-    2009
-   ],
-   "tpl": "archive-pace#5",
-   "type": "onthisday"
   }
  ],
  "history": {
@@ -350,14 +347,14 @@
    "mates:drop:tyrese-maxey:joel-embiid|P=Tyrese Maxey/Q=Joel Embiid/gap=24.9/o=59–76/op=43.7%/t=175–80/tag=the No. 7 drop for an active player/tp=68.6%"
   ],
   "2026-12-01": [
-   "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
-   "start:best:POR:20|Team=The Portland Trail Blazers/n=20/rec=14–6/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=16–4",
+   "start:worst:LAC:19|Team=The LA Clippers/n=19/rec=4–15/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 4–15",
+   "start:best:ATL:19|Team=The Atlanta Hawks/n=19/rec=13–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 13–6",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
    "matchup:norman-powell:NYK|Opp=The New York Knicks/P=Norman Powell/a=a/opp=the New York Knicks/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
-   "matchup:stephen-curry:UTA|Opp=The Utah Jazz/P=Stephen Curry/a=a/opp=the Utah Jazz/pct=72.1%/rec=31–12/tries=only 31 times in 43 tries/won=31 of 43",
+   "matchup:klay-thompson:ATL|Opp=The Atlanta Hawks/P=Klay Thompson/a=a/opp=the Atlanta Hawks/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
    "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
    "mates:drop:darius-garland:evan-mobley|P=Darius Garland/Q=Evan Mobley/gap=23.1/o=17–24/op=41.5%/t=164–90/tag=the No. 8 drop for an active player/tp=64.6%",
-   "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=325/rec=236–89 (72.6%)/tag=No. 6 among current teammates with 200+ games",
-   "onthisday:2009:CLE|AP=A/ap=a/final=66–16/pace=66/rec=14–3/season=2008-09/team=Cleveland Cavaliers"
+   "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=326/rec=237–89 (72.7%)/tag=No. 6 among current teammates with 200+ games"
   ]
  }
 }
