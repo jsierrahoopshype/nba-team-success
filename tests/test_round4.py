@@ -87,7 +87,7 @@ def test_player_page_compare_block():
 
 def test_scoreboard_text_is_two_short_lines():
     t = read("compare/karl-malone--michael-jordan.html")
-    assert "Lower is better for finish and help. With vs without isn't counted. Team results, not who was better." in t
+    assert "Lower is better for finish and help. With vs without: the bigger gap between with him and without him leads. Team results, not who was better." in t
     assert 'href="../comparison-rules.html#how-this-works">How this works</a>' in t
     assert "the smaller number is tinted" not in t and "not a measure of who was better" not in t
     assert "Share this page's link" not in t

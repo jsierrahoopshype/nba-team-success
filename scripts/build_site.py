@@ -233,6 +233,14 @@ class Site:
             self.board_default[key] = (ranked, sort, mins)
             self.ranks[key] = {m["pid"]: (r, tied) for r, tied, m in ranked}
             self.rank_n[key] = len(ranked)
+        # playoff win %: the playoff-wins board's own win % view (its 50+ playoff games minimum)
+        for key, board, flt in EXTRA_RANKS:
+            ranked, sort, mins = B.compute(self.board_data, board, flt)
+            self.board_default[key] = (ranked, sort, mins)
+            self.ranks[key] = {m["pid"]: (r, tied) for r, tied, m in ranked}
+            self.rank_n[key] = len(ranked)
+        # each board's order (pid -> index), for the rank ladders in assets/pg/<slug>.json
+        self.board_pos = {k: {m["pid"]: i for i, (r, t, m) in enumerate(v[0])} for k, v in self.board_default.items()}
         self.lead_rules = {}
         self.opp_take = {}
         pool = sorted((a["help"], pid) for pid, a in self.help["avg"].items() if a["g"] >= 300)
@@ -692,11 +700,17 @@ LINEUP_HEADS = [th("Season", sort="descending"), th("Team", "text"), th("On/off 
 
 
 # --- career cards -------------------------------------------------------------------------------
+# rank views that are another sort of an existing board: key -> (board, filter)
+EXTRA_RANKS = [("playoff-win-pct", "playoff-wins", {"sort": "ppct"})]
+RANK_HREF = {"playoff-win-pct": ("playoff-wins", "sort=ppct&amp;")}
+
+
 def rank_txt(s, board, pid):
     r = s.ranks[board].get(pid)
     n = s.rank_n[board]
     if not r:
-        need = {"average-finish": "5+ seasons", "gap-career": "200+ games played and 50+ missed"}.get(board, "")
+        need = {"average-finish": "5+ seasons", "gap-career": "200+ games played and 50+ missed",
+                "playoff-win-pct": "50+ playoff games", "playoff-wins": "a playoff game"}.get(board, "")
         return f'<span class="rk">Not ranked{(": needs " + need) if need else ""}</span>'
     return f'<span class="rk">{B.rank_label(*r)} of {n:,} · {B.scope_label(board)}</span>'
 
@@ -710,7 +724,8 @@ def summary_cards(s, pid, up):
     adj = s.adj_avg(pid)
 
     def href(board):
-        return f"{up}lists/{board}.html?hl={e(slug)}#p-{e(slug)}"
+        b, q = RANK_HREF.get(board, (board, ""))
+        return f"{up}lists/{b}.html?{q}hl={e(slug)}#p-{e(slug)}"
 
     deep = sm["deepest"]
     if deep:
@@ -739,6 +754,15 @@ def summary_cards(s, pid, up):
          f'with him · without. {pts_txt(gap)} · {thru}'),
     ]
 
+    # playoff record in the playoff games he played (the playoff-wins board's numbers)
+    po = playoff_metrics(s, pid)
+    if po:
+        pw_sub = f"{wl(po['pw'], po['pl'])} · {po['pgp']:,} playoff games · {B.SCOPE_DONE}"
+        playoff = [("playoff-wins", "Playoff wins", f"{po['pw']:,}", pw_sub),
+                   ("playoff-win-pct", "Playoff win %", pct1(po["ppct"]), pw_sub)]
+    else:
+        playoff = [("playoff-wins", "Playoff wins", "0", f"no playoff games · {B.SCOPE_DONE}"),
+                   ("playoff-win-pct", "Playoff win %", "N/A", f"no playoff games · {B.SCOPE_DONE}")]
     # cards that need a finished season stay through 2025-26; players with games this season get one
     # line with his teams' record in his games so far, so the card does not look stale
     so_far = ""
@@ -754,7 +778,8 @@ def summary_cards(s, pid, up):
                 f'<span class="big{" mono" if any(ch.isdigit() for ch in big) else ""}">{e(big)}</span>'
                 f'<span class="sub">{sub}</span>{so_far if board in done_cards else ""}{rank_txt(s, board, pid)}</a>')
     return ('<div class="cards hero3">' + "".join(card(c, "hc") for c in hero) + "</div>"
-            + '<div class="cards small5">' + "".join(card(c, "") for c in small) + "</div>")
+            + '<div class="cards small5">' + "".join(card(c, "") for c in small) + "</div>"
+            + '<div class="cards small2">' + "".join(card(c, "") for c in playoff) + "</div>")
 
 
 # --- lead, chart, latest seasons ------------------------------------------------------------------
@@ -1510,6 +1535,7 @@ def player_games_json(s, pid):
            # [same-season help, (unused, was help from the season before), partial]: compare.js reads [0] and [2]
            "h": {str(r["sy"]): [r["help"], None, r["partial"]] for r in career_rows(s, pid)},
            "sum": compare_summary(s, pid),
+           "lad": ladders(s, pid),
            # "With and without his teammates": [slug, together W, L, without him W, L, [[team, first, last], ...]]
            "tm": mate_rows_json(s, pid, TM.top_teammates(mates(s).get(pid, {})))}
     return f"assets/pg/{s.ids[pid]['slug']}.json", json.dumps(doc, separators=(",", ":"))
@@ -1741,8 +1767,55 @@ def download_link(href, filename):
     return f'<a class="more-btn dl" href="{e(href)}" download="{e(filename)}">Download image</a>'
 
 
+def playoff_metrics(s, pid):
+    """His playoff record as the playoff-wins board counts it (None: no playoff games)."""
+    i = s.board_pos["playoff-wins"].get(pid)
+    return None if i is None else s.board_default["playoff-wins"][0][i][2]
+
+
+def rank_pair(s, key, pid):
+    """[rank, players ranked] on a board's default view (the card's "No. 3 of 5,160"), or None."""
+    r = s.ranks[key].get(pid)
+    return [r[0], s.rank_n[key]] if r else None
+
+
+# the rank ladders: the boards whose rank a video headline shows, and each row's value as the board prints it
+LADDERS = {
+    "career-wins": lambda m: f"{m['w']:,}",
+    "gap-career": lambda m: f"{pct1(m['pct'])} with · {pct1((m['ow'] / m['gm']) if m['gm'] else None)} without",
+    "no-allstar-teammate": lambda m: f"{m['w']:,}",
+    "titles": lambda m: str(m["titles"]),
+    "playoff-trips": lambda m: str(m["trips"]),
+    "playoff-wins": lambda m: f"{m['pw']:,}",
+    "playoff-win-pct": lambda m: pct1(m["ppct"]),
+}
+
+
+def ladders(s, pid):
+    """{board: {"r": rank, "n": players ranked, "rows": [[rank, name, slug, headshot or "", value], ...]}}:
+    the 5 rows around him in the board's own order (2 above, him, 2 below; the first 5 when he is
+    No. 1 or 2, the last 5 near the bottom)."""
+    out = {}
+    for key, val in LADDERS.items():
+        i = s.board_pos[key].get(pid)
+        if i is None:
+            continue
+        ranked = s.board_default[key][0]
+        lo = max(0, min(i - 2, len(ranked) - 5))
+        rows = []
+        for r, tied, m in ranked[lo:lo + 5]:
+            v = s.ids.get(m["pid"], {})
+            hs = v.get("hs") or ""
+            if hs and not os.path.exists(os.path.join(ROOT, "assets", "hs", hs)):
+                hs = ""
+            rows.append([r, v.get("name") or m["name"], v.get("slug") or "", hs, val(m)])
+        out[key] = {"r": ranked[i][0], "n": len(ranked), "rows": rows}
+    return out
+
+
 def compare_summary(s, pid):
     sm = A.summary(s.d, pid)
+    po = playoff_metrics(s, pid)
     a = s.help["avg"].get(pid, {})
     rows = career_rows(s, pid)
     deep = max((A.PO_DEPTH[r["po"]] for r in rows), default=0)
@@ -1752,7 +1825,11 @@ def compare_summary(s, pid):
             "avg": sm["rnk"], "adj30": round(eq30(s.adj_avg(pid)), 4), "titles": sm["titles"], "trips": sm["trips"],
             "seasons": sm["seasons"], "deep": deep, "deepLabel": A.PO_LABEL[deep_po] if deep else "Missed playoffs",
             "gap": round(sm["gap"], 4) if sm["gap"] is not None else None, "gm": sm["ow"] + sm["ol"],
-            "help": a.get("help"),
+            "help": a.get("help"), "ow": sm["ow"], "ol": sm["ol"],
+            "pw": po["pw"] if po else 0, "pl": po["pl"] if po else 0,
+            "ppct": round(po["ppct"], 6) if po else None,
+            # "No. 3 of 5,160" on each board's default view (the player page's cards)
+            "rk": {k: rank_pair(s, k, pid) for k in ("titles", "playoff-trips", "playoff-wins", "playoff-win-pct")},
             "span": season_label(min(r["sy"] for r in rows)) + " to " + season_label(max(r["sy"] for r in rows))}
 
 
@@ -1771,6 +1848,8 @@ SB_LINKS = {"Career record": ("career-wins", "sort=pct", lambda c: c["w"] + c["l
             "Playoff trips": ("playoff-trips", "", lambda c: True),
             "Deepest run": ("deepest-run", "", lambda c: True),
             "Average finish": ("average-finish", "", lambda c: c["seasons"] >= 5),
+            "Playoff wins": ("playoff-wins", "", lambda c: (c.get("pw", 0) + c.get("pl", 0)) > 0),
+            "Playoff win %": ("playoff-wins", "sort=ppct", lambda c: (c.get("pw", 0) + c.get("pl", 0)) >= 50),
             "With vs without": ("gap-career", "", lambda c: c["w"] + c["l"] >= 200 and c.get("gm", 0) >= 50),
             "Help per season": None}
 
@@ -1797,20 +1876,39 @@ def scoreboard(s, a, b, ca, cb, up):
     Records and finishes only; 'leads' means the larger number, or the smaller one where it says so."""
     na, nb = short_name(ca["name"], cb["name"]), short_name(cb["name"], ca["name"])
 
-    def gap_txt(g):
-        return "N/A" if g is None else pp(g)
+    def ww_txt(c):
+        # win % with him and without him, never a signed gap
+        if c["gap"] is None or not c["gm"]:
+            return "N/A"
+        return f'{pct1(c["pct"])} with him<small>{pct1(c["ow"] / c["gm"])} without</small>'
+
+    def gap_v(c):
+        # the gap as compared: one decimal of the shown percentages' difference (compare.js: the same)
+        return None if c["gap"] is None or not c["gm"] else float(f'{100 * c["gap"]:.1f}')
+
+    def rk(c, key):
+        r = (c.get("rk") or {}).get(key)
+        return f'<small>No. {r[0]:,} of {r[1]:,}</small>' if r else ""
+
+    def ppct_txt(c):
+        return "N/A" if c["ppct"] is None else f'{pct1(c["ppct"])}<small>{wl(c["pw"], c["pl"])}</small>{rk(c, "playoff-win-pct")}'
     # (label, how it counts, value A, value B, text A, text B, lower leads; None = shown, never a lead)
     cats = [
         ("Career record", f"win % in his games, {B.SCOPE_LIVE}", round(ca["pct"] or 0, 3), round(cb["pct"] or 0, 3),
          f'{wl(ca["w"], ca["l"])}<small>{pct1(ca["pct"])}</small>', f'{wl(cb["w"], cb["l"])}<small>{pct1(cb["pct"])}</small>', False),
         ("W \u2212 L", B.SCOPE_LIVE, ca["wl"], cb["wl"], signed(ca["wl"]), signed(cb["wl"]), False),
-        ("Titles", B.SCOPE_DONE, ca["titles"], cb["titles"], str(ca["titles"]), str(cb["titles"]), False),
-        ("Playoff trips", "", ca["trips"], cb["trips"], str(ca["trips"]), str(cb["trips"]), False),
+        ("Titles", B.SCOPE_DONE, ca["titles"], cb["titles"], str(ca["titles"]) + rk(ca, "titles"), str(cb["titles"]) + rk(cb, "titles"), False),
+        ("Playoff trips", "", ca["trips"], cb["trips"], str(ca["trips"]) + rk(ca, "playoff-trips"), str(cb["trips"]) + rk(cb, "playoff-trips"), False),
+        ("Playoff wins", f"in the playoff games he played, {B.SCOPE_DONE}", ca["pw"], cb["pw"],
+         f'{ca["pw"]:,}' + rk(ca, "playoff-wins"), f'{cb["pw"]:,}' + rk(cb, "playoff-wins"), False),
+        ("Playoff win %", f"in the playoff games he played, {B.SCOPE_DONE}",
+         None if ca["ppct"] is None else round(ca["ppct"], 3), None if cb["ppct"] is None else round(cb["ppct"], 3),
+         ppct_txt(ca), ppct_txt(cb), False),
         ("Deepest run", "", ca["deep"], cb["deep"], e(ca["deepLabel"]), e(cb["deepLabel"]), False),
         ("Average finish", f"adjusted for league size, lower leads, {B.SCOPE_DONE}", round(ca["adj30"], 1), round(cb["adj30"], 1),
          f'{ca["adj30"]:.1f} of 30', f'{cb["adj30"]:.1f} of 30', True),
-        ("With vs without", f"win-rate gap in points, not a lead category, {B.SCOPE_LIVE}", None, None,
-         gap_txt(ca["gap"]), gap_txt(cb["gap"]), None),
+        ("With vs without", f"win % with him and without him, the bigger gap leads, {B.SCOPE_LIVE}", gap_v(ca), gap_v(cb),
+         ww_txt(ca), ww_txt(cb), False),
         ("Help per season", f"teammates' honors, less help leads, {B.SCOPE_DONE}", None if ca["help"] is None else round(ca["help"], 1),
          None if cb["help"] is None else round(cb["help"], 1), hfmt(ca["help"]), hfmt(cb["help"]), True),
     ]
@@ -1849,7 +1947,7 @@ def scoreboard(s, a, b, ca, cb, up):
 
 
 # the second line under every scoreboard (static pages and compare.js); full rules on the rules page
-SB_NOTE = "Lower is better for finish and help. With vs without isn't counted. Team results, not who was better."
+SB_NOTE = "Lower is better for finish and help. With vs without: the bigger gap between with him and without him leads. Team results, not who was better."
 
 
 def compare_page(s, a, b, dist):
@@ -1974,10 +2072,10 @@ def comparison_rules_page(s):
 <p>Each suggestion states the numbers it was matched on. Comparisons align the two careers by career season (season 1 with season 1), so players from different eras can be compared the same way. A comparison states records and finishes, not what a player caused.</p>
 <h2 id="how-this-works">How the head-to-head scoreboard works</h2>
 <ul>
-<li><strong>Categories.</strong> Career record (win % in his games), W {MINUS} L, titles, playoff trips, deepest run, average final finish (adjusted for league size, on a 30-team scale), with vs without, and help per season.</li>
+<li><strong>Categories.</strong> Career record (win % in his games), W {MINUS} L, titles, playoff trips, playoff wins, playoff win % (his teams' playoff record in the playoff games he played), deepest run, average final finish (adjusted for league size, on a 30-team scale), with vs without, and help per season. Titles, playoff trips, playoff wins and playoff win % show his rank on each leaderboard.</li>
 <li><strong>The leader's cell is tinted</strong>: the larger number, except average finish and help, where the smaller one leads (a better finish is a lower number; less help means he won with fewer honored teammates).</li>
-<li><strong>With vs without is shown, never counted.</strong> It is the win-rate gap in percentage points between the games he played and missed, for reference only.</li>
-<li><strong>The tally</strong> ("Jordan leads 5 of 7") counts the seven lead categories; equal values, or a missing value on one side, count as even.</li>
+<li><strong>With vs without counts.</strong> Each player's teams' win % with him and without him (the games he missed, in the seasons he played); the bigger gap between the two leads. A player who never missed a game has no "without" record, so that category is even.</li>
+<li><strong>The tally</strong> ("Jordan leads 6 of 10") counts all ten categories; equal values, or a missing value on one side, count as even.</li>
 <li><strong>Less help</strong> names the player whose teammates were honored less, with both averages: help is the Teammates Score of the teammates he shared games with, per season.</li>
 <li>These are team records and finishes. They do not measure who was the better player.</li>
 </ul>
@@ -3105,7 +3203,8 @@ def hub(s):
 <div class="dgrid three">{board_preview(s, 'career-wins', up)}{board_preview(s, 'wins-minus-losses', up)}{board_preview(s, 'titles', up)}
 {board_preview(s, 'no-allstar-teammate', up)}{list_preview(s, up, 'Bad Luck Index', 'lists/bad-luck.html', bad)}{list_preview(s, up, 'Played for the worst team the most', 'lists/worst-team.html', worst)}
 {list_preview(s, up, SWINGS_TITLE, f'lists/{SWINGS_KEY}.html', swing_prows(s, up))}{board_preview(s, 'gap-career', up, title='Career with and without')}{board_preview(s, 'playoff-trips', up)}
-{board_preview(s, 'playoff-wins', up)}{board_preview(s, 'playoff-wins', up, title='Playoff W ' + MINUS + ' L', sort='pwl')}{board_preview(s, 'combined-wins', up)}</div>
+{board_preview(s, 'playoff-wins', up)}{board_preview(s, 'playoff-wins', up, title='Playoff W ' + MINUS + ' L', sort='pwl')}{board_preview(s, 'playoff-wins', up, title='Playoff win %', sort='ppct')}
+{board_preview(s, 'combined-wins', up)}</div>
 <p class="note">Career wins, W {MINUS} L, career with and without, teammate swings and regular season + playoffs {B.SCOPE_LIVE} (the 2026-27 regular season to date); titles, playoff trips and playoff records {B.SCOPE_DONE}. <a href="lists/winning-seasons.html">Winning seasons</a> · <a href="lists/average-finish.html">Average finish</a> · <a href="lists/low-help-all-stars.html">Low-help All-Stars</a> · <a href="seasons/index.html">Every season's standings</a> · <a href="seasons/{season_label(CURRENT_SEASON)}.html">{season_label(CURRENT_SEASON)} standings so far</a></p></section>
 <section class="cotd"><h2>Comparison of the day</h2>{feat}</section>
 <p class="az">Players A-Z: {az}</p>"""

@@ -512,8 +512,12 @@ Franchises are named as today; game lists use each team's name that season.
   {a} and {b} per season; {g} and {g} games." Prefixed "Closest by the same rules, outside the usual
   limits." when it is a fallback match.
 - Scoreboard lines (every comparison): "Less help: {A} ({x} per season vs {y})." and "Lower is better for
-  finish and help. With vs without isn't counted. Team results, not who was better." The full rules
-  are on comparison-rules.html ("How this works").
+  finish and help. With vs without: the bigger gap between with him and without him leads. Team results,
+  not who was better." The full rules are on comparison-rules.html ("How this works").
+- Scoreboard categories (10, all counted): career record, W − L, titles, playoff trips, playoff wins,
+  playoff win %, deepest run, average finish, with vs without, help per season. With vs without reads
+  "{pct} with him / {pct} without" (never a signed gap); the bigger gap (one decimal) leads. Titles, playoff
+  trips, playoff wins and playoff win % carry the leaderboard rank "No. {r} of {N}".
 - Compare page, biggest single-season gap (career seasons aligned, largest difference in W − L in his
   games): "The biggest gap in one season came in career season {k}: {A}'s {season} {team} went {W}–{L}
   in his games (#{r} of {N}); {B}'s {season} {team} went {W}–{L} (#{r} of {N})."

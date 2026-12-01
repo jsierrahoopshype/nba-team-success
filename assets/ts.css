@@ -194,7 +194,7 @@ a.card:hover{border-color:var(--text);text-decoration:none}
 .card .rk{font-family:var(--mono);font-size:.6rem;font-weight:700;margin-top:auto;padding-top:.15rem}
 .cards.hero3{grid-template-columns:minmax(0,1fr);margin-bottom:.45rem}
 .cards.hero3 .big{font-size:1.45rem}
-.cards.small5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.small5{grid-template-columns:repeat(2,minmax(0,1fr))}.cards.small2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.45rem}
 @media(min-width:560px){.cards.hero3{grid-template-columns:repeat(3,minmax(0,1fr))}.cards.small5{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:1000px){.cards.small5{grid-template-columns:repeat(5,minmax(0,1fr))}}
 

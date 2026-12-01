@@ -202,10 +202,12 @@ def test_no_bare_missed(html):
 def test_compare_scoreboard():
     t = read("compare/karl-malone--michael-jordan.html")
     assert '<table class="sbt"' in t and "Malone leads " in t and "Jordan leads " in t
-    # with vs without is shown but never a lead: 7 counted categories, no tint on that row
-    assert re.search(r"Malone leads \d of 7 · Jordan leads \d of 7", t)
+    # ten counted categories; with vs without counts (the bigger gap leads) and reads as two win %
+    assert re.search(r"Malone leads \d+ of 10 · Jordan leads \d+ of 10", t)
     row = re.search(r'<tr><th scope="row"><a class="cl" href="[^"]+">With vs without.*?</tr>', t).group(0)
-    assert 'class="la"' not in row and 'class="lb"' not in row
+    assert 'class="la"' in row or 'class="lb"' in row
+    assert re.search(r"\d+\.\d% with him<small>\d+\.\d% without</small>", row)
+    assert "not counted" not in t and "+2" not in row and "points" not in row
     assert "Less help: Jordan (2.2 per season vs 3.4)" in t
     assert '<ul class="takes">' not in t                                   # the old text boxes are gone
     assert "Better finish" in t and 'class="cmpcards"' in t
