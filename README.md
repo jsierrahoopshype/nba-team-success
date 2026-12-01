@@ -63,6 +63,7 @@ files), our pipeline missed his update (links to both workflows' runs), or his f
 No repeat comments while it is open; once the games are live it gets one "Caught up" comment and closes.
 A failing check (schedule CSV down) only opens an issue after 12+ hours of failed runs in a row. Test
 by hand: Actions > Late-data check > Run workflow with dry_run, pretend_through and pretend_now.
+GitHub's cron does not fire reliably here, so every watch-and-update run also runs it at the end (job `late-check`).
 
 ## When a season ends
 

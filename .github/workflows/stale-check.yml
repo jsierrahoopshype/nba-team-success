@@ -12,6 +12,7 @@ name: Late-data check
 on:
   schedule:
     - cron: "41 */2 * * *"
+  workflow_call: {}                      # also run by watch-and-update.yml at the end of every watcher run
   workflow_dispatch:
     inputs:
       dry_run:
@@ -40,6 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main                          # the data on main now (a watcher run may have just committed)
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
@@ -102,11 +104,14 @@ jobs:
           if [ "$STATE" = "LATE" ]; then
             want_issue=yes
           elif [ "$STATE" = "ERROR" ]; then
-            # ERROR runs in a row, newest first, from this workflow's completed runs (this run counts as 1)
+            # ERROR runs in a row, newest first, from the completed runs of this workflow and of
+            # watch-and-update.yml (which calls it); this run counts as 1
             streak=1; oldest=$(date +%s)
-            rows=$(gh api "repos/$REPO/actions/workflows/stale-check.yml/runs?status=completed&per_page=30" \
-              --jq '.workflow_runs[] | "\(.id) \(.created_at)"' || true)
-            while read -r id created; do
+            rows=$( { for wf in stale-check.yml watch-and-update.yml; do
+                        gh api "repos/$REPO/actions/workflows/$wf/runs?status=completed&per_page=30" \
+                          --jq '.workflow_runs[] | "\(.created_at) \(.id)"' || true
+                      done; } | sort -r )
+            while read -r created id; do
               [ -n "$id" ] || continue
               [ "$id" != "$RUN_ID" ] || continue
               marked=$(gh api "repos/$REPO/actions/runs/$id/jobs" \
