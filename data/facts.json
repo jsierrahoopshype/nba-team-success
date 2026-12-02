@@ -1,238 +1,178 @@
 {
  "against": "2026-12-01|2026-11-30",
  "cutoff": "2026-11-30",
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:19|Team=The LA Clippers/n=19/rec=4–15/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 4–15",
-   "parts": [
-    [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
-     1
-    ],
-    [
-     " haven't started this badly since "
-    ],
-    [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
-     0
-    ],
-    [
-     ", when they were also 4–15 through 19 games. This year they're 4–15."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAC",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#1",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:19|Team=The Atlanta Hawks/n=19/rec=13–6/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=also 13–6",
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
    "parts": [
     [
      "It's been a while since "
     ],
     [
-     "the Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "the Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
      1
     ],
     [
-     " looked this good. They're 13–6 through 19 games, their best start since "
+     " looked this good. They're 16–5 through 21 games, their best start since "
     ],
     [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
+     "the 2000-01 Philadelphia 76ers",
+     "seasons/2000-01.html#t-PHI",
      0
     ],
     [
-     " (also 13–6)."
+     " (also 16–5)."
     ]
    ],
    "pid": null,
    "team": [
-    "ATL",
+    "PHI",
     2027
    ],
    "tpl": "start-fr-since-best#6",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=10/rec=10–0/tm=the Minnesota Timberwolves",
+   "href": "seasons/2026-27.html#t-MEM",
+   "key": "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
    "parts": [
     [
-     "When "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "The Memphis Grizzlies",
+     "seasons/2026-27.html#t-MEM",
      1
     ],
     [
-     " plays, the Minnesota Timberwolves win. They're 10–0 with him this season."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#4",
-   "type": "split"
-  },
-  {
-   "href": "player/norman-powell.html?vs=NYK#vs-NYK",
-   "key": "matchup:norman-powell:NYK|Opp=The New York Knicks/P=Norman Powell/a=a/opp=the New York Knicks/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
-   "parts": [
-    [
-     "Norman Powell",
-     "player/norman-powell.html",
-     1
+     " are 15–6 through 21 games. You have to go back to "
     ],
     [
-     " faces the New York Knicks tonight. His teams are "
-    ],
-    [
-     "20–7",
-     "player/norman-powell.html?vs=NYK#vs-NYK",
+     "the 2014-15 Memphis Grizzlies",
+     "seasons/2014-15.html#t-MEM",
      0
     ],
     [
-     " against them, a 74.1% win rate."
+     " (17–4) to find a start this good."
     ]
    ],
-   "pid": "1626181",
+   "pid": null,
+   "team": [
+    "MEM",
+    2027
+   ],
+   "tpl": "start-fr-since-best#3",
+   "type": "start"
+  },
+  {
+   "href": "player/payton-pritchard.html?vs=CHA#vs-CHA",
+   "key": "matchup:payton-pritchard:CHA|Opp=The Charlotte Hornets/P=Payton Pritchard/a=an/opp=the Charlotte Hornets/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "parts": [
+    [
+     "Payton Pritchard",
+     "player/payton-pritchard.html",
+     1
+    ],
+    [
+     " takes on the Charlotte Hornets tonight, a matchup his teams have won "
+    ],
+    [
+     "17 of 21",
+     "player/payton-pritchard.html?vs=CHA#vs-CHA",
+     0
+    ],
+    [
+     " times."
+    ]
+   ],
+   "pid": "1630202",
    "team": null,
-   "tpl": "tonight-good#0",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
-   "href": "player/klay-thompson.html?vs=ATL#vs-ATL",
-   "key": "matchup:klay-thompson:ATL|Opp=The Atlanta Hawks/P=Klay Thompson/a=a/opp=the Atlanta Hawks/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
+   "href": "player/anfernee-simons.html?vs=DEN#vs-DEN",
+   "key": "matchup:anfernee-simons:DEN|Opp=The Denver Nuggets/P=Anfernee Simons/a=a/opp=the Denver Nuggets/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
    "parts": [
     [
-     "Klay Thompson",
-     "player/klay-thompson.html",
+     "Anfernee Simons",
+     "player/anfernee-simons.html",
      1
     ],
     [
-     "'s teams are "
+     " gets the Denver Nuggets tonight. His teams have won only 21.7% of those games ("
     ],
     [
-     "16–6",
-     "player/klay-thompson.html?vs=ATL#vs-ATL",
+     "5–18",
+     "player/anfernee-simons.html?vs=DEN#vs-DEN",
      0
     ],
     [
-     " against the Atlanta Hawks, who they play tonight."
+     ")."
     ]
    ],
-   "pid": "202691",
+   "pid": "1629014",
    "team": null,
-   "tpl": "tonight-good#1",
+   "tpl": "tonight-bad#4",
    "type": "matchup"
   },
   {
-   "href": "player/donovan-mitchell.html#cap-seasons",
-   "key": "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
+   "href": "lists/teammate-swings.html#as-max-christie--anthony-davis",
+   "key": "mates:drop:max-christie:anthony-davis|P=Max Christie/Q=Anthony Davis/gap=22.6/o=23–45/op=33.8%/t=84–65/tag=the No. 9 drop for an active player/tp=56.4%",
    "parts": [
     [
-     "Going back "
-    ],
-    [
-     "9 seasons",
-     "player/donovan-mitchell.html#cap-seasons",
-     0
-    ],
-    [
-     " (2017-18 to 2025-26), "
-    ],
-    [
-     "Donovan Mitchell",
-     "player/donovan-mitchell.html",
+     "Max Christie",
+     "player/max-christie.html",
      1
     ],
     [
-     "'s teams have finished above .500 every time. That's No. 4 among active players."
-    ]
-   ],
-   "pid": "1628378",
-   "team": null,
-   "tpl": "career-winning#6",
-   "type": "streak"
-  },
-  {
-   "href": "lists/teammate-swings.html#as-darius-garland--evan-mobley",
-   "key": "mates:drop:darius-garland:evan-mobley|P=Darius Garland/Q=Evan Mobley/gap=23.1/o=17–24/op=41.5%/t=164–90/tag=the No. 8 drop for an active player/tp=64.6%",
-   "parts": [
-    [
-     "Darius Garland",
-     "player/darius-garland.html",
-     1
+     " has won 56.4% of the games he's played alongside "
     ],
     [
-     "'s teams are 164–90 (64.6%) with "
-    ],
-    [
-     "Evan Mobley",
-     "player/evan-mobley.html",
+     "Anthony Davis",
+     "player/anthony-davis.html",
      0
     ],
     [
-     " and 17–24 (41.5%) without him, 23.1 points lower. That's "
+     " and 33.8% without him, "
     ],
     [
-     "the No. 8 drop for an active player",
-     "lists/teammate-swings.html#as-darius-garland--evan-mobley",
+     "the No. 9 drop for an active player",
+     "lists/teammate-swings.html#as-max-christie--anthony-davis",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1629636",
+   "pid": "1631108",
    "team": null,
-   "tpl": "mates-drop#0",
+   "tpl": "mates-drop#7",
    "type": "mates"
   },
   {
-   "href": "player/derrick-white.html#mates",
-   "key": "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=326/rec=237–89 (72.7%)/tag=No. 6 among current teammates with 200+ games",
+   "href": "seasons/2012-13.html#t-MIA",
+   "key": "onthisday:2013:MIA|AP=A/ap=a/final=66–16/pace=66/rec=12–3/season=2012-13/team=Miami Heat",
    "parts": [
     [
-     "Derrick White",
-     "player/derrick-white.html",
+     "Remember the 2012-13 "
+    ],
+    [
+     "Miami Heat",
+     "seasons/2012-13.html#t-MIA",
      1
     ],
     [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " keep winning together. They're "
-    ],
-    [
-     "237–89 (72.7%)",
-     "player/derrick-white.html#mates",
-     0
-    ],
-    [
-     " in 326 games, No. 6 among current teammates with 200+ games."
+     "? On this date they were 12–3, on the way to a 66–16 finish and a title."
     ]
    ],
-   "pid": "1628401",
-   "team": null,
-   "tpl": "mates-together#1",
-   "type": "mates"
+   "pid": null,
+   "team": [
+    "MIA",
+    2013
+   ],
+   "tpl": "archive-title#3",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -355,6 +295,14 @@
    "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
    "mates:drop:darius-garland:evan-mobley|P=Darius Garland/Q=Evan Mobley/gap=23.1/o=17–24/op=41.5%/t=164–90/tag=the No. 8 drop for an active player/tp=64.6%",
    "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=326/rec=237–89 (72.7%)/tag=No. 6 among current teammates with 200+ games"
+  ],
+  "2026-12-02": [
+   "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
+   "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
+   "matchup:payton-pritchard:CHA|Opp=The Charlotte Hornets/P=Payton Pritchard/a=an/opp=the Charlotte Hornets/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "matchup:anfernee-simons:DEN|Opp=The Denver Nuggets/P=Anfernee Simons/a=a/opp=the Denver Nuggets/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "mates:drop:max-christie:anthony-davis|P=Max Christie/Q=Anthony Davis/gap=22.6/o=23–45/op=33.8%/t=84–65/tag=the No. 9 drop for an active player/tp=56.4%",
+   "onthisday:2013:MIA|AP=A/ap=a/final=66–16/pace=66/rec=12–3/season=2012-13/team=Miami Heat"
   ]
  }
 }

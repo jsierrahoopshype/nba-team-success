@@ -8,15 +8,20 @@
   "file": "awards.json",
   "first": 1947,
   "last": 2027,
-  "rows": 10654,
+  "rows": 10660,
   "rows_by_season": {
    "2025": 203,
    "2026": 207,
-   "2027": 10
+   "2027": 16
   },
   "unmatched": {
-   "2026": [],
-   "2027": []
+   "2026": [
+    "Deriq Queen"
+   ],
+   "2027": [
+    "AJ Dybantsa",
+    "Yaxel Lendeborg"
+   ]
   }
  },
  "career_map_names_not_used": [],
@@ -3344,11 +3349,11 @@
   "2026 regular"
  ],
  "sources": {
-  "hh-teammates": "19b4d82 2026-11-25",
+  "hh-teammates": "2402453 2026-12-01",
   "nba-boxscores": "05efb8f 2026-11-17",
   "nba-career-map": "a7f4d78 2026-11-17",
   "nba-headshots": "9d46952d 2026-11-16",
-  "nba-player-data": "6f2c02e 2026-11-25"
+  "nba-player-data": "5955ed1 2026-12-02"
  },
  "standings": {
   "atl_2024_trailing": [
