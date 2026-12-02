@@ -1,68 +1,110 @@
 {
- "against": "2026-12-01|2026-11-30",
- "cutoff": "2026-11-30",
+ "against": "2026-12-02|2026-12-01",
+ "cutoff": "2026-12-01",
  "date": "2026-12-02",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:20|Team=The Sacramento Kings/k=79/n=20/rec=2–18/team=the Sacramento Kings",
    "parts": [
     [
-     "It's been a while since "
+     "In 79 seasons, "
     ],
     [
-     "the Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " looked this good. They're 16–5 through 21 games, their best start since "
-    ],
-    [
-     "the 2000-01 Philadelphia 76ers",
-     "seasons/2000-01.html#t-PHI",
-     0
-    ],
-    [
-     " (also 16–5)."
+     " have never been worse through 20 games. They're 2–18."
     ]
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-best#6",
+   "tpl": "start-fr-ever-worst#1",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MEM",
-   "key": "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:22|Team=The Milwaukee Bucks/n=22/rec=4–18/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=also 4–18",
    "parts": [
     [
-     "The Memphis Grizzlies",
-     "seasons/2026-27.html#t-MEM",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " are 15–6 through 21 games. You have to go back to "
+     " are 4–18 through 22 games. You have to go back to "
     ],
     [
-     "the 2014-15 Memphis Grizzlies",
-     "seasons/2014-15.html#t-MEM",
+     "the 1976-77 Milwaukee Bucks",
+     "seasons/1976-77.html#t-MIL",
      0
     ],
     [
-     " (17–4) to find a start this good."
+     " (also 4–18) to find a start this rough."
     ]
    ],
    "pid": null,
    "team": [
-    "MEM",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-since-best#3",
+   "tpl": "start-fr-since-worst#3",
    "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "No wins yet for the Milwaukee Bucks with "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " playing. They're 0–12 with him."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#2",
+   "type": "split"
+  },
+  {
+   "href": "player/jayson-tatum.html?vs=CHA#vs-CHA",
+   "key": "matchup:jayson-tatum:CHA|Opp=The Charlotte Hornets/P=Jayson Tatum/a=an/opp=the Charlotte Hornets/pct=82.8%/rec=24–5/tries=only 24 times in 29 tries/won=24 of 29",
+   "parts": [
+    [
+     "The Charlotte Hornets have been a good matchup for "
+    ],
+    [
+     "Jayson Tatum",
+     "player/jayson-tatum.html",
+     1
+    ],
+    [
+     ". His teams are "
+    ],
+    [
+     "24–5",
+     "player/jayson-tatum.html?vs=CHA#vs-CHA",
+     0
+    ],
+    [
+     " against them, and they play tonight."
+    ]
+   ],
+   "pid": "1628369",
+   "team": null,
+   "tpl": "tonight-good#7",
+   "type": "matchup"
   },
   {
    "href": "player/payton-pritchard.html?vs=CHA#vs-CHA",
@@ -91,63 +133,37 @@
    "type": "matchup"
   },
   {
-   "href": "player/anfernee-simons.html?vs=DEN#vs-DEN",
-   "key": "matchup:anfernee-simons:DEN|Opp=The Denver Nuggets/P=Anfernee Simons/a=a/opp=the Denver Nuggets/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "href": "lists/teammate-swings.html#as-andrew-nembhard--tyrese-haliburton",
+   "key": "mates:drop:andrew-nembhard:tyrese-haliburton|P=Andrew Nembhard/Q=Tyrese Haliburton/gap=26.1/o=17–31/op=35.4%/t=104–65/tag=the No. 6 drop for an active player/tp=61.5%",
    "parts": [
     [
-     "Anfernee Simons",
-     "player/anfernee-simons.html",
+     "Andrew Nembhard",
+     "player/andrew-nembhard.html",
      1
     ],
     [
-     " gets the Denver Nuggets tonight. His teams have won only 21.7% of those games ("
+     "'s teams are 104–65 (61.5%) with "
     ],
     [
-     "5–18",
-     "player/anfernee-simons.html?vs=DEN#vs-DEN",
+     "Tyrese Haliburton",
+     "player/tyrese-haliburton.html",
      0
     ],
     [
-     ")."
-    ]
-   ],
-   "pid": "1629014",
-   "team": null,
-   "tpl": "tonight-bad#4",
-   "type": "matchup"
-  },
-  {
-   "href": "lists/teammate-swings.html#as-max-christie--anthony-davis",
-   "key": "mates:drop:max-christie:anthony-davis|P=Max Christie/Q=Anthony Davis/gap=22.6/o=23–45/op=33.8%/t=84–65/tag=the No. 9 drop for an active player/tp=56.4%",
-   "parts": [
-    [
-     "Max Christie",
-     "player/max-christie.html",
-     1
+     " and 17–31 (35.4%) without him, 26.1 points lower. That's "
     ],
     [
-     " has won 56.4% of the games he's played alongside "
-    ],
-    [
-     "Anthony Davis",
-     "player/anthony-davis.html",
-     0
-    ],
-    [
-     " and 33.8% without him, "
-    ],
-    [
-     "the No. 9 drop for an active player",
-     "lists/teammate-swings.html#as-max-christie--anthony-davis",
+     "the No. 6 drop for an active player",
+     "lists/teammate-swings.html#as-andrew-nembhard--tyrese-haliburton",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1631108",
+   "pid": "1629614",
    "team": null,
-   "tpl": "mates-drop#7",
+   "tpl": "mates-drop#0",
    "type": "mates"
   },
   {
@@ -297,11 +313,12 @@
    "mates:together:derrick-white:sam-hauser|P=Derrick White/Q=Sam Hauser/n=326/rec=237–89 (72.7%)/tag=No. 6 among current teammates with 200+ games"
   ],
   "2026-12-02": [
-   "start:best:PHI:21|Team=The Philadelphia 76ers/n=21/rec=16–5/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 16–5",
-   "start:best:MEM:21|Team=The Memphis Grizzlies/n=21/rec=15–6/team=the Memphis Grizzlies/then=the 2014-15 Memphis Grizzlies/then_rec=17–4",
+   "start:worst:SAC:20|Team=The Sacramento Kings/k=79/n=20/rec=2–18/team=the Sacramento Kings",
+   "start:worst:MIL:22|Team=The Milwaukee Bucks/n=22/rec=4–18/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=also 4–18",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "matchup:jayson-tatum:CHA|Opp=The Charlotte Hornets/P=Jayson Tatum/a=an/opp=the Charlotte Hornets/pct=82.8%/rec=24–5/tries=only 24 times in 29 tries/won=24 of 29",
    "matchup:payton-pritchard:CHA|Opp=The Charlotte Hornets/P=Payton Pritchard/a=an/opp=the Charlotte Hornets/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
-   "matchup:anfernee-simons:DEN|Opp=The Denver Nuggets/P=Anfernee Simons/a=a/opp=the Denver Nuggets/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
-   "mates:drop:max-christie:anthony-davis|P=Max Christie/Q=Anthony Davis/gap=22.6/o=23–45/op=33.8%/t=84–65/tag=the No. 9 drop for an active player/tp=56.4%",
+   "mates:drop:andrew-nembhard:tyrese-haliburton|P=Andrew Nembhard/Q=Tyrese Haliburton/gap=26.1/o=17–31/op=35.4%/t=104–65/tag=the No. 6 drop for an active player/tp=61.5%",
    "onthisday:2013:MIA|AP=A/ap=a/final=66–16/pace=66/rec=12–3/season=2012-13/team=Miami Heat"
   ]
  }

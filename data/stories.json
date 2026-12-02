@@ -2,6 +2,415 @@
  "stories": [
   {
    "body": [
+    "With 763 career wins, Kevin Durant is now ahead of Manu Ginobili (Hall of Famer) and Terry Porter at No. 27 all-time.",
+    "Last night moved Joel Embiid past Dennis Johnson (Hall of Famer) and Bryon Russell in career win %. He's at 65.8%, No. 33 among players with 500+ games.",
+    "At +235, Klay Thompson now ranks ahead of Jamaal Wilkes (Hall of Famer) in career wins minus losses, at No. 70.",
+    "Last night's win moved Rudy Gobert ahead of Grant Hill (Hall of Famer) and Doc Rivers (Hall of Famer as a coach). He's No. 174 in career wins with 544.",
+    "It's been a while since the Philadelphia 76ers looked this good. They're 17–5 through 22 games, their best start since 2000-01 (17–5).",
+    "The Atlanta Hawks are off to a 13–7 start, the franchise's best through 20 games since 2014-15 (14–6).",
+    "The Memphis Grizzlies are 15–7 through 22 games. You have to go back to 2014-15 (18–4) to find a start this good.",
+    "When Caleb Wilson sits, the Chicago Bulls are 7–3. When he plays, 1–9 (10 played, 10 missed).",
+    "Big gap for the Minnesota Timberwolves, who are 11–0 with Cody Williams and 5–6 without him (11 played, 11 missed).",
+    "The Memphis Grizzlies are 3–5 without Quinten Post and 12–2 with him (14 played, 8 missed)."
+   ],
+   "cutoff": "2026-12-01",
+   "date": "2026-12-02",
+   "games": 8,
+   "games_date": "2026-12-01",
+   "headline": "Last night in Team Success · Dec. 1 games",
+   "img": "stories/img/2026-12-02.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+     "key": "wins-pass:kevin-durant:manu-ginobili",
+     "parts": [
+      [
+       "With 763 career wins, "
+      ],
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Manu Ginobili",
+       "player/manu-ginobili.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Terry Porter",
+       "player/terry-porter.html",
+       0
+      ],
+      [
+       " at "
+      ],
+      [
+       "No. 27",
+       "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "manu-ginobili",
+      "terry-porter"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#3",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=joel-embiid#p-joel-embiid",
+     "key": "pct-pass:joel-embiid:dennis-johnson",
+     "parts": [
+      [
+       "Last night moved "
+      ],
+      [
+       "Joel Embiid",
+       "player/joel-embiid.html",
+       1
+      ],
+      [
+       " past "
+      ],
+      [
+       "Dennis Johnson",
+       "player/dennis-johnson.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Bryon Russell",
+       "player/bryon-russell.html",
+       0
+      ],
+      [
+       " in career win %. He's at 65.8%, "
+      ],
+      [
+       "No. 33",
+       "lists/career-wins.html?sort=pct&cg=500&hl=joel-embiid#p-joel-embiid",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "dennis-johnson",
+      "bryon-russell"
+     ],
+     "pid": "203954",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#6",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=klay-thompson#p-klay-thompson",
+     "key": "wl-pass:klay-thompson:jamaal-wilkes",
+     "parts": [
+      [
+       "At +235, "
+      ],
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       " now ranks ahead of "
+      ],
+      [
+       "Jamaal Wilkes",
+       "player/jamaal-wilkes.html",
+       0
+      ],
+      [
+       " (Hall of Famer) in career wins minus losses, at "
+      ],
+      [
+       "No. 70",
+       "lists/wins-minus-losses.html?hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "jamaal-wilkes"
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#4",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+     "key": "wins-pass:rudy-gobert:grant-hill",
+     "parts": [
+      [
+       "Last night's win moved "
+      ],
+      [
+       "Rudy Gobert",
+       "player/rudy-gobert.html",
+       1
+      ],
+      [
+       " ahead of "
+      ],
+      [
+       "Grant Hill",
+       "player/grant-hill.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Doc Rivers",
+       "player/doc-rivers.html",
+       0
+      ],
+      [
+       " (Hall of Famer as a coach). He's "
+      ],
+      [
+       "No. 174",
+       "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+       0
+      ],
+      [
+       " in career wins with 544."
+      ]
+     ],
+     "passed": [
+      "doc-rivers",
+      "grant-hill"
+     ],
+     "pid": "203497",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#5",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-PHI",
+     "key": "start:best:PHI:22",
+     "parts": [
+      [
+       "It's been a while since "
+      ],
+      [
+       "the Philadelphia 76ers",
+       "seasons/2026-27.html#t-PHI",
+       1
+      ],
+      [
+       " looked this good. They're 17–5 through 22 games, their best start since "
+      ],
+      [
+       "2000-01",
+       "seasons/2000-01.html#t-PHI",
+       0
+      ],
+      [
+       " (17–5)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "PHI",
+      2027
+     ],
+     "tpl": "start-fr-since-best#6",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:20",
+     "parts": [
+      [
+       "The Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " are off to a 13–7 start, the franchise's best through 20 games since "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-ATL",
+       0
+      ],
+      [
+       " (14–6)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#4",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MEM",
+     "key": "start:best:MEM:22",
+     "parts": [
+      [
+       "The Memphis Grizzlies",
+       "seasons/2026-27.html#t-MEM",
+       1
+      ],
+      [
+       " are 15–7 through 22 games. You have to go back to "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-MEM",
+       0
+      ],
+      [
+       " (18–4) to find a start this good."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MEM",
+      2027
+     ],
+     "tpl": "start-fr-since-best#3",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " sits, the Chicago Bulls are "
+      ],
+      [
+       "7–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       ". When he plays, 1–9 (10 played, 10 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#6",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "Big gap for the Minnesota Timberwolves, who are 11–0 with "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and "
+      ],
+      [
+       "5–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without him (11 played, 11 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+     "key": "ww:quinten-post",
+     "parts": [
+      [
+       "The Memphis Grizzlies are "
+      ],
+      [
+       "3–5",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Quinten Post",
+       "player/quinten-post.html",
+       1
+      ],
+      [
+       " and 12–2 with him (14 played, 8 missed)."
+      ]
+     ],
+     "pid": "1642366",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "kevin-durant",
+    "joel-embiid",
+    "klay-thompson",
+    "rudy-gobert",
+    "caleb-wilson",
+    "cody-williams",
+    "quinten-post"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Last night's win moved Kevin Durant ahead of Stephen Curry (12-time All-Star). He's No. 39 in wins minus losses at +302.",
     "Jayson Tatum passed Kurt Rambis and James Jones and is now No. 82 in career wins minus losses (+214).",
     "Fred VanVleet's 62.1% career win rate now tops Kobe Bryant (Hall of Famer), Don Nelson (Hall of Famer as a coach), Marc Iavaroni and Kurt Rambis. He's No. 93 among players with 500+ games.",
