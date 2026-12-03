@@ -2,6 +2,413 @@
  "stories": [
   {
    "body": [
+    "Derrick White moved past Darryl Dawkins and Scot Pollard in career win %. At 63.7%, he's No. 62 among players with 500+ games.",
+    "Last night's win moved Jayson Tatum ahead of Oscar Robertson (Hall of Famer) and Jaylen Brown (5-time All-Star). He's No. 81 in wins minus losses at +215.",
+    "Paul George is up to No. 117 in career wins minus losses at +183, after passing Dwight Howard (Hall of Famer) and Nikola Jokic (8-time All-Star).",
+    "Payton Pritchard's teams are now +156 with him playing, which moves him past Isiah Thomas (Hall of Famer), Shane Battier and Shaun Livingston to No. 167 all-time.",
+    "The Sacramento Kings are 2–19, the worst start through 21 games in their 79 seasons.",
+    "The Philadelphia 76ers are off to a 18–5 start, the franchise's best through 23 games since 1984-85 (18–5).",
+    "The Milwaukee Bucks are 5–18 through 23 games. You have to go back to 2013-14 (5–18) to find a start this rough.",
+    "The Minnesota Timberwolves are 12–0 when Cody Williams plays and 5–6 when he doesn't (12 played, 11 missed).",
+    "The split for the Memphis Grizzlies with Quinten Post this season is 12–2, against 3–6 without him (14 played, 9 missed).",
+    "With Trendon Watford, the New Orleans Pelicans are 6–4. Without him, 1–12 (10 played, 13 missed)."
+   ],
+   "cutoff": "2026-12-02",
+   "date": "2026-12-03",
+   "games": 11,
+   "games_date": "2026-12-02",
+   "headline": "Last night in Team Success · Dec. 2 games",
+   "img": "stories/img/2026-12-03.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:darryl-dawkins",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Darryl Dawkins",
+       "player/darryl-dawkins.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Scot Pollard",
+       "player/scot-pollard.html",
+       0
+      ],
+      [
+       " in career win %. At 63.7%, he's "
+      ],
+      [
+       "No. 62",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "darryl-dawkins",
+      "scot-pollard"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#2",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=jayson-tatum#p-jayson-tatum",
+     "key": "wl-pass:jayson-tatum:oscar-robertson",
+     "parts": [
+      [
+       "Last night's win moved "
+      ],
+      [
+       "Jayson Tatum",
+       "player/jayson-tatum.html",
+       1
+      ],
+      [
+       " ahead of "
+      ],
+      [
+       "Oscar Robertson",
+       "player/oscar-robertson.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Jaylen Brown",
+       "player/jaylen-brown.html",
+       0
+      ],
+      [
+       " (5-time All-Star). He's "
+      ],
+      [
+       "No. 81",
+       "lists/wins-minus-losses.html?hl=jayson-tatum#p-jayson-tatum",
+       0
+      ],
+      [
+       " in wins minus losses at +215."
+      ]
+     ],
+     "passed": [
+      "oscar-robertson",
+      "jaylen-brown"
+     ],
+     "pid": "1628369",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#6",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+     "key": "wl-pass:paul-george:dwight-howard",
+     "parts": [
+      [
+       "Paul George",
+       "player/paul-george.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 117",
+       "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+       0
+      ],
+      [
+       " in career wins minus losses at +183, after passing "
+      ],
+      [
+       "Dwight Howard",
+       "player/dwight-howard.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Nikola Jokic",
+       "player/nikola-jokic.html",
+       0
+      ],
+      [
+       " (8-time All-Star)."
+      ]
+     ],
+     "passed": [
+      "dwight-howard",
+      "nikola-jokic"
+     ],
+     "pid": "202331",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#5",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=payton-pritchard#p-payton-pritchard",
+     "key": "wl-pass:payton-pritchard:isiah-thomas",
+     "parts": [
+      [
+       "Payton Pritchard",
+       "player/payton-pritchard.html",
+       1
+      ],
+      [
+       "'s teams are now +156 with him playing, which moves him past "
+      ],
+      [
+       "Isiah Thomas",
+       "player/isiah-thomas.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Shane Battier",
+       "player/shane-battier.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Shaun Livingston",
+       "player/shaun-livingston.html",
+       0
+      ],
+      [
+       " to "
+      ],
+      [
+       "No. 167",
+       "lists/wins-minus-losses.html?hl=payton-pritchard#p-payton-pritchard",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "isiah-thomas",
+      "shane-battier",
+      "shaun-livingston"
+     ],
+     "pid": "1630202",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#2",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:21",
+     "parts": [
+      [
+       "The Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are 2–19, the worst start through 21 games in their 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-PHI",
+     "key": "start:best:PHI:23",
+     "parts": [
+      [
+       "The Philadelphia 76ers",
+       "seasons/2026-27.html#t-PHI",
+       1
+      ],
+      [
+       " are off to a 18–5 start, the franchise's best through 23 games since "
+      ],
+      [
+       "1984-85",
+       "seasons/1984-85.html#t-PHI",
+       0
+      ],
+      [
+       " (18–5)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "PHI",
+      2027
+     ],
+     "tpl": "start-fr-since-best#4",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:23",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are 5–18 through 23 games. You have to go back to "
+      ],
+      [
+       "2013-14",
+       "seasons/2013-14.html#t-MIL",
+       0
+      ],
+      [
+       " (5–18) to find a start this rough."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are 12–0 when "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "5–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " when he doesn't (12 played, 11 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#1",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+     "key": "ww:quinten-post",
+     "parts": [
+      [
+       "The split for the Memphis Grizzlies with "
+      ],
+      [
+       "Quinten Post",
+       "player/quinten-post.html",
+       1
+      ],
+      [
+       " this season is 12–2, against "
+      ],
+      [
+       "3–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+       0
+      ],
+      [
+       " without him (14 played, 9 missed)."
+      ]
+     ],
+     "pid": "1642366",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#2",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=trendon-watford#p-trendon-watford",
+     "key": "ww:trendon-watford",
+     "parts": [
+      [
+       "With "
+      ],
+      [
+       "Trendon Watford",
+       "player/trendon-watford.html",
+       1
+      ],
+      [
+       ", the New Orleans Pelicans are 6–4. Without him, "
+      ],
+      [
+       "1–12",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=trendon-watford#p-trendon-watford",
+       0
+      ],
+      [
+       " (10 played, 13 missed)."
+      ]
+     ],
+     "pid": "1630570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#3",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "derrick-white",
+    "jayson-tatum",
+    "paul-george",
+    "payton-pritchard",
+    "cody-williams",
+    "quinten-post",
+    "trendon-watford"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "With 763 career wins, Kevin Durant is now ahead of Manu Ginobili (Hall of Famer) and Terry Porter at No. 27 all-time.",
     "Last night moved Joel Embiid past Dennis Johnson (Hall of Famer) and Bryon Russell in career win %. He's at 65.8%, No. 33 among players with 500+ games.",
     "At +235, Klay Thompson now ranks ahead of Jamaal Wilkes (Hall of Famer) in career wins minus losses, at No. 70.",

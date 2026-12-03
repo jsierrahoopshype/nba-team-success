@@ -1,148 +1,127 @@
 {
- "against": "2026-12-02|2026-12-01",
- "cutoff": "2026-12-01",
- "date": "2026-12-02",
+ "against": "2026-12-03|2026-12-02",
+ "cutoff": "2026-12-02",
+ "date": "2026-12-03",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:20|Team=The Sacramento Kings/k=79/n=20/rec=2–18/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-CHA",
+   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
    "parts": [
     [
-     "In 79 seasons, "
-    ],
-    [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The Charlotte Hornets",
+     "seasons/2026-27.html#t-CHA",
      1
     ],
     [
-     " have never been worse through 20 games. They're 2–18."
+     " are off to a 5–15 start, the franchise's worst through 20 games since "
+    ],
+    [
+     "the 2014-15 Charlotte Hornets",
+     "seasons/2014-15.html#t-CHA",
+     0
+    ],
+    [
+     " (also 5–15)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "CHA",
     2027
    ],
-   "tpl": "start-fr-ever-worst#1",
+   "tpl": "start-fr-since-worst#4",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:22|Team=The Milwaukee Bucks/n=22/rec=4–18/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=also 4–18",
+   "href": "seasons/2026-27.html#t-POR",
+   "key": "start:best:POR:21|Team=The Portland Trail Blazers/n=21/rec=14–7/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–4",
    "parts": [
     [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "It's been a while since "
+    ],
+    [
+     "the Portland Trail Blazers",
+     "seasons/2026-27.html#t-POR",
      1
     ],
     [
-     " are 4–18 through 22 games. You have to go back to "
+     " looked this good. They're 14–7 through 21 games, their best start since "
     ],
     [
-     "the 1976-77 Milwaukee Bucks",
-     "seasons/1976-77.html#t-MIL",
+     "the 2014-15 Portland Trail Blazers",
+     "seasons/2014-15.html#t-POR",
      0
     ],
     [
-     " (also 4–18) to find a start this rough."
+     " (17–4)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "POR",
     2027
    ],
-   "tpl": "start-fr-since-worst#3",
+   "tpl": "start-fr-since-best#6",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "href": "player/klay-thompson.html?vs=WAS#vs-WAS",
+   "key": "matchup:klay-thompson:WAS|Opp=The Washington Wizards/P=Klay Thompson/a=an/opp=the Washington Wizards/pct=82.6%/rec=19–4/tries=only 19 times in 23 tries/won=19 of 23",
    "parts": [
     [
-     "No wins yet for the Milwaukee Bucks with "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
+     "Klay Thompson",
+     "player/klay-thompson.html",
      1
     ],
     [
-     " playing. They're 0–12 with him."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#2",
-   "type": "split"
-  },
-  {
-   "href": "player/jayson-tatum.html?vs=CHA#vs-CHA",
-   "key": "matchup:jayson-tatum:CHA|Opp=The Charlotte Hornets/P=Jayson Tatum/a=an/opp=the Charlotte Hornets/pct=82.8%/rec=24–5/tries=only 24 times in 29 tries/won=24 of 29",
-   "parts": [
-    [
-     "The Charlotte Hornets have been a good matchup for "
+     " faces the Washington Wizards tonight. His teams are "
     ],
     [
-     "Jayson Tatum",
-     "player/jayson-tatum.html",
-     1
-    ],
-    [
-     ". His teams are "
-    ],
-    [
-     "24–5",
-     "player/jayson-tatum.html?vs=CHA#vs-CHA",
+     "19–4",
+     "player/klay-thompson.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against them, and they play tonight."
+     " against them, an 82.6% win rate."
     ]
    ],
-   "pid": "1628369",
+   "pid": "202691",
    "team": null,
-   "tpl": "tonight-good#7",
+   "tpl": "tonight-good#0",
    "type": "matchup"
   },
   {
-   "href": "player/payton-pritchard.html?vs=CHA#vs-CHA",
-   "key": "matchup:payton-pritchard:CHA|Opp=The Charlotte Hornets/P=Payton Pritchard/a=an/opp=the Charlotte Hornets/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "href": "player/bam-adebayo.html?vs=WAS#vs-WAS",
+   "key": "matchup:bam-adebayo:WAS|Opp=The Washington Wizards/P=Bam Adebayo/a=an/opp=the Washington Wizards/pct=80.0%/rec=24–6/tries=only 24 times in 30 tries/won=24 of 30",
    "parts": [
     [
-     "Payton Pritchard",
-     "player/payton-pritchard.html",
+     "Bam Adebayo",
+     "player/bam-adebayo.html",
      1
     ],
     [
-     " takes on the Charlotte Hornets tonight, a matchup his teams have won "
+     "'s teams are "
     ],
     [
-     "17 of 21",
-     "player/payton-pritchard.html?vs=CHA#vs-CHA",
+     "24–6",
+     "player/bam-adebayo.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " times."
+     " against the Washington Wizards, who they play tonight."
     ]
    ],
-   "pid": "1630202",
+   "pid": "1628389",
    "team": null,
-   "tpl": "tonight-good#4",
+   "tpl": "tonight-good#1",
    "type": "matchup"
   },
   {
-   "href": "lists/teammate-swings.html#as-andrew-nembhard--tyrese-haliburton",
-   "key": "mates:drop:andrew-nembhard:tyrese-haliburton|P=Andrew Nembhard/Q=Tyrese Haliburton/gap=26.1/o=17–31/op=35.4%/t=104–65/tag=the No. 6 drop for an active player/tp=61.5%",
+   "href": "lists/teammate-swings.html#as-tj-mcconnell--tyrese-haliburton",
+   "key": "mates:drop:tj-mcconnell:tyrese-haliburton|P=TJ McConnell/Q=Tyrese Haliburton/gap=23.6/o=14–28/op=33.3%/t=107–81/tag=the No. 9 drop for an active player/tp=56.9%",
    "parts": [
     [
-     "Andrew Nembhard",
-     "player/andrew-nembhard.html",
-     1
-    ],
-    [
-     "'s teams are 104–65 (61.5%) with "
+     "With "
     ],
     [
      "Tyrese Haliburton",
@@ -150,44 +129,52 @@
      0
     ],
     [
-     " and 17–31 (35.4%) without him, 26.1 points lower. That's "
+     ", "
     ],
     [
-     "the No. 6 drop for an active player",
-     "lists/teammate-swings.html#as-andrew-nembhard--tyrese-haliburton",
+     "TJ McConnell",
+     "player/tj-mcconnell.html",
+     1
+    ],
+    [
+     "'s teams win 56.9% of the time. Without him, 33.3%. That 23.6-point gap is "
+    ],
+    [
+     "the No. 9 drop for an active player",
+     "lists/teammate-swings.html#as-tj-mcconnell--tyrese-haliburton",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1629614",
+   "pid": "204456",
    "team": null,
-   "tpl": "mates-drop#0",
+   "tpl": "mates-drop#2",
    "type": "mates"
   },
   {
-   "href": "seasons/2012-13.html#t-MIA",
-   "key": "onthisday:2013:MIA|AP=A/ap=a/final=66–16/pace=66/rec=12–3/season=2012-13/team=Miami Heat",
+   "href": "seasons/2015-16.html#t-SAS",
+   "key": "onthisday:2016:SAS|AP=A/ap=a/final=67–15/pace=67/rec=16–4/season=2015-16/team=San Antonio Spurs",
    "parts": [
     [
-     "Remember the 2012-13 "
+     "The 2015-16 "
     ],
     [
-     "Miami Heat",
-     "seasons/2012-13.html#t-MIA",
+     "San Antonio Spurs",
+     "seasons/2015-16.html#t-SAS",
      1
     ],
     [
-     "? On this date they were 12–3, on the way to a 66–16 finish and a title."
+     " were 16–4 on this date. They finished 67–15, a 67-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "MIA",
-    2013
+    "SAS",
+    2016
    ],
-   "tpl": "archive-title#3",
+   "tpl": "archive-pace#1",
    "type": "onthisday"
   }
  ],
@@ -320,6 +307,14 @@
    "matchup:payton-pritchard:CHA|Opp=The Charlotte Hornets/P=Payton Pritchard/a=an/opp=the Charlotte Hornets/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
    "mates:drop:andrew-nembhard:tyrese-haliburton|P=Andrew Nembhard/Q=Tyrese Haliburton/gap=26.1/o=17–31/op=35.4%/t=104–65/tag=the No. 6 drop for an active player/tp=61.5%",
    "onthisday:2013:MIA|AP=A/ap=a/final=66–16/pace=66/rec=12–3/season=2012-13/team=Miami Heat"
+  ],
+  "2026-12-03": [
+   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "start:best:POR:21|Team=The Portland Trail Blazers/n=21/rec=14–7/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–4",
+   "matchup:klay-thompson:WAS|Opp=The Washington Wizards/P=Klay Thompson/a=an/opp=the Washington Wizards/pct=82.6%/rec=19–4/tries=only 19 times in 23 tries/won=19 of 23",
+   "matchup:bam-adebayo:WAS|Opp=The Washington Wizards/P=Bam Adebayo/a=an/opp=the Washington Wizards/pct=80.0%/rec=24–6/tries=only 24 times in 30 tries/won=24 of 30",
+   "mates:drop:tj-mcconnell:tyrese-haliburton|P=TJ McConnell/Q=Tyrese Haliburton/gap=23.6/o=14–28/op=33.3%/t=107–81/tag=the No. 9 drop for an active player/tp=56.9%",
+   "onthisday:2016:SAS|AP=A/ap=a/final=67–15/pace=67/rec=16–4/season=2015-16/team=San Antonio Spurs"
   ]
  }
 }
