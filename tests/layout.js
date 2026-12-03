@@ -262,6 +262,44 @@ server.listen(0, async () => {
       await page.close();
     }
   }
+  // phones (360 and 390): in the teammate section and the swings list no value splits across lines: every number
+  // (record, percentage, season, rank, gap) on one line, and a record and its percentage on the same line
+  for (const rel of ['player/bill-russell.html', 'player/draymond-green.html', 'player/john-stockton.html',
+                     'player/lebron-james.html', 'player/jabari-smith.html', 'lists/teammate-swings.html', 'lists/teammate-swings.html?f=all']) {
+    for (const w of [360, 390]) {
+      const page = await browser.newPage({ viewport: { width: w, height: 900 } });
+      await page.goto(`http://localhost:${port}/${rel}`, { waitUntil: rel.includes('?') ? 'networkidle' : 'load' });
+      for (const tab of ['g', 'gap']) {
+        const btn = await page.$(`#mates .msort button[data-k="${tab}"]`);
+        if (btn) await btn.click();
+        const probs = await page.evaluate(() => {
+          const out = [], lines = rs => new Set([...rs].filter(x => x.width > 0).map(x => Math.round(x.top))).size;
+          const roots = [...document.querySelectorAll('#mates, ol.swl')];
+          roots.forEach(root => {
+            const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), re = /[+\-−]?\$?\d[\d,.–:-]*%?/g;
+            let t;
+            while ((t = tw.nextNode())) {
+              if (!t.parentElement.getClientRects().length) continue;
+              let m; re.lastIndex = 0;
+              while ((m = re.exec(t.data))) {
+                const rg = document.createRange(); rg.setStart(t, m.index); rg.setEnd(t, m.index + m[0].length);
+                if (lines(rg.getClientRects()) > 1) out.push(`"${m[0]}" split across lines`);
+              }
+            }
+          });
+          document.querySelectorAll('#mates .mrec .mono + .pc').forEach(pc => {
+            const a = pc.previousElementSibling.getBoundingClientRect(), c = pc.getBoundingClientRect();
+            if (Math.abs(a.top - c.top) > 2) out.push(`"${pc.previousElementSibling.textContent} ${pc.textContent}" on two lines`);
+          });
+          return [...new Set(out)];
+        });
+        probs.slice(0, 4).forEach(x => bad.push(`${rel} (${tab}) at ${w}px: ${x}`));
+        n++;
+        if (!(await page.$('#mates'))) break;
+      }
+      await page.close();
+    }
+  }
   await browser.close();
   server.close();
   console.log(`${n} page/width checks, ${bad.length} problems`);
