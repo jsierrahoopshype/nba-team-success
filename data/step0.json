@@ -8,7 +8,7 @@
   "file": "awards.json",
   "first": 1947,
   "last": 2027,
-  "rows": 10657,
+  "rows": 10658,
   "rows_by_season": {
    "2025": 203,
    "2026": 207,
@@ -3353,7 +3353,7 @@
   "nba-boxscores": "05efb8f 2026-11-17",
   "nba-career-map": "a7f4d78 2026-11-17",
   "nba-headshots": "9d46952d 2026-11-16",
-  "nba-player-data": "089083c 2026-12-03"
+  "nba-player-data": "85add5c 2026-12-03"
  },
  "standings": {
   "atl_2024_trailing": [
