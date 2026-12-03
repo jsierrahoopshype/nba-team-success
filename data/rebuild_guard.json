@@ -1,0 +1,6 @@
+{
+ "boards": ["titles", "playoff-trips", "deepest-run", "playoff-wins", "combined-wins"],
+ "pending": ["daily_story", "fun_facts"],
+ "reason": "Dec 2026 rebuild: titles from awards.json and playoff credit only for the team he finished the season with. These boards (and the fun facts' playoff-drought streaks, which read the same playoff rule) changed without any game being played.",
+ "types": ["streak"]
+}

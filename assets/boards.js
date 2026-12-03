@@ -65,19 +65,17 @@
       if (t[0] / (t[0] + t[1]) > 0.5) winning++;
       rk += t[2];
       adj += t[3] > 1 ? (t[2] - 1) / (t[3] - 1) : 0;
-      var best = null;
-      for (i = 0; i < lst.length; i++) {
-        var y = lst[i];
-        if (y === end || y[8]) {
-          var tt = teams[y[1] + "-" + sy];
-          if (best === null || DEPTH[tt[4]] > DEPTH[best[4]]) best = tt;
-        }
-      }
+      // only the team he finished the season with (boards.py / analysis.playoff_result)
+      var best = end[7] ? (teams[(end.length > 15 ? end[15] : end[1]) + "-" + sy] || null) : null;
       var d = best ? DEPTH[best[4]] : 0;
       if (d >= 1) trips++;
-      if (best && best[4] === 6) { titles++; years.push(sy); }
       if (d > deep) { deep = d; deepn = 1; } else if (d === deep) deepn++;
     });
+    // titles: awards.json (row[7]: [[season, champion franchise], ...]), in the view's years / team
+    (row[7] || []).forEach(function (t) {
+      if (lo <= t[0] && t[0] <= hi && (!team || t[1] === team)) { titles++; years.push(t[0]); }
+    });
+    if (titles) { deep = 5; deepn = titles; }                // every title is a title run (boards.py)
     var n = order.length - liveN;
     return { pid: row[0], slug: row[1], name: row[2], hs: row[6] || "", w: w, l: l, ow: ow, ol: ol, gp: w + l, gm: ow + ol, wl: w - l,
       pct: (w + l) ? w / (w + l) : null, seasons: f.noas ? n + liveN : n, winning: winning, wshare: n ? winning / n : null, trips: trips,

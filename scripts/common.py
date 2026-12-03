@@ -209,3 +209,28 @@ def pct(w, l):
 
 
 SIXTY_PACE = 60 / 82   # .7317: a 60-win pace
+
+
+# ---- rebuild guard ("Last night" and fun facts) ------------------------------------------------------
+# data/rebuild_guard.json is written by hand with a rebuild that changes numbers by itself (not through
+# games): {"pending": ["daily_story", "fun_facts"], "boards": [...], "types": [...], "reason": "..."}.
+# On each script's first run that writes a list after it, rank-change items on those boards (and items of
+# those types) are left out, so the rebuild's own rank moves are never reported as last night's news;
+# the script then takes itself off "pending". Rank moves from real games on other boards still show.
+REBUILD_GUARD = os.path.join(DATA, "rebuild_guard.json")
+
+
+def rebuild_skip(script):
+    """(boards, types) to leave out on this script's first run after a rebuild; (set(), set()) otherwise."""
+    g = load_json(REBUILD_GUARD, {})
+    if script not in g.get("pending", []):
+        return set(), set()
+    return set(g.get("boards", [])), set(g.get("types", []))
+
+
+def rebuild_done(script):
+    """This script's first run after the rebuild wrote its list: take it off "pending"."""
+    g = load_json(REBUILD_GUARD, {})
+    if script in g.get("pending", []):
+        g["pending"] = [x for x in g["pending"] if x != script]
+        dump_json(REBUILD_GUARD, g, compact=False)

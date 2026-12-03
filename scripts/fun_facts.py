@@ -26,7 +26,7 @@ import boards as B  # noqa: E402
 import phrasing as PH  # noqa: E402
 import teammates as TM  # noqa: E402
 from common import (CURRENT_SEASON, DATA, LAST_COMPLETE, dump_json, franchise_name,  # noqa: E402
-                    load_json, season_label)
+                    load_json, rebuild_done, rebuild_skip, season_label)
 
 EN, MINUS = "–", "−"
 MAX_FACTS, MIN_FACTS = 8, 6
@@ -410,6 +410,13 @@ def build(date):
                 break
 
     # ---- pick: caps per type, then fill to 8 --------------------------------------------------
+    # a rebuild's own rank moves are not news (common.rebuild_skip: first strip after it)
+    skip_boards, skip_types = rebuild_skip("fun_facts")
+    if skip_boards or skip_types:
+        n0 = len(cands)
+        cands = [c for c in cands if c[2]["type"] not in skip_types and
+                 not (c[2]["type"] == "pass" and c[2]["key"].split(":")[1] in skip_boards)]
+        print(f"rebuild guard: left out {n0 - len(cands)} fact(s) on {', '.join(sorted(skip_boards | skip_types))}")
     cands.sort(key=lambda c: (c[0], c[1]))
     # passes moved to the daily "Last night" list (daily_story.py); fun facts keep the season-scale items
     caps = {"pass": 0, "start": 2, "split": 2, "matchup": 2, "streak": 2, "mates": 2, "onthisday": 1}
@@ -453,6 +460,8 @@ def build(date):
     out = {"date": date, "cutoff": through, "against": against, "facts": picked, "history": dict(sorted(hist.items()))}
     changed = dump_json(os.path.join(DATA, "facts.json"), out, compact=False)
     print(("CHANGED" if changed else "UNCHANGED"), "facts for", date, ":", ", ".join(f["type"] for f in picked))
+    if changed:
+        rebuild_done("fun_facts")
     return changed
 
 

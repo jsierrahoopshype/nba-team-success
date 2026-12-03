@@ -52,7 +52,7 @@ BOARDS = {
     "playoff-trips": {
         "title": "Most playoff trips: NBA career leaderboard",
         "h1": "Playoff trips",
-        "desc": "Seasons in which he played a playoff game or finished the season with a playoff team, and their share of his seasons. Play-in losses are not trips.",
+        "desc": "Seasons in which he finished the season with a playoff team, and their share of his seasons. In a season with more than one team, only the team he finished with counts. Play-in losses are not trips.",
         "card": "Playoff trips",
         "sorts": {"trips": ("Playoff trips", "desc", {}), "tshare": ("Share", "desc", {"ms": 5})},
         "cols": ["trips", "seasons", "tshare"],
@@ -68,7 +68,7 @@ BOARDS = {
     "titles": {
         "title": "Most NBA titles: career leaderboard",
         "h1": "Titles",
-        "desc": "Championships won by the team he played for, counted when he played a playoff game for the champion or finished the season with it.",
+        "desc": "NBA titles he won: the champion's players, from the HoopsMatic awards data. A player traded, waived or retired before the playoffs gets no title; one on the title team who did not play gets it.",
         "card": "Titles",
         "sorts": {"titles": ("Titles", "desc", {})},
         "cols": ["titles", "seasons", "years"],
@@ -133,9 +133,13 @@ COL_LABEL = {"w": "Wins", "l": "Losses", "pct": "Win %", "gp": "Games in this vi
 def compact(d, cur, help_doc=None, partial_years=()):
     """Build assets/board.json: team table + one row per player, completed seasons plus the live
     season (team entries with live = 1: in W-L totals, never in season counts).
+    Row: [pid, slug, name, active, All-Star seasons, stints, headshot, titles [[season, champion], ...]].
     Stint: [season, franchise, g, w, l, ow, ol, endTeam, played playoffs, last date,
             no All-Star teammate (1/0), he was an All-Star (1/0), honors missing (1/0),
-            playoff wins, playoff losses (his teams' record in the playoff games he played for that team)].
+            playoff wins, playoff losses (his teams' record in the playoff games he played for the team
+            he finished the season with; 0 on the other stints of a season),
+            and, only when he finished the season with a team he played only playoff games for, that franchise].
+    Titles come from awards.json, not from the rosters.
     "Honors missing" = that season's All-Stars are not in the awards data (awards.json in nba-player-data)
     or it has no teammate-help rows yet (the season in progress on 2026-11-19). The no-All-Star board
     leaves those team-seasons out instead of counting them as "no All-Star"; they come back on their own
@@ -162,14 +166,27 @@ def compact(d, cur, help_doc=None, partial_years=()):
             last = int((s.get("last") or "0").replace("-", ""))
             mates = hs.get(pid, {}).get(f"{s['f']}-{s['s']}", [0, 0, 0, []])[3]
             noas = 0 if any("All-Star" in m[4] for m in mates) else 1
-            st.append([s["s"], s["f"], s["g"], s["w"], s["l"], s["ow"], s["ol"],
-                       1 if s.get("endTeam") else 0, 1 if (s.get("po") and s["po"]["g"] > 0) else 0, last,
-                       noas, 1 if s["s"] in allstar else 0, 0 if s["s"] in known else 1,
-                       (s.get("po") or {}).get("w", 0), (s.get("po") or {}).get("l", 0)])
+            # playoffs: credited only to the team he finished the season with (his end stint; if he
+            # then played only playoff games for another team, that team: index 15)
+            # a season his end team won the title without him (analysis.Data: "noTitle") gets no credit:
+            # index 7 is then 0 ("the team he is credited with finishing the season with")
+            end = bool(s.get("endTeam")) and not s.get("noTitle")
+            fin = s.get("poEnd") or s
+            po = (fin.get("po") or {}) if end else {}
+            row = [s["s"], s["f"], s["g"], s["w"], s["l"], s["ow"], s["ol"],
+                   1 if end else 0, 1 if po.get("g") else 0, last,
+                   noas, 1 if s["s"] in allstar else 0, 0 if s["s"] in known else 1,
+                   po.get("w", 0), po.get("l", 0)]
+            if end and s.get("poEnd"):
+                row.append(fin["f"])
+            st.append(row)
         if not st:
             continue
         face = v.get("hs") if v.get("hs") and os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "hs", v["hs"])) else ""
-        rows.append([pid, v["slug"], v["name"], 1 if pid in active else 0, p.get("as", []), st, face])
+        # titles (awards.json, scripts/titles.py): [[season, champion franchise], ...], completed seasons
+        champ = {t["s"]: t["f"] for t in d.teams.values() if t.get("po") == "Champion"}
+        tl = [[y, champ[y]] for y in d.title_years(pid) if y in champ]
+        rows.append([pid, v["slug"], v["name"], 1 if pid in active else 0, p.get("as", []), st, face, tl])
     rows.sort(key=lambda r: int(r[0]))
     return {"t": teams, "p": rows, "first": 1947, "last": CURRENT_SEASON, "complete": LAST_COMPLETE,
             "through": d.through}
@@ -243,22 +260,21 @@ def player_metrics(row, teams, flt):
             winning += 1
         rk.append(t[2])
         adj.append((t[2] - 1) / (t[3] - 1) if t[3] > 1 else 0.0)
-        best = None
-        for x in lst:                                         # same order as analysis.playoff_result
-            if x is end or x[8]:
-                tt = teams[f"{x[1]}-{sy}"]
-                if best is None or DEPTH[tt[4]] > DEPTH[best[4]]:
-                    best = tt
+        # analysis.playoff_result: only the team he finished the season with (none when filtered out)
+        best = teams.get(f"{end[15] if len(end) > 15 else end[1]}-{sy}") if end[7] else None
         dpt = DEPTH[best[4]] if best else 0
         if dpt >= 1:
             trips += 1
-        if best and best[4] == 6:
-            titles += 1
-            title_years.append(sy)
         if dpt > deep:
             deep, deepn = dpt, 1
         elif dpt == deep:
             deepn += 1
+    for y, f in (row[7] if len(row) > 7 else []):           # titles: awards.json, in the view's years / team
+        if lo <= y <= hi and (not team or f == team):
+            titles += 1
+            title_years.append(y)
+    if titles:                                               # every title is a title run (deepest = 5)
+        deep, deepn = 5, titles
     n = len(by) - live_n
     return {"pid": pid, "slug": slug, "name": name, "w": w, "l": l, "ow": ow, "ol": ol,
             "gp": w + l, "gm": ow + ol, "wl": w - l, "pct": (w / (w + l)) if w + l else None,
