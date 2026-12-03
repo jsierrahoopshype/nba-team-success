@@ -574,3 +574,27 @@ details > summary{min-height:44px;padding:.7rem 0;box-sizing:border-box;cursor:p
 @media(min-width:900px) and (pointer:coarse){.swl .cmp{padding:.75rem .1rem;margin:-.75rem 0}}
 /* homepage with/without: a single box (the other had no rows) takes the full width */
 .dgrid.one{grid-template-columns:minmax(0,1fr)}
+
+/* leaderboards (Dec 2026): full names on one line, narrow number columns, season lists wrap inside their cell */
+.tt.board[data-board] td{overflow-wrap:normal;word-break:normal}
+.tt.board[data-board] td.ylist{text-align:left;white-space:normal}
+.tt.board[data-board] td.ylist .ys{white-space:nowrap}
+@media(max-width:1099px){
+  /* card: rank, name, then the season list right under the name, then the numbers */
+  .tt.board[data-board] tbody tr{display:flex;flex-direction:column}
+  .tt.board[data-board] tbody td{order:3}
+  .tt.board[data-board] tbody td:first-child{order:0;width:auto}
+  .tt.board[data-board] tbody td[data-l="Player"]{order:1}
+  .tt.board[data-board] tbody td.ylist{order:2;display:block;font-size:.74rem;line-height:1.45}
+  .tt.board[data-board] tbody td.ylist::before{content:attr(data-l) ": "}
+  .tt.board[data-board] tbody td{padding:.22rem 0}
+}
+@media(min-width:1100px){
+  .tt.board[data-board] td,.tt.board[data-board] th{white-space:nowrap;width:1%}
+  .tt.board[data-board] td{height:auto;padding:.35rem .55rem}
+  .tt.board[data-board] td:first-child,.tt.board[data-board] th:first-child{width:1%}
+  .tt.board[data-board] td[data-l="Player"]{white-space:nowrap;width:100%}
+  .tt.board[data-board]:has(td.ylist) td[data-l="Player"]{width:auto}
+  .tt.board[data-board] td.ylist{white-space:normal;width:100%;min-width:12rem;line-height:1.45}
+  .tt.board[data-board] th.lsth{text-align:left}
+}

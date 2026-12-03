@@ -161,6 +161,7 @@
   function signed(n) { return (n > 0 ? "+" : (n < 0 ? MINUS : "")) + Math.abs(n).toLocaleString("en-US"); }
   function wl(w, l) { return (w + l) ? w + EN + l : "N/A"; }
   function label(sy) { return (sy - 1) + "-" + String(sy).slice(-2); }
+  var LIST_COLS = { years: 1 };      // board columns holding a list of seasons (build_site.LIST_COLS)
   function cell(col, m) {
     switch (col) {
       case "w": return [m.w, m.w.toLocaleString("en-US")];
@@ -233,7 +234,16 @@
       x.setAttribute("data-l", DEF.labels[c]);
       x.className = "mono";
       if (v[0] !== null) x.setAttribute("data-value", v[0]);
-      x.textContent = v[1];
+      if (LIST_COLS[c] && m[c].length) {
+        // a list of seasons: each season unbreakable, the list wraps between them (build_site.board_row_html)
+        x.className = "mono ylist";
+        v[1].split(", ").forEach(function (t, i) {
+          if (i) x.appendChild(document.createTextNode(", "));
+          var sp = document.createElement("span"); sp.className = "ys"; sp.textContent = t; x.appendChild(sp);
+        });
+      } else {
+        x.textContent = v[1];
+      }
       tr.appendChild(x);
     });
     return tr;

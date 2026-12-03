@@ -184,6 +184,46 @@ server.listen(0, async () => {
       await page.close();
     }
   }
+  // leaderboards: no cell content wider than its column; at 1280 px every name on one line and every
+  // season of a list column shown inside its cell; at 390 px the season list sits right under the name
+  const boards = fs.readdirSync(path.join(ROOT, 'lists')).filter(f => f.endsWith('.html') &&
+    fs.readFileSync(path.join(ROOT, 'lists', f), 'utf8').includes('class="tt board"'));
+  for (const f of boards) {
+    for (const w of [390, 1280]) {
+      const page = await browser.newPage({ viewport: { width: w, height: 900 } });
+      await page.goto(`http://localhost:${port}/lists/${f}`, { waitUntil: 'load' });
+      const probs = await page.evaluate(() => {
+        const out = [], wide = innerWidth >= 1100;
+        document.querySelectorAll('table.board tbody tr').forEach(tr => {
+          if (!tr.getClientRects().length) return;
+          tr.querySelectorAll('td').forEach(td => {
+            if (td.scrollWidth > td.clientWidth + 1) out.push(`${td.dataset.l} cell overflows (${td.scrollWidth} > ${td.clientWidth})`);
+            const r = td.getBoundingClientRect();
+            td.querySelectorAll('.ys, .tmn a').forEach(x => {
+              const q = x.getBoundingClientRect();
+              if (q.right > r.right + 1 || q.left < r.left - 1) out.push(`${td.dataset.l}: "${x.textContent}" outside its cell`);
+            });
+          });
+          const a = tr.querySelector('td[data-l="Player"] .tmn a');
+          if (wide && a) {
+            const rg = document.createRange(); rg.selectNodeContents(a);
+            const tops = new Set([...rg.getClientRects()].map(x => Math.round(x.top)));
+            if (tops.size > 1 && a.textContent.length < 26) out.push(`name "${a.textContent}" on ${tops.size} lines`);
+          }
+          const lst = tr.querySelector('td.ylist'), pl = tr.querySelector('td[data-l="Player"]');
+          if (!wide && lst && pl) {
+            const tds = [...tr.querySelectorAll('td')].sort((x, y) => x.getBoundingClientRect().top - y.getBoundingClientRect().top);
+            if (tds.indexOf(lst) !== tds.indexOf(pl) + 1) out.push(`season list not under "${pl.innerText.trim()}"`);
+            if (getComputedStyle(lst).textAlign !== 'left') out.push('season list not left-aligned');
+          }
+        });
+        return out;
+      });
+      [...new Set(probs)].slice(0, 6).forEach(x => bad.push(`lists/${f} at ${w}px: ${x}`));
+      n++;
+      await page.close();
+    }
+  }
   await browser.close();
   server.close();
   console.log(`${n} page/width checks, ${bad.length} problems`);

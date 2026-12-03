@@ -2655,12 +2655,20 @@ def board_cell(col, m):
     raise KeyError(col)
 
 
+LIST_COLS = {"years"}            # board columns holding a list of seasons (class "ylist": wraps, left-aligned)
+
+
 def board_row_html(s, r, tied, m, cols, up):
     cells = [f'<td data-l="Rank" class="mono" data-value="{r}">{r}</td>',
              f'<td data-l="Player"><span class="tmn">{s.pic(m["pid"], up, "sm")} {s.plink(m["pid"], up)}</span></td>']
     for c in cols:
         v, txt = board_cell(c, m)
         dv = "" if v is None else f' data-value="{e(v)}"'
+        if c in LIST_COLS and m[c]:
+            # a list of seasons: each season unbreakable, the list wraps between them (boards.js row())
+            items = ", ".join(f'<span class="ys">{e(x)}</span>' for x in txt.split(", "))
+            cells.append(f'<td data-l="{e(B.COL_LABEL[c])}" class="mono ylist"{dv}>{items}</td>')
+            continue
         cells.append(f'<td data-l="{e(B.COL_LABEL[c])}" class="mono"{dv}>{e(txt)}</td>')
     return f'<tr id="p-{e(m["slug"])}">' + "".join(cells) + "</tr>"
 
@@ -2730,7 +2738,8 @@ def career_board_page(s, key):
             a = ' aria-sort="' + ("ascending" if dfn["sorts"][c][1] == "asc" else "descending") + '"' if c == sort else ""
             heads.append(f'<th scope="col" data-sort="{c}"{a}><button type="button">{e(B.COL_LABEL[c])}</button></th>')
         else:
-            heads.append(f'<th scope="col">{e(B.COL_LABEL[c])}</th>')
+            lc = ' class="lsth"' if c in LIST_COLS else ""
+            heads.append(f'<th scope="col"{lc}>{e(B.COL_LABEL[c])}</th>')
     rows = [board_row_html(s, r, tied, m, cols, up) for r, tied, m in ranked[:100]]
     defjs = json.dumps({"sorts": {k: list(v) for k, v in dfn["sorts"].items()}, "cols": cols,
                         "labels": B.COL_LABEL, "noas": 1 if dfn.get("noas") else 0, "live": 1 if key in B.LIVE_BOARDS else 0,
