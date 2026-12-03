@@ -1067,21 +1067,22 @@ def mates_section(s, pid, up):
         else:
             gap_txt = f'<span class="{cls_gap(-g)}">{pts_txt(-g)}</span>'
         cmp_ok = s.has_hist(pid) and s.has_hist(b)
+        # the Compare cell is always there (empty without a compare page), so every row has the same columns
         cmp = (f'<a class="more-btn" href="{mate_compare_href(s, up, pid, b)}">Compare</a>' if cmp_ok else "")
         rows.append(
             f'<li class="mate" data-g="{sum(r["t"])}" data-gap="{"" if few or g is None else f"{abs(g):.6f}"}">'
-            f'{s.pic(b, up, "sm")}<div class="who"><strong>{s.plink(b, up)}</strong>'
-            f'<span class="det">{runs_html(s, mate_runs(s, r["seasons"]))}</span></div>'
+            f'<div class="nm">{s.pic(b, up, "sm")}<div class="who"><strong>{s.plink(b, up)}</strong>'
+            f'<span class="det">{runs_html(s, mate_runs(s, r["seasons"]))}</span></div></div>'
             f'<dl class="mrec"><div><dt>Together</dt><dd>{mate_rec(r["t"])}</dd></div>'
             f'<div><dt>Without him</dt><dd>{mate_rec(r["o"])}</dd></div>'
-            f'<div><dt>Gap</dt><dd>{gap_txt}</dd></div></dl>{cmp}</li>')
+            f'<div><dt>Gap</dt><dd>{gap_txt}</dd></div></dl><div class="mcmp">{cmp}</div></li>')
     if not rows:
         return ""
     return f"""<section id="mates"><h2 id="cap-mates">With and without his teammates</h2>
 <p class="note">His {len(rows)} teammates with the most regular-season games together. "Together" is the team's record in the games both played for it; "Without him" is the team's record in the games {e(name)} played for that team while the teammate was on it (between the teammate's first and last game for the team, the appearance span) and the teammate did not play. Fewer than {TM.TOO_FEW_WITHOUT} games without him: no gap. Games through {e(nice_date(s.through))}. <a href="{up}how-we-count.html#teammates">How we count</a>.</p>
 <div class="seg msort" role="group" aria-label="Sort teammates" hidden><button type="button" class="pill" data-k="g" aria-pressed="true">Most games together</button><button type="button" class="pill" data-k="gap" aria-pressed="false">Biggest gap</button></div>
 <ol class="mates">{"".join(rows)}</ol>
-<p class="more"><a href="{up}lists/{SWINGS_KEY}.html">{SWINGS_TITLE}</a></p>
+<h2 class="msw"><a href="{up}lists/{SWINGS_KEY}.html">{SWINGS_TITLE}</a></h2>
 <script src="{up}assets/mates.js" defer></script></section>"""
 
 
@@ -1621,7 +1622,7 @@ def help_panel(s, pid, up):
     rank = f'<span class="rk">{B.rank_label(rk[0], rk[2])} of {rk[1]:,} (300+ games, most help = #1) · {B.SCOPE_DONE}</span>' if rk else ""
     return f"""<section class="help"><h2>Teammate help</h2>
 <div class="cards"><div class="card"><span class="lbl">Help per season</span><span class="big">{a['help']:.1f}</span><span class="sub">same-season honors of teammates</span>{rank}</div></div>
-{('<div class="box" style="margin-top:.45rem"><div class="boxhead">Most of it came from <a href="#cap-help">by season</a></div><ul class="rows">' + tops + '</ul></div>') if tops else '<p class="note">No honored teammate in any season: help 0.</p>'}
+{('<div class="box" style="margin-top:.45rem"><div class="boxhead">Most of it came from <a href="#cap-help">by season</a></div><ul class="rows came">' + tops + '</ul></div>') if tops else '<p class="note">No honored teammate in any season: help 0.</p>'}
 {sim}
 </section>"""
 

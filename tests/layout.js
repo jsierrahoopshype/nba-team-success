@@ -224,6 +224,44 @@ server.listen(0, async () => {
       await page.close();
     }
   }
+  // With and without his teammates (both sort tabs): every row on one grid, photo or not. Names start
+  // at one x, the Together / Without him / Gap columns line up, Compare buttons share one x on desktop
+  // and the gap is one line there. Same name rule for "Most of it came from" and the swings list.
+  for (const rel of ['player/bill-russell.html', 'player/draymond-green.html', 'player/michael-jordan.html',
+                     'player/lebron-james.html', 'lists/teammate-swings.html?f=all']) {
+    for (const w of [390, 1280]) {
+      const page = await browser.newPage({ viewport: { width: w, height: 900 } });
+      await page.goto(`http://localhost:${port}/${rel}`, { waitUntil: rel.includes('?') ? 'networkidle' : 'load' });
+      for (const tab of ['g', 'gap']) {
+        const btn = await page.$(`#mates .msort button[data-k="${tab}"]`);
+        if (btn) await btn.click();
+        const probs = await page.evaluate(() => {
+          const out = [], wide = innerWidth >= 900;
+          const xs = (rows, sel) => new Set(rows.map(r => r.querySelector(sel)).filter(Boolean)
+            .map(x => Math.round(x.getBoundingClientRect().left)));
+          const lis = [...document.querySelectorAll('#mates ol.mates > li')];
+          if (lis.length) {
+            if (xs(lis, '.who').size > 1) out.push('teammate names start at different x');
+            for (const k of [1, 2, 3]) if (xs(lis, `.mrec > div:nth-child(${k})`).size > 1) out.push(`teammate column ${k} not aligned`);
+            if (wide && xs(lis, '.more-btn').size > 1) out.push(`Compare buttons at ${[...xs(lis, '.more-btn')].join(', ')}`);
+            if (wide) lis.forEach(li => {
+              const dd = li.querySelector('.mrec > div:nth-child(3) dd'), rg = document.createRange();
+              rg.selectNodeContents(dd);
+              if (new Set([...rg.getClientRects()].map(x => Math.round(x.top))).size > 1) out.push(`gap on two lines: ${dd.textContent}`);
+            });
+          }
+          const came = [...document.querySelectorAll('.rows.came > li')];
+          if (xs(came, '.who').size > 1) out.push('"Most of it came from" names start at different x');
+          const sw = [...document.querySelectorAll('ol.swl > li')].filter(li => li.getClientRects().length);
+          if (xs(sw, '.pr').size > 1) out.push('swing names start at different x');
+          return [...new Set(out)];
+        });
+        probs.slice(0, 4).forEach(x => bad.push(`${rel} (${tab}) at ${w}px: ${x}`));
+        n++;
+      }
+      await page.close();
+    }
+  }
   await browser.close();
   server.close();
   console.log(`${n} page/width checks, ${bad.length} problems`);
