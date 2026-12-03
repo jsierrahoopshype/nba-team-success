@@ -619,3 +619,11 @@ ol.mates .more-btn{grid-column:auto;justify-self:start}
 section>h2.msw a{color:inherit}
 /* "Most of it came from" (Teammate help): a row without a photo keeps the photo's space, so names line up */
 .rows.came>li:not(:has(>.hs))>.who{margin-left:calc(26px + .55rem)}
+/* phones: a record and its percentage stay on one line, never split inside a value (fits the longest, "618–229 73.0%",
+   at 360px); seasons and ranks never split at their hyphen */
+ol.mates .mrec .mono,ol.mates .mrec .pc,ol.mates .det .mono,.swl .rk{white-space:nowrap}
+@media(max-width:899px){
+  ol.mates li{padding-left:.6rem;padding-right:.6rem}
+  ol.mates .mrec{column-gap:.3rem}
+  ol.mates .mrec dd{font-size:13px}
+  .swl>li{grid-template-columns:1.6rem 32px minmax(0,1fr) auto}}
