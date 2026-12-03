@@ -33,6 +33,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (DATA, ERAS, FIRST_SEASON, LAST_COMPLETE, RAMIRO_FIRST, SRC,  # noqa: E402
                     NAME_ALIASES, STANDINGS_CODE_FIX, base_name, dump_json, era_lookup, norm_name,
                     slugify)
+import titles  # noqa: E402
 
 BOX = os.path.join(SRC, "nba-boxscores", "data")
 PDATA = os.path.join(SRC, "nba-player-data")
@@ -60,6 +61,10 @@ step0 = {}
 ZERO_MIN = set()     # (pid, gid, franchise): 0-minute rows in games where minutes were kept
 AWARDS_BY_YEAR = {}  # (RS-Stats name, season) -> [awards with a Teammates Score weight]
 AWARDS_ROWS = []     # raw awards.json rows, for the unmatched-name report
+# personId -> display name, for names every source gets wrong (the box scores call Sun Yue "Sun Sun").
+# Only the display name changes; the slug (page address) stays.
+NAME_FIXES = {k: v for k, v in json.load(open(os.path.join(DATA, "name_fixes.json"), encoding="utf-8")).items()
+              if not k.startswith("_")} if os.path.exists(os.path.join(DATA, "name_fixes.json")) else {}
 
 
 def log(*a):
@@ -849,6 +854,7 @@ def build():
             slug = f"{slug}-{pid}"
         slug_owner[slug] = pid
         clean = re.sub(r"\s*\(\d{4}\)\s*", "", disp).strip()
+        clean = NAME_FIXES.get(str(pid), clean)     # data/name_fixes.json: display names the sources get wrong
         hs = None
         files = ff.get(pid)
         if files:
@@ -1055,6 +1061,7 @@ def build():
         out_players[str(pid)].update(award_fields(info, awards))
     step0["awards"] = awards_report(pid_ids)
     dump_json(os.path.join(DATA, "players.json"), out_players)
+    titles.main()                    # data/titles.json: title seasons from awards.json
     write_gamelogs(games, rows)
     ts_out = {f"{f}-{s}": r for (f, s), r in sorted(tseasons.items())}
     dump_json(os.path.join(DATA, "team_seasons.json"), ts_out)
@@ -1119,6 +1126,7 @@ def awards_only():
     dump_json(os.path.join(DATA, "players.json"), players)
     dump_json(os.path.join(DATA, "meta.json"), meta, compact=False)
     dump_json(os.path.join(DATA, "step0.json"), step0, compact=False)
+    titles.main()                    # data/titles.json: title seasons from awards.json
     log("awards.json:", step0["awards"]["rows"], "rows,", step0["awards"]["first"], "to", step0["awards"]["last"])
     for sy, names in step0["awards"]["unmatched"].items():
         log(f"  {sy} names with no player match: {', '.join(names) or 'none'}")

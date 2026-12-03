@@ -30,7 +30,7 @@ import analysis as A  # noqa: E402
 import boards as B  # noqa: E402
 import phrasing as PH  # noqa: E402
 from common import (CURRENT_SEASON, DATA, LAST_COMPLETE, ROOT, dump_json, era_lookup,  # noqa: E402
-                    franchise_name, load_json, season_label)
+                    franchise_name, load_json, rebuild_done, rebuild_skip, season_label)
 
 # the schedule nba-head-to-head reads for "Tonight's duels" (nba-editorial-bots' public Pages site)
 SCHEDULE = "https://jsierrahoopshype.github.io/nba-editorial-bots/data/schedule_{season}.csv"
@@ -50,6 +50,9 @@ WW_GAP = 0.40                              # ... and a gap of 40+ points, or one
 START_MIN, START_GAP = 8, 10               # team start: 8+ games, franchise best/worst since 10+ seasons ago
 STREAK_MIN, STREAK_GAP = 5, 10             # team streak: 5+ games, the franchise's longest since 10+ seasons ago
 MATCHUP_MIN, MATCHUP_HI, MATCHUP_LO = 15, 0.700, 0.350
+# the board each rank-change item type moves on (the rebuild guard, common.rebuild_skip)
+ITEM_BOARD = {"wins-mark": "career-wins", "wins-pass": "career-wins", "pct-top": "career-wins",
+              "pct-pass": "career-wins", "wl-mark": "wins-minus-losses", "wl-pass": "wins-minus-losses"}
 
 
 def hof_role(p):
@@ -512,6 +515,14 @@ def build(date):
                 *tonight_slots(plink(p), tname(opp), L(wl(w, l), href), w / (w + l)),
                 href, pid=p, scope=B.SCOPE_LIVE)
 
+    # ---- a rebuild's own rank moves are not news (common.rebuild_skip: first list after it) -------
+    skip_boards, skip_types = rebuild_skip("daily_story")
+    if skip_boards or skip_types:
+        n0 = len(items)
+        items = [x for x in items if x[2]["type"] not in skip_types
+                 and ITEM_BOARD.get(x[2]["type"]) not in skip_boards]
+        print(f"rebuild guard: left out {n0 - len(items)} rank-change item(s) on {', '.join(sorted(skip_boards | skip_types))}")
+
     # ---- pick ---------------------------------------------------------------------------------
     items.sort(key=lambda x: (x[0], x[1]))
     picked, seen, npass = [], set(), 0
@@ -570,6 +581,7 @@ def build(date):
     dump_json(os.path.join(DATA, "stories.json"), stories, compact=False)
     draw(entry)
     print("CHANGED list for", date, f"({nice_md(through)} games):", ", ".join(it["type"] for it in picked) or "quiet")
+    rebuild_done("daily_story")
     return True
 
 

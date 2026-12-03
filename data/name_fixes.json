@@ -1,0 +1,4 @@
+{
+ "_about": "personId -> display name, for players every source names wrongly (scripts/build_history.py). Only the display name changes: the page address (slug) stays, so links keep working.",
+ "201180": "Sun Yue"
+}

@@ -49,8 +49,8 @@
       for (i = 1; i < lst.length; i++) if (lst[i][2] > main[2] || (lst[i][2] === main[2] && lst[i][9] > main[9])) main = lst[i];
       for (i = 0; i < lst.length; i++) if (lst[i][7]) { end = lst[i]; break; }
       if (!end) { end = lst[0]; for (i = 1; i < lst.length; i++) if (lst[i][9] > end[9]) end = lst[i]; }
-      var best = null;
-      lst.forEach(function (y) { if (y === end || y[8]) { var tt = board.t[y[1] + "-" + sy]; if (!best || DEPTH[tt[4]] > DEPTH[best[4]]) best = tt; } });
+      // playoffs: only the team he finished the season with (analysis.playoff_result)
+      var best = end[7] ? (board.t[(end.length > 15 ? end[15] : end[1]) + "-" + sy] || null) : null;
       var t = board.t[main[1] + "-" + sy], h = (pg.h || {})[String(sy)] || [null, null, 0];
       return { sy: sy, f: main[1], team: names.season[main[1] + "-" + sy] || main[1], rnk: t[2], size: t[3],
         w: lst.reduce(function (a, s) { return a + s[3]; }, 0), l: lst.reduce(function (a, s) { return a + s[4]; }, 0),

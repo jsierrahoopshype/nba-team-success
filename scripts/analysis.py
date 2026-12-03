@@ -30,6 +30,9 @@ class Data:
         self.teams = load_json(os.path.join(data_dir, "team_seasons.json"), {})
         self.ids = load_json(os.path.join(data_dir, "player_ids.json"), {})
         self.meta = load_json(os.path.join(data_dir, "meta.json"), {})
+        # title seasons from nba-player-data's awards.json "NBA Champion" rows (scripts/titles.py)
+        self.titles = load_json(os.path.join(data_dir, "titles.json"), {}).get("titles", {})
+        self._po_end()
         self.through = None
         # cur: a fixed current-season document (tests use a frozen snapshot); else data/current.json
         if live and cur is None:
@@ -53,6 +56,35 @@ class Data:
                                          "ow": st["ow"], "ol": st["ol"], "sw": st.get("sw", 0), "sl": st.get("sl", 0),
                                          "first": st.get("last"), "last": st.get("last"), "endTeam": st.get("endTeam"),
                                          "win": [], "live": True})
+
+    def _po_end(self):
+        """A player who finished the season with a team he played only playoff games for (traded or
+        signed after his last regular-season game: Maxi Kleber 2024-25, Shaquille Harrison 2022-23)
+        finished the season with that team. Its stint has no regular-season games, so it is not in
+        stints(); the regular-season end stint points at it ("poEnd") for the playoff credit."""
+        for p in self.players.values():
+            by = defaultdict(list)
+            for s in p["seasons"]:
+                by[s["s"]].append(s)
+            for lst in by.values():
+                po_only = [s for s in lst if not s["g"] and s.get("po") and s["po"]["g"] > 0]
+                end = [s for s in lst if s["g"] and s.get("endTeam")]
+                if len(po_only) == 1 and len(end) == 1:
+                    end[0]["poEnd"] = po_only[0]
+        # A season his end team won the title without him (awards.json does not list him, and he played
+        # no playoff game for it): he was traded, waived or retired before the playoffs, so he gets no
+        # playoff credit that season (Elgin Baylor 1971-72, Anderson Varejao 2016-17).
+        for pid, p in self.players.items():
+            ty = set(self.titles.get(pid, ()))
+            for s in p["seasons"]:
+                if s.get("endTeam") and s["g"] and s["s"] not in ty:
+                    fin = s.get("poEnd") or s
+                    if (self.team(fin["f"], s["s"]) or {}).get("po") == "Champion":
+                        s["noTitle"] = True
+
+    def title_years(self, pid, era_from=1947, upto=LAST_COMPLETE):
+        """Seasons he won the title (awards.json), completed seasons only."""
+        return [y for y in self.titles.get(str(pid), []) if era_from <= y <= upto]
 
     def team(self, f, s):
         return self.teams.get(f"{f}-{s}")
@@ -113,14 +145,14 @@ def count_sixty(d, era_from=1947, min_games=1):
 
 
 def playoff_result(d, s_end, lst):
-    """Best playoff finish in a season: teams he appeared for in the playoffs + his end team."""
-    best = None
-    for s in lst:
-        if s is s_end or (s.get("po") and s["po"]["g"] > 0):
-            t = d.team(s["f"], s["s"])
-            if t and (best is None or PO_DEPTH[t["po"]] > PO_DEPTH[best[0]["po"]]):
-                best = (t, s)
-    return best
+    """His playoff finish in a season: the team he finished the season with only (his last
+    regular-season team, or the team he then played only playoff games for). A team he left during
+    the season gets him no playoff credit. lst is kept for the callers' signature."""
+    if not s_end or not s_end.get("endTeam") or s_end.get("noTitle"):
+        return None                      # end team filtered out (min games), or left before the title run
+    s = s_end.get("poEnd") or s_end
+    t = d.team(s["f"], s["s"])
+    return (t, s) if t else None
 
 
 # ---------------------------------------------------------------------------
@@ -166,10 +198,11 @@ def summary(d, pid, min_games=1, era_from=1947):
         ol += s["ol"]
         sw += s.get("sw", 0)        # appearance span (games missed between his first and last game)
         sl += s.get("sl", 0)
-    winning = trips = titles = 0
+    winning = trips = 0
     deepest = None
     rnks = []
-    title_years = []
+    # titles: awards.json "NBA Champion" rows, not the rosters (scripts/titles.py)
+    title_years = d.title_years(pid, era_from)
     for sy, (main, end, lst) in sorted(seasons.items()):
         t = d.team(main["f"], sy)
         if win_pct(t) > 0.5:
@@ -181,9 +214,10 @@ def summary(d, pid, min_games=1, era_from=1947):
             trips += 1
             if deepest is None or PO_DEPTH[pr[0]["po"]] > PO_DEPTH[deepest[0]["po"]]:
                 deepest = pr
-            if pr[0]["po"] == "Champion":
-                titles += 1
-                title_years.append(sy)
+    titles = len(title_years)
+    if title_years and (deepest is None or deepest[0]["po"] != "Champion"):
+        # a title he won without playing for the champion (James Wiseman 2021-22): his deepest run
+        deepest = (next(t for t in d.teams.values() if t["s"] == title_years[0] and t["po"] == "Champion"), None)
     return {"w": w, "l": l, "ow": ow, "ol": ol, "sw": sw, "sl": sl, "seasons": len(seasons), "winning": winning,
             "trips": trips, "titles": titles, "titleYears": title_years, "deepest": deepest,
             "rnk": (sum(rnks) / len(rnks)) if rnks else None,
@@ -340,12 +374,13 @@ def list_bad_luck(d, era_from, mg, min_seasons=5):
 
 
 def title_seasons(d, pid, era_from, mg):
-    """[(season, stint on the champion)] where his season ended with a title."""
+    """[(season, his regular-season stint on the champion)] for his titles (awards.json) in which he
+    played for the champion that season (a title with no games for it has no stint to measure)."""
     out = []
-    for sy, (main, end, lst) in sorted(d.season_main(pid, era_from, mg).items()):
-        pr = playoff_result(d, end, lst)
-        if pr and pr[0]["po"] == "Champion":
-            out.append((sy, pr[1]))
+    for sy in d.title_years(pid, era_from):
+        st = [s for s in d.stints(pid, era_from, mg) if s["s"] == sy and (d.team(s["f"], sy) or {}).get("po") == "Champion"]
+        if st:
+            out.append((sy, st[0]))
     return out
 
 
@@ -382,6 +417,6 @@ def list_carriers(d, era_from, mg, top_scorers=None):
         ts = title_seasons(d, pid, era_from, mg)
         led = [y for y, s in ts if top_scorers.get((s["f"], y)) == pid]
         if led:
-            rows.append({"pid": pid, "n": len(led), "years": led, "titles": len(ts)})
+            rows.append({"pid": pid, "n": len(led), "years": led, "titles": len(d.title_years(pid, era_from))})
     rows.sort(key=lambda r: (-r["n"], -r["titles"]))
     return rows

@@ -802,8 +802,6 @@ def player_facts(s, pid):
         po = pr[0]["po"] if pr else ""
         if po == "Finalist":
             finals.append(sy)
-        if po == "Champion" and title_team is None:
-            title_team = pr[0]["name"]
         if prev and prev[0] == sy - 1 and prev[1] == main["f"]:
             gain = prev[2] - t["rnk"]
             if jump is None or gain > jump["gain"]:
@@ -813,6 +811,9 @@ def player_facts(s, pid):
                 "First Round": "playoffs"}.get(po, "missed")
         pts.append({"sy": sy, "rnk": t["rnk"], "size": size, "kind": kind, "f": main["f"],
                     "label": f"{season_label(sy)}: {t['name']}, #{t['rnk']} of {size}, {A.PO_LABEL[po] if po else 'missed playoffs'}"})
+    if sm["titleYears"]:                     # titles come from awards.json: the champion that season
+        title_team = next((t["name"] for t in s.d.teams.values()
+                           if t["s"] == sm["titleYears"][0] and t.get("po") == "Champion"), None)
     return {"seasons": sm["seasons"], "teams": len(teams), "w": sm["w"], "l": sm["l"], "titles": sm["titles"],
             "title_years": sm["titleYears"], "title_team": title_team, "finals": finals, "trips": sm["trips"],
             "best": best, "avg": sm["rnk"] or 0, "jump": jump}, pts
@@ -1820,6 +1821,8 @@ def compare_summary(s, pid):
     rows = career_rows(s, pid)
     deep = max((A.PO_DEPTH[r["po"]] for r in rows), default=0)
     deep_po = next((r["po"] for r in rows if A.PO_DEPTH[r["po"]] == deep), "")
+    if sm["titles"]:                         # a title counts as his deepest run (awards.json titles)
+        deep, deep_po = A.PO_DEPTH["Champion"], "Champion"
     return {"name": s.ids[pid]["name"], "slug": s.ids[pid]["slug"], "hs": s.ids[pid].get("hs") or "",
             "w": sm["w"], "l": sm["l"], "wl": sm["w"] - sm["l"], "pct": A.pct(sm["w"], sm["l"]),
             "avg": sm["rnk"], "adj30": round(eq30(s.adj_avg(pid)), 4), "titles": sm["titles"], "trips": sm["trips"],
@@ -2761,7 +2764,7 @@ def career_board_page(s, key):
 <thead><tr>{''.join(heads)}</tr></thead><tbody>{''.join(rows)}</tbody></table>
 <p id="board-status" class="vh" role="status"></p></div>
 <p><button type="button" id="board-more" class="more-btn"{' hidden' if len(ranked) <= 100 else ''}>Show 100 more</button></p>
-<p class="note">Regular seasons {season_label(1947)} to {season_label(CURRENT_SEASON)}, games he played through {e(nice_date(s.through))}; "Completed seasons only" stops at {season_label(LAST_COMPLETE)}. One team per season for season counts (the team he played the most games for); a playoff trip or title also counts the team he finished the season with. <a href="../how-we-count.html">How we count</a>.</p>
+<p class="note">Regular seasons {season_label(1947)} to {season_label(CURRENT_SEASON)}, games he played through {e(nice_date(s.through))}; "Completed seasons only" stops at {season_label(LAST_COMPLETE)}. One team per season for season counts (the team he played the most games for); playoff trips and records count only the team he finished the season with; titles come from the HoopsMatic awards data. <a href="../how-we-count.html">How we count</a>.</p>
 <p class="more">Other career boards: {others}</p>
 <script src="../assets/boards.js" defer></script>"""
     desc = dfn["desc"]
@@ -3345,7 +3348,7 @@ def how_page(s):
 <table class="tt"><thead><tr><th>Season</th><th>Team</th><th>His games</th><th>First and last game</th><th>With him</th><th>Without, window</th><th>Without, span</th><th>Final finish</th></tr></thead><tbody>{jrows}</tbody></table>
 <p>His career cards trace to the same rows: {j.get('winning', 'N/A')} winning seasons (team above .500), {j.get('trips', 'N/A')} playoff trips, {j.get('titles', 'N/A')} titles and an average final finish of {j.get('avg_rnk', 0):.1f} (the mean of his {len(j.get('seasons', []))} seasons' ranks). The leaderboards use the same functions.</p>
 <h2>Seasons split between teams</h2>
-<p>Each stint is its own row with its own window. Where a summary needs one row per season (winning seasons, average finish, streaks), it uses the stint with the most games; ties go to the later team. A playoff trip means he played a playoff game, or the team he finished the season with made the playoffs; a title follows the same rule. Play-in losses are not playoff trips.</p>
+<p>Each stint is its own row with its own window. Where a summary needs one row per season (winning seasons, average finish, streaks), it uses the stint with the most games; ties go to the later team. A playoff trip means the team he finished the season with made the playoffs; in a season with more than one team, playoff trips, the round reached and playoff records count only that team. Titles are the champion's players in the HoopsMatic awards data: a player traded, waived or retired before the playoffs gets no title, and one on the title team who did not play gets it. Play-in losses are not playoff trips.</p>
 <h2>Playoffs</h2>
 <p>Playoff with/without works the same way, shown separately, for each team he played at least one playoff game for. A team's playoff result always comes from the standings; series scores come from the playoff games. Play-in games are in neither the regular season nor the playoffs. In 1953-54 the first round was a round robin: the Fort Wayne Pistons and New York Knicks played playoff games but are listed as missing the playoffs, as in the standings.</p>
 <h2>On/off, starts and close games ({season_label(RAMIRO_FIRST)} on)</h2>
