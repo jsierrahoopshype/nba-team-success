@@ -622,6 +622,8 @@ section>h2.msw a{color:inherit}
 /* phones: a record and its percentage stay on one line, never split inside a value (fits the longest, "618–229 73.0%",
    at 360px); seasons and ranks never split at their hyphen */
 ol.mates .mrec .mono,ol.mates .mrec .pc,ol.mates .det .mono,.swl .rk{white-space:nowrap}
+/* "Playoffs, with and without him": a series or game record ("2–4") never breaks at its dash */
+table[aria-labelledby="cap-po"] span.mono{white-space:nowrap}
 @media(max-width:899px){
   ol.mates li{padding-left:.6rem;padding-right:.6rem}
   ol.mates .mrec{column-gap:.3rem}
