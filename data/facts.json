@@ -1,180 +1,183 @@
 {
  "against": "2026-12-03|2026-12-02",
  "cutoff": "2026-12-02",
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
    "parts": [
     [
-     "The Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "Through 23 games, "
+    ],
+    [
+     "the San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " are off to a 5–15 start, the franchise's worst through 20 games since "
+     " are 18–5. The last time they started this well was "
     ],
     [
-     "the 2014-15 Charlotte Hornets",
-     "seasons/2014-15.html#t-CHA",
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
      0
     ],
     [
-     " (also 5–15)."
+     " (also 18–5)."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-since-worst#4",
+   "tpl": "start-fr-since-best#5",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:21|Team=The Portland Trail Blazers/n=21/rec=14–7/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–4",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "It's been a while since "
+     "No wins yet for the Milwaukee Bucks with "
     ],
     [
-     "the Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " looked this good. They're 14–7 through 21 games, their best start since "
-    ],
-    [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
-     0
-    ],
-    [
-     " (17–4)."
+     " playing. They're 0–12 with him."
     ]
    ],
-   "pid": null,
-   "team": [
-    "POR",
-    2027
-   ],
-   "tpl": "start-fr-since-best#6",
-   "type": "start"
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#2",
+   "type": "split"
   },
   {
-   "href": "player/klay-thompson.html?vs=WAS#vs-WAS",
-   "key": "matchup:klay-thompson:WAS|Opp=The Washington Wizards/P=Klay Thompson/a=an/opp=the Washington Wizards/pct=82.6%/rec=19–4/tries=only 19 times in 23 tries/won=19 of 23",
+   "href": "player/lebron-james.html?vs=ATL#vs-ATL",
+   "key": "matchup:lebron-james:ATL|Opp=The Atlanta Hawks/P=LeBron James/a=a/opp=the Atlanta Hawks/pct=71.6%/rec=48–19/tries=only 48 times in 67 tries/won=48 of 67",
    "parts": [
     [
-     "Klay Thompson",
-     "player/klay-thompson.html",
+     "LeBron James",
+     "player/lebron-james.html",
      1
     ],
     [
-     " faces the Washington Wizards tonight. His teams are "
+     " faces the Atlanta Hawks tonight. His teams are "
     ],
     [
-     "19–4",
-     "player/klay-thompson.html?vs=WAS#vs-WAS",
+     "48–19",
+     "player/lebron-james.html?vs=ATL#vs-ATL",
      0
     ],
     [
-     " against them, an 82.6% win rate."
+     " against them, a 71.6% win rate."
     ]
    ],
-   "pid": "202691",
+   "pid": "2544",
    "team": null,
    "tpl": "tonight-good#0",
    "type": "matchup"
   },
   {
-   "href": "player/bam-adebayo.html?vs=WAS#vs-WAS",
-   "key": "matchup:bam-adebayo:WAS|Opp=The Washington Wizards/P=Bam Adebayo/a=an/opp=the Washington Wizards/pct=80.0%/rec=24–6/tries=only 24 times in 30 tries/won=24 of 30",
+   "href": "seasons/2019-20.html#t-TOR",
+   "key": "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors",
    "parts": [
     [
-     "Bam Adebayo",
-     "player/bam-adebayo.html",
+     "A 60-win pace team, the 2019-20 "
+    ],
+    [
+     "Toronto Raptors",
+     "seasons/2019-20.html#t-TOR",
      1
     ],
     [
-     "'s teams are "
-    ],
-    [
-     "24–6",
-     "player/bam-adebayo.html?vs=WAS#vs-WAS",
-     0
-    ],
-    [
-     " against the Washington Wizards, who they play tonight."
+     " were 15–5 on this date and finished 53–19."
     ]
    ],
-   "pid": "1628389",
-   "team": null,
-   "tpl": "tonight-good#1",
-   "type": "matchup"
+   "pid": null,
+   "team": [
+    "TOR",
+    2020
+   ],
+   "tpl": "archive-pace#7",
+   "type": "onthisday"
   },
   {
-   "href": "lists/teammate-swings.html#as-tj-mcconnell--tyrese-haliburton",
-   "key": "mates:drop:tj-mcconnell:tyrese-haliburton|P=TJ McConnell/Q=Tyrese Haliburton/gap=23.6/o=14–28/op=33.3%/t=107–81/tag=the No. 9 drop for an active player/tp=56.9%",
+   "href": "lists/career-wins.html?hl=kentavious-caldwell-pope#p-kentavious-caldwell-pope",
+   "key": "pass:career-wins:kentavious-caldwell-pope:nikola-jokic|P=Kentavious Caldwell-Pope/names=Nikola Jokic, Gerald Henderson Sr and Hot Rod Williams/rank=No. 226/val=507",
    "parts": [
     [
-     "With "
+     "Kentavious Caldwell-Pope",
+     "player/kentavious-caldwell-pope.html",
+     1
     ],
     [
-     "Tyrese Haliburton",
-     "player/tyrese-haliburton.html",
+     " climbed past "
+    ],
+    [
+     "Nikola Jokic",
+     "player/nikola-jokic.html",
      0
     ],
     [
      ", "
     ],
     [
-     "TJ McConnell",
-     "player/tj-mcconnell.html",
-     1
-    ],
-    [
-     "'s teams win 56.9% of the time. Without him, 33.3%. That 23.6-point gap is "
-    ],
-    [
-     "the No. 9 drop for an active player",
-     "lists/teammate-swings.html#as-tj-mcconnell--tyrese-haliburton",
+     "Gerald Henderson Sr",
+     "player/gerald-henderson-sr.html",
      0
     ],
     [
-     "."
-    ]
-   ],
-   "pid": "204456",
-   "team": null,
-   "tpl": "mates-drop#2",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/2015-16.html#t-SAS",
-   "key": "onthisday:2016:SAS|AP=A/ap=a/final=67–15/pace=67/rec=16–4/season=2015-16/team=San Antonio Spurs",
-   "parts": [
-    [
-     "The 2015-16 "
+     " and "
     ],
     [
-     "San Antonio Spurs",
-     "seasons/2015-16.html#t-SAS",
+     "Hot Rod Williams",
+     "player/hot-rod-williams.html",
+     0
+    ],
+    [
+     " on the career wins list. He's now "
+    ],
+    [
+     "No. 226",
+     "lists/career-wins.html?hl=kentavious-caldwell-pope#p-kentavious-caldwell-pope",
+     0
+    ],
+    [
+     " with 507."
+    ]
+   ],
+   "pid": "203484",
+   "team": null,
+   "tpl": "wins-pass#2",
+   "type": "pass"
+  },
+  {
+   "href": "seasons/2025-26.html#t-DET",
+   "key": "onthisday:2026:DET|AP=A/ap=a/final=60–22/pace=60/rec=17–5/season=2025-26/team=Detroit Pistons",
+   "parts": [
+    [
+     "Looking back to 2025-26, the "
+    ],
+    [
+     "Detroit Pistons",
+     "seasons/2025-26.html#t-DET",
      1
     ],
     [
-     " were 16–4 on this date. They finished 67–15, a 67-win pace over 82 games."
+     " were 17–5 on this date. They finished 60–22, a 60-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "SAS",
-    2016
+    "DET",
+    2026
    ],
-   "tpl": "archive-pace#1",
+   "tpl": "archive-pace#6",
    "type": "onthisday"
   }
  ],
@@ -315,6 +318,14 @@
    "matchup:bam-adebayo:WAS|Opp=The Washington Wizards/P=Bam Adebayo/a=an/opp=the Washington Wizards/pct=80.0%/rec=24–6/tries=only 24 times in 30 tries/won=24 of 30",
    "mates:drop:tj-mcconnell:tyrese-haliburton|P=TJ McConnell/Q=Tyrese Haliburton/gap=23.6/o=14–28/op=33.3%/t=107–81/tag=the No. 9 drop for an active player/tp=56.9%",
    "onthisday:2016:SAS|AP=A/ap=a/final=67–15/pace=67/rec=16–4/season=2015-16/team=San Antonio Spurs"
+  ],
+  "2026-12-04": [
+   "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "matchup:lebron-james:ATL|Opp=The Atlanta Hawks/P=LeBron James/a=a/opp=the Atlanta Hawks/pct=71.6%/rec=48–19/tries=only 48 times in 67 tries/won=48 of 67",
+   "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors",
+   "pass:career-wins:kentavious-caldwell-pope:nikola-jokic|P=Kentavious Caldwell-Pope/names=Nikola Jokic, Gerald Henderson Sr and Hot Rod Williams/rank=No. 226/val=507",
+   "onthisday:2026:DET|AP=A/ap=a/final=60–22/pace=60/rec=17–5/season=2025-26/team=Detroit Pistons"
   ]
  }
 }
