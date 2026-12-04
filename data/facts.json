@@ -1,26 +1,50 @@
 {
- "against": "2026-12-03|2026-12-02",
- "cutoff": "2026-12-02",
+ "against": "2026-12-04|2026-12-03",
+ "cutoff": "2026-12-03",
  "date": "2026-12-04",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
    "parts": [
     [
-     "Through 23 games, "
+     "Through 21 games, "
     ],
     [
-     "the San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " are 18–5. The last time they started this well was "
+     " are 2–19, worse than any start in their 79 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#5",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
+   "parts": [
+    [
+     "At 18–5, "
     ],
     [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
+     "the Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
+     1
+    ],
+    [
+     " have their best 23-game start since "
+    ],
+    [
+     "the 1984-85 Philadelphia 76ers",
+     "seasons/1984-85.html#t-PHI",
      0
     ],
     [
@@ -29,10 +53,10 @@
    ],
    "pid": null,
    "team": [
-    "SAS",
+    "PHI",
     2027
    ],
-   "tpl": "start-fr-since-best#5",
+   "tpl": "start-fr-since-best#2",
    "type": "start"
   },
   {
@@ -57,30 +81,62 @@
    "type": "split"
   },
   {
-   "href": "player/lebron-james.html?vs=ATL#vs-ATL",
-   "key": "matchup:lebron-james:ATL|Opp=The Atlanta Hawks/P=LeBron James/a=a/opp=the Atlanta Hawks/pct=71.6%/rec=48–19/tries=only 48 times in 67 tries/won=48 of 67",
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
    "parts": [
     [
-     "LeBron James",
-     "player/lebron-james.html",
+     "The Minnesota Timberwolves are unbeaten with "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
      1
     ],
     [
-     " faces the Atlanta Hawks tonight. His teams are "
+     " on the floor this season (12–0)."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#5",
+   "type": "split"
+  },
+  {
+   "href": "player/payton-pritchard.html#mates",
+   "key": "mates:together:payton-pritchard:sam-hauser|P=Payton Pritchard/Q=Sam Hauser/n=318/rec=229–89 (72.0%)/tag=No. 7 among current teammates with 200+ games",
+   "parts": [
+    [
+     "Put "
     ],
     [
-     "48–19",
-     "player/lebron-james.html?vs=ATL#vs-ATL",
+     "Payton Pritchard",
+     "player/payton-pritchard.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Sam Hauser",
+     "player/sam-hauser.html",
+     1
+    ],
+    [
+     " together and their teams are "
+    ],
+    [
+     "229–89 (72.0%)",
+     "player/payton-pritchard.html#mates",
      0
     ],
     [
-     " against them, a 71.6% win rate."
+     " over 318 games, No. 7 among current teammates with 200+ games."
     ]
    ],
-   "pid": "2544",
+   "pid": "1630202",
    "team": null,
-   "tpl": "tonight-good#0",
-   "type": "matchup"
+   "tpl": "mates-together#7",
+   "type": "mates"
   },
   {
    "href": "seasons/2019-20.html#t-TOR",
@@ -104,80 +160,6 @@
     2020
    ],
    "tpl": "archive-pace#7",
-   "type": "onthisday"
-  },
-  {
-   "href": "lists/career-wins.html?hl=kentavious-caldwell-pope#p-kentavious-caldwell-pope",
-   "key": "pass:career-wins:kentavious-caldwell-pope:nikola-jokic|P=Kentavious Caldwell-Pope/names=Nikola Jokic, Gerald Henderson Sr and Hot Rod Williams/rank=No. 226/val=507",
-   "parts": [
-    [
-     "Kentavious Caldwell-Pope",
-     "player/kentavious-caldwell-pope.html",
-     1
-    ],
-    [
-     " climbed past "
-    ],
-    [
-     "Nikola Jokic",
-     "player/nikola-jokic.html",
-     0
-    ],
-    [
-     ", "
-    ],
-    [
-     "Gerald Henderson Sr",
-     "player/gerald-henderson-sr.html",
-     0
-    ],
-    [
-     " and "
-    ],
-    [
-     "Hot Rod Williams",
-     "player/hot-rod-williams.html",
-     0
-    ],
-    [
-     " on the career wins list. He's now "
-    ],
-    [
-     "No. 226",
-     "lists/career-wins.html?hl=kentavious-caldwell-pope#p-kentavious-caldwell-pope",
-     0
-    ],
-    [
-     " with 507."
-    ]
-   ],
-   "pid": "203484",
-   "team": null,
-   "tpl": "wins-pass#2",
-   "type": "pass"
-  },
-  {
-   "href": "seasons/2025-26.html#t-DET",
-   "key": "onthisday:2026:DET|AP=A/ap=a/final=60–22/pace=60/rec=17–5/season=2025-26/team=Detroit Pistons",
-   "parts": [
-    [
-     "Looking back to 2025-26, the "
-    ],
-    [
-     "Detroit Pistons",
-     "seasons/2025-26.html#t-DET",
-     1
-    ],
-    [
-     " were 17–5 on this date. They finished 60–22, a 60-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "DET",
-    2026
-   ],
-   "tpl": "archive-pace#6",
    "type": "onthisday"
   }
  ],
@@ -320,12 +302,12 @@
    "onthisday:2016:SAS|AP=A/ap=a/final=67–15/pace=67/rec=16–4/season=2015-16/team=San Antonio Spurs"
   ],
   "2026-12-04": [
-   "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
+   "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
+   "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
    "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
-   "matchup:lebron-james:ATL|Opp=The Atlanta Hawks/P=LeBron James/a=a/opp=the Atlanta Hawks/pct=71.6%/rec=48–19/tries=only 48 times in 67 tries/won=48 of 67",
-   "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors",
-   "pass:career-wins:kentavious-caldwell-pope:nikola-jokic|P=Kentavious Caldwell-Pope/names=Nikola Jokic, Gerald Henderson Sr and Hot Rod Williams/rank=No. 226/val=507",
-   "onthisday:2026:DET|AP=A/ap=a/final=60–22/pace=60/rec=17–5/season=2025-26/team=Detroit Pistons"
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
+   "mates:together:payton-pritchard:sam-hauser|P=Payton Pritchard/Q=Sam Hauser/n=318/rec=229–89 (72.0%)/tag=No. 7 among current teammates with 200+ games",
+   "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors"
   ]
  }
 }

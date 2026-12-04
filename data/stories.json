@@ -2,6 +2,311 @@
  "stories": [
   {
    "body": [
+    "Donovan Mitchell climbed to No. 48 in career win % (64.6%) among players with 500+ games, ahead of Byron Scott.",
+    "James Harden now has a better career win rate than Jamaal Wilkes (Hall of Famer) at 64.1%, which is No. 53 among players with 500+ games.",
+    "Klay Thompson moved past Austin Croshere in career win %. At 62.4%, he's No. 87 among players with 500+ games.",
+    "With 612 career wins, Jrue Holiday is now ahead of Dwyane Wade (Hall of Famer) at No. 106 all-time.",
+    "The Portland Trail Blazers are 15–7, their best start through 22 games since 2014-15 (17–5).",
+    "Strange but true, the Chicago Bulls are 7–4 without Caleb Wilson and 1–9 with him (10 played, 11 missed).",
+    "History favors Santiago Aldama tonight against the San Antonio Spurs, with his teams at 12–3 in the regular season.",
+    "LeBron James faces the Atlanta Hawks tonight. His teams are 48–19 against them, a 71.6% win rate."
+   ],
+   "cutoff": "2026-12-03",
+   "date": "2026-12-04",
+   "games": 3,
+   "games_date": "2026-12-03",
+   "headline": "Last night in Team Success · Dec. 3 games",
+   "img": "stories/img/2026-12-04.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+     "key": "pct-pass:donovan-mitchell:byron-scott",
+     "parts": [
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 48",
+       "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+       0
+      ],
+      [
+       " in career win % (64.6%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Byron Scott",
+       "player/byron-scott.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "byron-scott"
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=james-harden#p-james-harden",
+     "key": "pct-pass:james-harden:jamaal-wilkes",
+     "parts": [
+      [
+       "James Harden",
+       "player/james-harden.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Jamaal Wilkes",
+       "player/jamaal-wilkes.html",
+       0
+      ],
+      [
+       " (Hall of Famer) at 64.1%, which is "
+      ],
+      [
+       "No. 53",
+       "lists/career-wins.html?sort=pct&cg=500&hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "jamaal-wilkes"
+     ],
+     "pid": "201935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+     "key": "pct-pass:klay-thompson:austin-croshere",
+     "parts": [
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Austin Croshere",
+       "player/austin-croshere.html",
+       0
+      ],
+      [
+       " in career win %. At 62.4%, he's "
+      ],
+      [
+       "No. 87",
+       "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "austin-croshere"
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#2",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=jrue-holiday#p-jrue-holiday",
+     "key": "wins-pass:jrue-holiday:dwyane-wade",
+     "parts": [
+      [
+       "With 612 career wins, "
+      ],
+      [
+       "Jrue Holiday",
+       "player/jrue-holiday.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Dwyane Wade",
+       "player/dwyane-wade.html",
+       0
+      ],
+      [
+       " (Hall of Famer) at "
+      ],
+      [
+       "No. 106",
+       "lists/career-wins.html?hl=jrue-holiday#p-jrue-holiday",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "dwyane-wade"
+     ],
+     "pid": "201950",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#3",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-POR",
+     "key": "start:best:POR:22",
+     "parts": [
+      [
+       "The Portland Trail Blazers",
+       "seasons/2026-27.html#t-POR",
+       1
+      ],
+      [
+       " are 15–7, their best start through 22 games since "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-POR",
+       0
+      ],
+      [
+       " (17–5)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "POR",
+      2027
+     ],
+     "tpl": "start-fr-since-best#0",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "Strange but true, the Chicago Bulls are "
+      ],
+      [
+       "7–4",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–9 with him (10 played, 11 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "player/santiago-aldama.html?vs=SAS#vs-SAS",
+     "key": "tonight:santiago-aldama:SAS",
+     "parts": [
+      [
+       "History favors "
+      ],
+      [
+       "Santiago Aldama",
+       "player/santiago-aldama.html",
+       1
+      ],
+      [
+       " tonight against the San Antonio Spurs, with his teams at "
+      ],
+      [
+       "12–3",
+       "player/santiago-aldama.html?vs=SAS#vs-SAS",
+       0
+      ],
+      [
+       " in the regular season."
+      ]
+     ],
+     "pid": "1630583",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#6",
+     "type": "tonight"
+    },
+    {
+     "href": "player/lebron-james.html?vs=ATL#vs-ATL",
+     "key": "tonight:lebron-james:ATL",
+     "parts": [
+      [
+       "LeBron James",
+       "player/lebron-james.html",
+       1
+      ],
+      [
+       " faces the Atlanta Hawks tonight. His teams are "
+      ],
+      [
+       "48–19",
+       "player/lebron-james.html?vs=ATL#vs-ATL",
+       0
+      ],
+      [
+       " against them, a 71.6% win rate."
+      ]
+     ],
+     "pid": "2544",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#0",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "donovan-mitchell",
+    "james-harden",
+    "klay-thompson",
+    "jrue-holiday",
+    "caleb-wilson",
+    "santiago-aldama",
+    "lebron-james"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Derrick White moved past Darryl Dawkins and Scot Pollard in career win %. At 63.7%, he's No. 62 among players with 500+ games.",
     "Last night's win moved Jayson Tatum ahead of Oscar Robertson (Hall of Famer) and Jaylen Brown (5-time All-Star). He's No. 81 in wins minus losses at +215.",
     "Paul George is up to No. 117 in career wins minus losses at +183, after passing Dwight Howard (Hall of Famer) and Nikola Jokic (8-time All-Star).",
