@@ -263,7 +263,9 @@ server.listen(0, async () => {
     }
   }
   // phones (360 and 390): in the teammate section and the swings list no value splits across lines: every number
-  // (record, percentage, season, rank, gap) on one line, and a record and its percentage on the same line
+  // (record, percentage, season, rank, gap) on one line, and a record and its percentage on the same line.
+  // In "Playoffs, with and without him" every series and game record ("2–4", "12–6") stays on one line too
+  // (only the records: other text in that table may still wrap at hyphens)
   for (const rel of ['player/bill-russell.html', 'player/draymond-green.html', 'player/john-stockton.html',
                      'player/lebron-james.html', 'player/jabari-smith.html', 'lists/teammate-swings.html', 'lists/teammate-swings.html?f=all']) {
     for (const w of [360, 390]) {
@@ -274,7 +276,7 @@ server.listen(0, async () => {
         if (btn) await btn.click();
         const probs = await page.evaluate(() => {
           const out = [], lines = rs => new Set([...rs].filter(x => x.width > 0).map(x => Math.round(x.top))).size;
-          const roots = [...document.querySelectorAll('#mates, ol.swl')];
+          const roots = [...document.querySelectorAll('#mates, ol.swl, table[aria-labelledby="cap-po"] span.mono')];
           roots.forEach(root => {
             const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), re = /[+\-−]?\$?\d[\d,.–:-]*%?/g;
             let t;
