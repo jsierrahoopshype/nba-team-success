@@ -1,50 +1,148 @@
 {
  "against": "2026-12-04|2026-12-03",
  "cutoff": "2026-12-03",
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
    "parts": [
     [
-     "Through 21 games, "
+     "It's been a rough start for "
     ],
     [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " are 2–19, worse than any start in their 79 seasons."
+     ", who are 5–18 through 23 games, their worst since "
+    ],
+    [
+     "the 2013-14 Milwaukee Bucks",
+     "seasons/2013-14.html#t-MIL",
+     0
+    ],
+    [
+     " (also 5–18)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-ever-worst#5",
+   "tpl": "start-fr-since-worst#6",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
+   "href": "seasons/2026-27.html#t-CHA",
+   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
    "parts": [
     [
-     "At 18–5, "
-    ],
-    [
-     "the Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "The Charlotte Hornets",
+     "seasons/2026-27.html#t-CHA",
      1
     ],
     [
-     " have their best 23-game start since "
+     " sit at 5–15, a start they haven't seen through 20 games since "
     ],
     [
-     "the 1984-85 Philadelphia 76ers",
-     "seasons/1984-85.html#t-PHI",
+     "the 2014-15 Charlotte Hornets",
+     "seasons/2014-15.html#t-CHA",
+     0
+    ],
+    [
+     " (also 5–15)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "CHA",
+    2027
+   ],
+   "tpl": "start-fr-since-worst#7",
+   "type": "start"
+  },
+  {
+   "href": "player/kevin-durant.html#mates",
+   "key": "mates:together:kevin-durant:steven-adams|P=Kevin Durant/Q=Steven Adams/n=211/rec=150–61 (71.1%)/tag=No. 8 among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 211 games side by side, "
+    ],
+    [
+     "Kevin Durant",
+     "player/kevin-durant.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Steven Adams",
+     "player/steven-adams.html",
+     1
+    ],
+    [
+     " are "
+    ],
+    [
+     "150–61 (71.1%)",
+     "player/kevin-durant.html#mates",
+     0
+    ],
+    [
+     ". That's No. 8 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "201142",
+   "team": null,
+   "tpl": "mates-together#2",
+   "type": "mates"
+  },
+  {
+   "href": "seasons/2024-25.html#t-BOS",
+   "key": "onthisday:2025:BOS|AP=A/ap=a/final=61–21/pace=61/rec=18–4/season=2024-25/team=Boston Celtics",
+   "parts": [
+    [
+     "On this date in 2024-25, the "
+    ],
+    [
+     "Boston Celtics",
+     "seasons/2024-25.html#t-BOS",
+     1
+    ],
+    [
+     " stood at 18–4. They ended at 61–21, a 61-win pace over 82 games."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "BOS",
+    2025
+   ],
+   "tpl": "archive-pace#4",
+   "type": "onthisday"
+  },
+  {
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
+   "parts": [
+    [
+     "Through 23 games, "
+    ],
+    [
+     "the San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
+     1
+    ],
+    [
+     " are 18–5. The last time they started this well was "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
      0
     ],
     [
@@ -53,113 +151,34 @@
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-since-best#2",
+   "tpl": "start-fr-since-best#5",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "href": "seasons/1949-50.html#t-LAL",
+   "key": "onthisday:1950:LAL|AP=A/ap=a/final=51–17/pace=62/rec=11–5/season=1949-50/team=Minneapolis Lakers",
    "parts": [
     [
-     "No wins yet for the Milwaukee Bucks with "
+     "Looking back to 1949-50, the "
     ],
     [
-     "Jericho Sims",
-     "player/jericho-sims.html",
+     "Minneapolis Lakers",
+     "seasons/1949-50.html#t-LAL",
      1
     ],
     [
-     " playing. They're 0–12 with him."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#2",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "The Minnesota Timberwolves are unbeaten with "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     " on the floor this season (12–0)."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#5",
-   "type": "split"
-  },
-  {
-   "href": "player/payton-pritchard.html#mates",
-   "key": "mates:together:payton-pritchard:sam-hauser|P=Payton Pritchard/Q=Sam Hauser/n=318/rec=229–89 (72.0%)/tag=No. 7 among current teammates with 200+ games",
-   "parts": [
-    [
-     "Put "
-    ],
-    [
-     "Payton Pritchard",
-     "player/payton-pritchard.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " together and their teams are "
-    ],
-    [
-     "229–89 (72.0%)",
-     "player/payton-pritchard.html#mates",
-     0
-    ],
-    [
-     " over 318 games, No. 7 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1630202",
-   "team": null,
-   "tpl": "mates-together#7",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/2019-20.html#t-TOR",
-   "key": "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors",
-   "parts": [
-    [
-     "A 60-win pace team, the 2019-20 "
-    ],
-    [
-     "Toronto Raptors",
-     "seasons/2019-20.html#t-TOR",
-     1
-    ],
-    [
-     " were 15–5 on this date and finished 53–19."
+     " were 11–5 on this date. They ended at 51–17 and won the title."
     ]
    ],
    "pid": null,
    "team": [
-    "TOR",
-    2020
+    "LAL",
+    1950
    ],
-   "tpl": "archive-pace#7",
+   "tpl": "archive-title#6",
    "type": "onthisday"
   }
  ],
@@ -308,6 +327,14 @@
    "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
    "mates:together:payton-pritchard:sam-hauser|P=Payton Pritchard/Q=Sam Hauser/n=318/rec=229–89 (72.0%)/tag=No. 7 among current teammates with 200+ games",
    "onthisday:2020:TOR|AP=A/ap=a/final=53–19/pace=60/rec=15–5/season=2019-20/team=Toronto Raptors"
+  ],
+  "2026-12-05": [
+   "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
+   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "mates:together:kevin-durant:steven-adams|P=Kevin Durant/Q=Steven Adams/n=211/rec=150–61 (71.1%)/tag=No. 8 among current teammates with 200+ games",
+   "onthisday:2025:BOS|AP=A/ap=a/final=61–21/pace=61/rec=18–4/season=2024-25/team=Boston Celtics",
+   "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
+   "onthisday:1950:LAL|AP=A/ap=a/final=51–17/pace=62/rec=11–5/season=1949-50/team=Minneapolis Lakers"
   ]
  }
 }
