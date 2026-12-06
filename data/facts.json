@@ -1,184 +1,214 @@
 {
  "against": "2026-12-04|2026-12-03",
  "cutoff": "2026-12-03",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
    "parts": [
     [
-     "It's been a rough start for "
-    ],
-    [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "The Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     ", who are 5–18 through 23 games, their worst since "
-    ],
-    [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
-     0
-    ],
-    [
-     " (also 5–18)."
+     " have never been here before. They're 2–19 through 21 games, their worst start in 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#6",
+   "tpl": "start-fr-ever-worst#6",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
    "parts": [
     [
-     "The Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "The Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
      1
     ],
     [
-     " sit at 5–15, a start they haven't seen through 20 games since "
+     " haven't started this well since "
     ],
     [
-     "the 2014-15 Charlotte Hornets",
-     "seasons/2014-15.html#t-CHA",
+     "the 1984-85 Philadelphia 76ers",
+     "seasons/1984-85.html#t-PHI",
      0
     ],
     [
-     " (also 5–15)."
+     ", when they were also 18–5 through 23 games. This year they're 18–5."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "PHI",
     2027
    ],
-   "tpl": "start-fr-since-worst#7",
+   "tpl": "start-fr-since-best#1",
    "type": "start"
   },
   {
-   "href": "player/kevin-durant.html#mates",
-   "key": "mates:together:kevin-durant:steven-adams|P=Kevin Durant/Q=Steven Adams/n=211/rec=150–61 (71.1%)/tag=No. 8 among current teammates with 200+ games",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "In 211 games side by side, "
+     "The Milwaukee Bucks haven't won with "
     ],
     [
-     "Kevin Durant",
-     "player/kevin-durant.html",
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " in the lineup this season, 0–12 in his 12 games."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#1",
+   "type": "split"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "Still no losses for the Minnesota Timberwolves with "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " playing, 12–0 this season."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#6",
+   "type": "split"
+  },
+  {
+   "href": "player/paul-george.html?vs=DET#vs-DET",
+   "key": "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=76.9%/rec=30–9/tries=only 30 times in 39 tries/won=30 of 39",
+   "parts": [
+    [
+     "History favors "
+    ],
+    [
+     "Paul George",
+     "player/paul-george.html",
+     1
+    ],
+    [
+     " tonight against the Detroit Pistons, with his teams at "
+    ],
+    [
+     "30–9",
+     "player/paul-george.html?vs=DET#vs-DET",
+     0
+    ],
+    [
+     " in the regular season."
+    ]
+   ],
+   "pid": "202331",
+   "team": null,
+   "tpl": "tonight-good#6",
+   "type": "matchup"
+  },
+  {
+   "href": "player/john-collins.html?vs=BOS#vs-BOS",
+   "key": "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
+   "parts": [
+    [
+     "John Collins",
+     "player/john-collins.html",
+     1
+    ],
+    [
+     " faces the Boston Celtics tonight. His teams are "
+    ],
+    [
+     "6–18",
+     "player/john-collins.html?vs=BOS#vs-BOS",
+     0
+    ],
+    [
+     " against them, a 25.0% win rate."
+    ]
+   ],
+   "pid": "1628381",
+   "team": null,
+   "tpl": "tonight-bad#0",
+   "type": "matchup"
+  },
+  {
+   "href": "player/zeke-nnaji.html#mates",
+   "key": "mates:together:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/n=261/rec=184–77 (70.5%)/tag=No. 9 among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 261 games side by side, "
+    ],
+    [
+     "Zeke Nnaji",
+     "player/zeke-nnaji.html",
      1
     ],
     [
      " and "
     ],
     [
-     "Steven Adams",
-     "player/steven-adams.html",
+     "Nikola Jokic",
+     "player/nikola-jokic.html",
      1
     ],
     [
      " are "
     ],
     [
-     "150–61 (71.1%)",
-     "player/kevin-durant.html#mates",
+     "184–77 (70.5%)",
+     "player/zeke-nnaji.html#mates",
      0
     ],
     [
-     ". That's No. 8 among current teammates with 200+ games."
+     ". That's No. 9 among current teammates with 200+ games."
     ]
    ],
-   "pid": "201142",
+   "pid": "1630192",
    "team": null,
    "tpl": "mates-together#2",
    "type": "mates"
   },
   {
-   "href": "seasons/2024-25.html#t-BOS",
-   "key": "onthisday:2025:BOS|AP=A/ap=a/final=61–21/pace=61/rec=18–4/season=2024-25/team=Boston Celtics",
+   "href": "seasons/1946-47.html#t-WSC",
+   "key": "onthisday:1947:WSC|AP=A/ap=a/final=49–11/pace=67/rec=10–3/season=1946-47/team=Washington Capitols",
    "parts": [
     [
-     "On this date in 2024-25, the "
+     "The "
     ],
     [
-     "Boston Celtics",
-     "seasons/2024-25.html#t-BOS",
+     "Washington Capitols",
+     "seasons/1946-47.html#t-WSC",
      1
     ],
     [
-     " stood at 18–4. They ended at 61–21, a 61-win pace over 82 games."
+     " were 10–3 on this date in 1946-47 and finished 49–11, a 67-win pace."
     ]
    ],
    "pid": null,
    "team": [
-    "BOS",
-    2025
+    "WSC",
+    1947
    ],
-   "tpl": "archive-pace#4",
-   "type": "onthisday"
-  },
-  {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
-   "parts": [
-    [
-     "Through 23 games, "
-    ],
-    [
-     "the San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
-     1
-    ],
-    [
-     " are 18–5. The last time they started this well was "
-    ],
-    [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
-     0
-    ],
-    [
-     " (also 18–5)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#5",
-   "type": "start"
-  },
-  {
-   "href": "seasons/1949-50.html#t-LAL",
-   "key": "onthisday:1950:LAL|AP=A/ap=a/final=51–17/pace=62/rec=11–5/season=1949-50/team=Minneapolis Lakers",
-   "parts": [
-    [
-     "Looking back to 1949-50, the "
-    ],
-    [
-     "Minneapolis Lakers",
-     "seasons/1949-50.html#t-LAL",
-     1
-    ],
-    [
-     " were 11–5 on this date. They ended at 51–17 and won the title."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAL",
-    1950
-   ],
-   "tpl": "archive-title#6",
+   "tpl": "archive-pace#5",
    "type": "onthisday"
   }
  ],
@@ -335,6 +365,16 @@
    "onthisday:2025:BOS|AP=A/ap=a/final=61–21/pace=61/rec=18–4/season=2024-25/team=Boston Celtics",
    "start:best:SAS:23|Team=The San Antonio Spurs/n=23/rec=18–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 18–5",
    "onthisday:1950:LAL|AP=A/ap=a/final=51–17/pace=62/rec=11–5/season=1949-50/team=Minneapolis Lakers"
+  ],
+  "2026-12-06": [
+   "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
+   "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
+   "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=76.9%/rec=30–9/tries=only 30 times in 39 tries/won=30 of 39",
+   "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
+   "mates:together:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/n=261/rec=184–77 (70.5%)/tag=No. 9 among current teammates with 200+ games",
+   "onthisday:1947:WSC|AP=A/ap=a/final=49–11/pace=67/rec=10–3/season=1946-47/team=Washington Capitols"
   ]
  }
 }
