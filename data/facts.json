@@ -1,125 +1,119 @@
 {
- "against": "2026-12-04|2026-12-03",
- "cutoff": "2026-12-03",
+ "against": "2026-12-07|2026-12-06",
+ "cutoff": "2026-12-06",
  "date": "2026-12-07",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
    "parts": [
     [
-     "At 5–18, "
+     "It's been a while since "
     ],
     [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "the Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
      1
     ],
     [
-     " have their worst 23-game start since "
+     " looked this good. They're 18–6 through 24 games, their best start since "
     ],
     [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
+     "the 2000-01 Philadelphia 76ers",
+     "seasons/2000-01.html#t-PHI",
      0
     ],
     [
-     " (also 5–18)."
+     " (also 18–6)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "PHI",
     2027
    ],
-   "tpl": "start-fr-since-worst#2",
+   "tpl": "start-fr-since-best#6",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:22|Team=The Atlanta Hawks/n=22/rec=14–8/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=16–6",
    "parts": [
     [
-     "Through 20 games, "
-    ],
-    [
-     "the Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " are 5–15. The last time they started this poorly was "
+     " haven't started this well since "
     ],
     [
-     "the 2014-15 Charlotte Hornets",
-     "seasons/2014-15.html#t-CHA",
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
      0
     ],
     [
-     " (also 5–15)."
+     ", when they were 16–6 through 22 games. This year they're 14–8."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "ATL",
     2027
    ],
-   "tpl": "start-fr-since-worst#5",
+   "tpl": "start-fr-since-best#1",
    "type": "start"
   },
   {
-   "href": "player/josh-hart.html?vs=WAS#vs-WAS",
-   "key": "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
+   "href": "player/kawhi-leonard.html?vs=CHA#vs-CHA",
+   "key": "matchup:kawhi-leonard:CHA|Opp=The Charlotte Hornets/P=Kawhi Leonard/a=an/opp=the Charlotte Hornets/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
    "parts": [
     [
-     "Josh Hart",
-     "player/josh-hart.html",
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
      1
     ],
     [
-     " has owned the Washington Wizards, going "
+     " has owned the Charlotte Hornets, going "
     ],
     [
      "17–3",
-     "player/josh-hart.html?vs=WAS#vs-WAS",
+     "player/kawhi-leonard.html?vs=CHA#vs-CHA",
      0
     ],
     [
      " in his career. They meet again tonight."
     ]
    ],
-   "pid": "1628404",
+   "pid": "202695",
    "team": null,
    "tpl": "tonight-good#2",
    "type": "matchup"
   },
   {
-   "href": "player/og-anunoby.html?vs=WAS#vs-WAS",
-   "key": "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "href": "player/draymond-green.html?vs=NOP#vs-NOP",
+   "key": "matchup:draymond-green:NOP|Opp=The New Orleans Pelicans/P=Draymond Green/a=an/opp=the New Orleans Pelicans/pct=84.4%/rec=38–7/tries=only 38 times in 45 tries/won=38 of 45",
    "parts": [
     [
-     "Good sign for "
-    ],
-    [
-     "OG Anunoby",
-     "player/og-anunoby.html",
+     "Draymond Green",
+     "player/draymond-green.html",
      1
     ],
     [
-     " tonight. His teams are "
+     " faces the New Orleans Pelicans tonight. His teams are "
     ],
     [
-     "22–4",
-     "player/og-anunoby.html?vs=WAS#vs-WAS",
+     "38–7",
+     "player/draymond-green.html?vs=NOP#vs-NOP",
      0
     ],
     [
-     " against the Washington Wizards."
+     " against them, an 84.4% win rate."
     ]
    ],
-   "pid": "1628384",
+   "pid": "203110",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-good#0",
    "type": "matchup"
   },
   {
@@ -349,10 +343,10 @@
    "onthisday:1947:WSC|AP=A/ap=a/final=49–11/pace=67/rec=10–3/season=1946-47/team=Washington Capitols"
   ],
   "2026-12-07": [
-   "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
-   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
-   "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
-   "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
+   "start:best:ATL:22|Team=The Atlanta Hawks/n=22/rec=14–8/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=16–6",
+   "matchup:kawhi-leonard:CHA|Opp=The Charlotte Hornets/P=Kawhi Leonard/a=an/opp=the Charlotte Hornets/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
+   "matchup:draymond-green:NOP|Opp=The New Orleans Pelicans/P=Draymond Green/a=an/opp=the New Orleans Pelicans/pct=84.4%/rec=38–7/tries=only 38 times in 45 tries/won=38 of 45",
    "mates:together:stephen-curry:draymond-green|P=Stephen Curry/Q=Draymond Green/n=804/rec=564–240 (70.1%)/tag=No. 10 among current teammates with 200+ games",
    "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals"
   ]

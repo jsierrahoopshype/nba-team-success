@@ -2,6 +2,380 @@
  "stories": [
   {
    "body": [
+    "Kevin Durant now has a better career win rate than Chris Paul (12-time All-Star) at 62.4%, which is No. 85 among players with 500+ games.",
+    "Jamal Murray climbed to No. 95 in career win % (62.1%) among players with 500+ games, ahead of Kobe Bryant (Hall of Famer) and Kurt Rambis.",
+    "Steven Adams passed Shai Gilgeous-Alexander (4-time All-Star) in career win % and is now at 61.9%, No. 100 among players with 500+ games.",
+    "Nikola Jokic moved past Dwight Howard (Hall of Famer) into No. 118 in career wins minus losses (+183).",
+    "At 2–20, the Sacramento Kings are off to the worst 22-game start in franchise history (79 seasons).",
+    "The LA Clippers are 5–17, their worst start through 22 games since 2010-11 (5–17).",
+    "At 5–19, the Milwaukee Bucks have their worst 24-game start since 2013-14 (5–19).",
+    "The Minnesota Timberwolves are 5–6 without Cody Williams and 13–0 with him (13 played, 11 missed).",
+    "Strange but true, the Milwaukee Bucks are 5–6 without Jericho Sims and 0–13 with him (13 played, 11 missed).",
+    "The Brooklyn Nets have been a good matchup for Norman Powell. His teams are 24–2 against them, and they play tonight."
+   ],
+   "cutoff": "2026-12-06",
+   "date": "2026-12-07",
+   "games": 7,
+   "games_date": "2026-12-06",
+   "headline": "Last night in Team Success · Dec. 6 games",
+   "img": "stories/img/2026-12-07.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=kevin-durant#p-kevin-durant",
+     "key": "pct-pass:kevin-durant:chris-paul",
+     "parts": [
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Chris Paul",
+       "player/chris-paul.html",
+       0
+      ],
+      [
+       " (12-time All-Star) at 62.4%, which is "
+      ],
+      [
+       "No. 85",
+       "lists/career-wins.html?sort=pct&cg=500&hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "chris-paul"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+     "key": "pct-pass:jamal-murray:kobe-bryant",
+     "parts": [
+      [
+       "Jamal Murray",
+       "player/jamal-murray.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 95",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+       0
+      ],
+      [
+       " in career win % (62.1%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Kobe Bryant",
+       "player/kobe-bryant.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "kurt-rambis",
+      "kobe-bryant"
+     ],
+     "pid": "1627750",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=steven-adams#p-steven-adams",
+     "key": "pct-pass:steven-adams:shai-gilgeous-alexander",
+     "parts": [
+      [
+       "Steven Adams",
+       "player/steven-adams.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Shai Gilgeous-Alexander",
+       "player/shai-gilgeous-alexander.html",
+       0
+      ],
+      [
+       " (4-time All-Star) in career win % and is now at 61.9%, "
+      ],
+      [
+       "No. 100",
+       "lists/career-wins.html?sort=pct&cg=500&hl=steven-adams#p-steven-adams",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "shai-gilgeous-alexander"
+     ],
+     "pid": "203500",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#1",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+     "key": "wl-pass:nikola-jokic:dwight-howard",
+     "parts": [
+      [
+       "Nikola Jokic",
+       "player/nikola-jokic.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Dwight Howard",
+       "player/dwight-howard.html",
+       0
+      ],
+      [
+       " (Hall of Famer) into "
+      ],
+      [
+       "No. 118",
+       "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+       0
+      ],
+      [
+       " in career wins minus losses (+183)."
+      ]
+     ],
+     "passed": [
+      "dwight-howard"
+     ],
+     "pid": "203999",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#1",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:22",
+     "parts": [
+      [
+       "At 2–20, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are off to the worst 22-game start in franchise history (79 seasons)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:22",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are 5–17, their worst start through 22 games since "
+      ],
+      [
+       "2010-11",
+       "seasons/2010-11.html#t-LAC",
+       0
+      ],
+      [
+       " (5–17)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:24",
+     "parts": [
+      [
+       "At 5–19, "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have their worst 24-game start since "
+      ],
+      [
+       "2013-14",
+       "seasons/2013-14.html#t-MIL",
+       0
+      ],
+      [
+       " (5–19)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are "
+      ],
+      [
+       "5–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and 13–0 with him (13 played, 11 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=jericho-sims#p-jericho-sims",
+     "key": "ww:jericho-sims",
+     "parts": [
+      [
+       "Strange but true, the Milwaukee Bucks are "
+      ],
+      [
+       "5–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=jericho-sims#p-jericho-sims",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Jericho Sims",
+       "player/jericho-sims.html",
+       1
+      ],
+      [
+       " and 0–13 with him (13 played, 11 missed)."
+      ]
+     ],
+     "pid": "1630579",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "player/norman-powell.html?vs=BKN#vs-BKN",
+     "key": "tonight:norman-powell:BKN",
+     "parts": [
+      [
+       "The Brooklyn Nets have been a good matchup for "
+      ],
+      [
+       "Norman Powell",
+       "player/norman-powell.html",
+       1
+      ],
+      [
+       ". His teams are "
+      ],
+      [
+       "24–2",
+       "player/norman-powell.html?vs=BKN#vs-BKN",
+       0
+      ],
+      [
+       " against them, and they play tonight."
+      ]
+     ],
+     "pid": "1626181",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#7",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "kevin-durant",
+    "jamal-murray",
+    "steven-adams",
+    "nikola-jokic",
+    "cody-williams",
+    "jericho-sims",
+    "norman-powell"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Donovan Mitchell climbed to No. 48 in career win % (64.6%) among players with 500+ games, ahead of Byron Scott.",
     "James Harden now has a better career win rate than Jamaal Wilkes (Hall of Famer) at 64.1%, which is No. 53 among players with 500+ games.",
     "Klay Thompson moved past Austin Croshere in career win %. At 62.4%, he's No. 87 among players with 500+ games.",
