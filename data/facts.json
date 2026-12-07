@@ -1,214 +1,186 @@
 {
  "against": "2026-12-04|2026-12-03",
  "cutoff": "2026-12-03",
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:21|Team=The Sacramento Kings/k=79/n=21/rec=2–19/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
    "parts": [
     [
-     "The Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "At 5–18, "
+    ],
+    [
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " have never been here before. They're 2–19 through 21 games, their worst start in 79 seasons."
+     " have their worst 23-game start since "
+    ],
+    [
+     "the 2013-14 Milwaukee Bucks",
+     "seasons/2013-14.html#t-MIL",
+     0
+    ],
+    [
+     " (also 5–18)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-ever-worst#6",
+   "tpl": "start-fr-since-worst#2",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:23|Team=The Philadelphia 76ers/n=23/rec=18–5/team=the Philadelphia 76ers/then=the 1984-85 Philadelphia 76ers/then_rec=also 18–5",
+   "href": "seasons/2026-27.html#t-CHA",
+   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
    "parts": [
     [
-     "The Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "Through 20 games, "
+    ],
+    [
+     "the Charlotte Hornets",
+     "seasons/2026-27.html#t-CHA",
      1
     ],
     [
-     " haven't started this well since "
+     " are 5–15. The last time they started this poorly was "
     ],
     [
-     "the 1984-85 Philadelphia 76ers",
-     "seasons/1984-85.html#t-PHI",
+     "the 2014-15 Charlotte Hornets",
+     "seasons/2014-15.html#t-CHA",
      0
     ],
     [
-     ", when they were also 18–5 through 23 games. This year they're 18–5."
+     " (also 5–15)."
     ]
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "CHA",
     2027
    ],
-   "tpl": "start-fr-since-best#1",
+   "tpl": "start-fr-since-worst#5",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=12/rec=0–12/tm=the Milwaukee Bucks",
+   "href": "player/josh-hart.html?vs=WAS#vs-WAS",
+   "key": "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
    "parts": [
     [
-     "The Milwaukee Bucks haven't won with "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
+     "Josh Hart",
+     "player/josh-hart.html",
      1
     ],
     [
-     " in the lineup this season, 0–12 in his 12 games."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#1",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=12/rec=12–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "Still no losses for the Minnesota Timberwolves with "
+     " has owned the Washington Wizards, going "
     ],
     [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     " playing, 12–0 this season."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#6",
-   "type": "split"
-  },
-  {
-   "href": "player/paul-george.html?vs=DET#vs-DET",
-   "key": "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=76.9%/rec=30–9/tries=only 30 times in 39 tries/won=30 of 39",
-   "parts": [
-    [
-     "History favors "
-    ],
-    [
-     "Paul George",
-     "player/paul-george.html",
-     1
-    ],
-    [
-     " tonight against the Detroit Pistons, with his teams at "
-    ],
-    [
-     "30–9",
-     "player/paul-george.html?vs=DET#vs-DET",
+     "17–3",
+     "player/josh-hart.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " in the regular season."
+     " in his career. They meet again tonight."
     ]
    ],
-   "pid": "202331",
+   "pid": "1628404",
    "team": null,
-   "tpl": "tonight-good#6",
+   "tpl": "tonight-good#2",
    "type": "matchup"
   },
   {
-   "href": "player/john-collins.html?vs=BOS#vs-BOS",
-   "key": "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
+   "href": "player/og-anunoby.html?vs=WAS#vs-WAS",
+   "key": "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
    "parts": [
     [
-     "John Collins",
-     "player/john-collins.html",
+     "Good sign for "
+    ],
+    [
+     "OG Anunoby",
+     "player/og-anunoby.html",
      1
     ],
     [
-     " faces the Boston Celtics tonight. His teams are "
+     " tonight. His teams are "
     ],
     [
-     "6–18",
-     "player/john-collins.html?vs=BOS#vs-BOS",
+     "22–4",
+     "player/og-anunoby.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against them, a 25.0% win rate."
+     " against the Washington Wizards."
     ]
    ],
-   "pid": "1628381",
+   "pid": "1628384",
    "team": null,
-   "tpl": "tonight-bad#0",
+   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
-   "href": "player/zeke-nnaji.html#mates",
-   "key": "mates:together:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/n=261/rec=184–77 (70.5%)/tag=No. 9 among current teammates with 200+ games",
+   "href": "player/stephen-curry.html#mates",
+   "key": "mates:together:stephen-curry:draymond-green|P=Stephen Curry/Q=Draymond Green/n=804/rec=564–240 (70.1%)/tag=No. 10 among current teammates with 200+ games",
    "parts": [
     [
-     "In 261 games side by side, "
+     "Few teammates win like "
     ],
     [
-     "Zeke Nnaji",
-     "player/zeke-nnaji.html",
+     "Stephen Curry",
+     "player/stephen-curry.html",
      1
     ],
     [
      " and "
     ],
     [
-     "Nikola Jokic",
-     "player/nikola-jokic.html",
+     "Draymond Green",
+     "player/draymond-green.html",
      1
     ],
     [
-     " are "
+     ", who are "
     ],
     [
-     "184–77 (70.5%)",
-     "player/zeke-nnaji.html#mates",
+     "564–240 (70.1%)",
+     "player/stephen-curry.html#mates",
      0
     ],
     [
-     ". That's No. 9 among current teammates with 200+ games."
+     " in 804 games together. That's No. 10 among current teammates with 200+ games."
     ]
    ],
-   "pid": "1630192",
+   "pid": "201939",
    "team": null,
-   "tpl": "mates-together#2",
+   "tpl": "mates-together#5",
    "type": "mates"
   },
   {
-   "href": "seasons/1946-47.html#t-WSC",
-   "key": "onthisday:1947:WSC|AP=A/ap=a/final=49–11/pace=67/rec=10–3/season=1946-47/team=Washington Capitols",
+   "href": "seasons/1949-50.html#t-PHI",
+   "key": "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals",
    "parts": [
     [
-     "The "
+     "Looking back to 1949-50, the "
     ],
     [
-     "Washington Capitols",
-     "seasons/1946-47.html#t-WSC",
+     "Syracuse Nationals",
+     "seasons/1949-50.html#t-PHI",
      1
     ],
     [
-     " were 10–3 on this date in 1946-47 and finished 49–11, a 67-win pace."
+     " were 15–1 on this date. They finished 51–13, a 65-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "WSC",
-    1947
+    "PHI",
+    1950
    ],
-   "tpl": "archive-pace#5",
+   "tpl": "archive-pace#6",
    "type": "onthisday"
   }
  ],
@@ -375,6 +347,14 @@
    "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
    "mates:together:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/n=261/rec=184–77 (70.5%)/tag=No. 9 among current teammates with 200+ games",
    "onthisday:1947:WSC|AP=A/ap=a/final=49–11/pace=67/rec=10–3/season=1946-47/team=Washington Capitols"
+  ],
+  "2026-12-07": [
+   "start:worst:MIL:23|Team=The Milwaukee Bucks/n=23/rec=5–18/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–18",
+   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
+   "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "mates:together:stephen-curry:draymond-green|P=Stephen Curry/Q=Draymond Green/n=804/rec=564–240 (70.1%)/tag=No. 10 among current teammates with 200+ games",
+   "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals"
   ]
  }
 }
