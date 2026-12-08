@@ -1,181 +1,200 @@
 {
  "against": "2026-12-07|2026-12-06",
  "cutoff": "2026-12-06",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
+   "href": "seasons/2026-27.html#t-CHA",
+   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
    "parts": [
     [
-     "It's been a while since "
+     "At 5–15, "
     ],
     [
-     "the Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "the Charlotte Hornets",
+     "seasons/2026-27.html#t-CHA",
      1
     ],
     [
-     " looked this good. They're 18–6 through 24 games, their best start since "
+     " have their worst 20-game start since "
     ],
     [
-     "the 2000-01 Philadelphia 76ers",
-     "seasons/2000-01.html#t-PHI",
+     "the 2014-15 Charlotte Hornets",
+     "seasons/2014-15.html#t-CHA",
      0
     ],
     [
-     " (also 18–6)."
+     " (also 5–15)."
     ]
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "CHA",
     2027
    ],
-   "tpl": "start-fr-since-best#6",
+   "tpl": "start-fr-since-worst#2",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:22|Team=The Atlanta Hawks/n=22/rec=14–8/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=16–6",
+   "href": "seasons/2026-27.html#t-POR",
+   "key": "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "The Portland Trail Blazers",
+     "seasons/2026-27.html#t-POR",
      1
     ],
     [
      " haven't started this well since "
     ],
     [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
+     "the 2014-15 Portland Trail Blazers",
+     "seasons/2014-15.html#t-POR",
      0
     ],
     [
-     ", when they were 16–6 through 22 games. This year they're 14–8."
+     ", when they were 17–6 through 23 games. This year they're 15–8."
     ]
    ],
    "pid": null,
    "team": [
-    "ATL",
+    "POR",
     2027
    ],
    "tpl": "start-fr-since-best#1",
    "type": "start"
   },
   {
-   "href": "player/kawhi-leonard.html?vs=CHA#vs-CHA",
-   "key": "matchup:kawhi-leonard:CHA|Opp=The Charlotte Hornets/P=Kawhi Leonard/a=an/opp=the Charlotte Hornets/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
+   "href": "player/keldon-johnson.html?vs=MEM#vs-MEM",
+   "key": "matchup:keldon-johnson:MEM|Opp=The Memphis Grizzlies/P=Keldon Johnson/a=a/opp=the Memphis Grizzlies/pct=27.3%/rec=6–16/tries=only 6 times in 22 tries/won=6 of 22",
    "parts": [
     [
-     "Kawhi Leonard",
-     "player/kawhi-leonard.html",
+     "The Memphis Grizzlies have had "
+    ],
+    [
+     "Keldon Johnson",
+     "player/keldon-johnson.html",
      1
     ],
     [
-     " has owned the Charlotte Hornets, going "
+     "'s number, "
     ],
     [
-     "17–3",
-     "player/kawhi-leonard.html?vs=CHA#vs-CHA",
+     "6–16",
+     "player/keldon-johnson.html?vs=MEM#vs-MEM",
      0
     ],
     [
-     " in his career. They meet again tonight."
+     " against his teams. They meet again tonight."
     ]
    ],
-   "pid": "202695",
+   "pid": "1629640",
    "team": null,
-   "tpl": "tonight-good#2",
+   "tpl": "tonight-bad#3",
    "type": "matchup"
   },
   {
-   "href": "player/draymond-green.html?vs=NOP#vs-NOP",
-   "key": "matchup:draymond-green:NOP|Opp=The New Orleans Pelicans/P=Draymond Green/a=an/opp=the New Orleans Pelicans/pct=84.4%/rec=38–7/tries=only 38 times in 45 tries/won=38 of 45",
+   "href": "player/cj-mccollum.html?vs=BOS#vs-BOS",
+   "key": "matchup:cj-mccollum:BOS|Opp=The Boston Celtics/P=CJ McCollum/a=a/opp=the Boston Celtics/pct=32.1%/rec=9–19/tries=only 9 times in 28 tries/won=9 of 28",
    "parts": [
     [
-     "Draymond Green",
-     "player/draymond-green.html",
+     "History isn't on "
+    ],
+    [
+     "CJ McCollum",
+     "player/cj-mccollum.html",
      1
     ],
     [
-     " faces the New Orleans Pelicans tonight. His teams are "
+     "'s side tonight against the Boston Celtics, with his teams at "
     ],
     [
-     "38–7",
-     "player/draymond-green.html?vs=NOP#vs-NOP",
+     "9–19",
+     "player/cj-mccollum.html?vs=BOS#vs-BOS",
      0
     ],
     [
-     " against them, an 84.4% win rate."
+     " in the regular season."
     ]
    ],
-   "pid": "203110",
+   "pid": "203468",
    "team": null,
-   "tpl": "tonight-good#0",
+   "tpl": "tonight-bad#5",
    "type": "matchup"
   },
   {
-   "href": "player/stephen-curry.html#mates",
-   "key": "mates:together:stephen-curry:draymond-green|P=Stephen Curry/Q=Draymond Green/n=804/rec=564–240 (70.1%)/tag=No. 10 among current teammates with 200+ games",
+   "href": "seasons/1956-57.html#t-BOS",
+   "key": "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics",
    "parts": [
     [
-     "Few teammates win like "
+     "On this date in 1956-57, the eventual champion "
     ],
     [
-     "Stephen Curry",
-     "player/stephen-curry.html",
+     "Boston Celtics",
+     "seasons/1956-57.html#t-BOS",
      1
+    ],
+    [
+     " stood at 14–4. They finished 44–28."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "BOS",
+    1957
+   ],
+   "tpl": "archive-title#4",
+   "type": "onthisday"
+  },
+  {
+   "href": "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+   "key": "pass:career-wins:rudy-gobert:hersey-hawkins|P=Rudy Gobert/names=Hersey Hawkins, Taj Gibson and Walter Davis/rank=No. 172/val=545",
+   "parts": [
+    [
+     "Rudy Gobert",
+     "player/rudy-gobert.html",
+     1
+    ],
+    [
+     " now has more career wins than "
+    ],
+    [
+     "Hersey Hawkins",
+     "player/hersey-hawkins.html",
+     0
+    ],
+    [
+     ", "
+    ],
+    [
+     "Taj Gibson",
+     "player/taj-gibson.html",
+     0
     ],
     [
      " and "
     ],
     [
-     "Draymond Green",
-     "player/draymond-green.html",
-     1
-    ],
-    [
-     ", who are "
-    ],
-    [
-     "564–240 (70.1%)",
-     "player/stephen-curry.html#mates",
+     "Walter Davis",
+     "player/walter-davis.html",
      0
     ],
     [
-     " in 804 games together. That's No. 10 among current teammates with 200+ games."
+     ", 545 in all, good for "
+    ],
+    [
+     "No. 172",
+     "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+     0
+    ],
+    [
+     "."
     ]
    ],
-   "pid": "201939",
+   "pid": "203497",
    "team": null,
-   "tpl": "mates-together#5",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/1949-50.html#t-PHI",
-   "key": "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals",
-   "parts": [
-    [
-     "Looking back to 1949-50, the "
-    ],
-    [
-     "Syracuse Nationals",
-     "seasons/1949-50.html#t-PHI",
-     1
-    ],
-    [
-     " were 15–1 on this date. They finished 51–13, a 65-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "PHI",
-    1950
-   ],
-   "tpl": "archive-pace#6",
-   "type": "onthisday"
+   "tpl": "wins-pass#6",
+   "type": "pass"
   }
  ],
  "history": {
@@ -349,6 +368,14 @@
    "matchup:draymond-green:NOP|Opp=The New Orleans Pelicans/P=Draymond Green/a=an/opp=the New Orleans Pelicans/pct=84.4%/rec=38–7/tries=only 38 times in 45 tries/won=38 of 45",
    "mates:together:stephen-curry:draymond-green|P=Stephen Curry/Q=Draymond Green/n=804/rec=564–240 (70.1%)/tag=No. 10 among current teammates with 200+ games",
    "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals"
+  ],
+  "2026-12-08": [
+   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
+   "matchup:keldon-johnson:MEM|Opp=The Memphis Grizzlies/P=Keldon Johnson/a=a/opp=the Memphis Grizzlies/pct=27.3%/rec=6–16/tries=only 6 times in 22 tries/won=6 of 22",
+   "matchup:cj-mccollum:BOS|Opp=The Boston Celtics/P=CJ McCollum/a=a/opp=the Boston Celtics/pct=32.1%/rec=9–19/tries=only 9 times in 28 tries/won=9 of 28",
+   "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics",
+   "pass:career-wins:rudy-gobert:hersey-hawkins|P=Rudy Gobert/names=Hersey Hawkins, Taj Gibson and Walter Davis/rank=No. 172/val=545"
   ]
  }
 }
