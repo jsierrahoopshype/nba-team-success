@@ -2,6 +2,397 @@
  "stories": [
   {
    "body": [
+    "Georges Niang climbed to No. 42 in career win % (65.0%) among players with 500+ games, ahead of Wali Jones.",
+    "Stephen Curry climbed past Bill Russell (Hall of Famer) and Mike Conley on the career wins list. He's now No. 54 with 691.",
+    "Draymond Green jumped Oscar Robertson (Hall of Famer), Dan Majerle (3-time All-Star) and Dale Ellis and now sits No. 90 in career wins with 628.",
+    "At 5–16, the Charlotte Hornets have their worst 21-game start since 2011-12 (3–18).",
+    "Without Caleb Wilson, the Chicago Bulls are 7–5. With him, 1–9 (10 played, 12 missed).",
+    "The Brooklyn Nets have gone 5–3 in the 8 games Nolan Traore has missed and 2–12 in the 14 he's played.",
+    "Big gap for the New Orleans Pelicans, who are 6–5 with Trendon Watford and 1–12 without him (11 played, 13 missed).",
+    "Strange but true, the Golden State Warriors are 8–2 without Malevy Leons and 4–8 with him (12 played, 10 missed).",
+    "The Chicago Bulls are 5–3 without Zach Collins and 3–11 with him (14 played, 8 missed).",
+    "The Chicago Bulls are 3–11 when Leonard Miller plays and 5–3 when he doesn't (14 played, 8 missed)."
+   ],
+   "cutoff": "2026-12-07",
+   "date": "2026-12-08",
+   "games": 4,
+   "games_date": "2026-12-07",
+   "headline": "Last night in Team Success · Dec. 7 games",
+   "img": "stories/img/2026-12-08.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+     "key": "pct-pass:georges-niang:wali-jones",
+     "parts": [
+      [
+       "Georges Niang",
+       "player/georges-niang.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 42",
+       "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+       0
+      ],
+      [
+       " in career win % (65.0%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Wali Jones",
+       "player/wali-jones.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "wali-jones"
+     ],
+     "pid": "1627777",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=stephen-curry#p-stephen-curry",
+     "key": "wins-pass:stephen-curry:bill-russell",
+     "parts": [
+      [
+       "Stephen Curry",
+       "player/stephen-curry.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Bill Russell",
+       "player/bill-russell.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Mike Conley",
+       "player/mike-conley.html",
+       0
+      ],
+      [
+       " on the career wins list. He's now "
+      ],
+      [
+       "No. 54",
+       "lists/career-wins.html?hl=stephen-curry#p-stephen-curry",
+       0
+      ],
+      [
+       " with 691."
+      ]
+     ],
+     "passed": [
+      "bill-russell",
+      "mike-conley"
+     ],
+     "pid": "201939",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#2",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=draymond-green#p-draymond-green",
+     "key": "wins-pass:draymond-green:oscar-robertson",
+     "parts": [
+      [
+       "Draymond Green",
+       "player/draymond-green.html",
+       1
+      ],
+      [
+       " jumped "
+      ],
+      [
+       "Oscar Robertson",
+       "player/oscar-robertson.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Dan Majerle",
+       "player/dan-majerle.html",
+       0
+      ],
+      [
+       " (3-time All-Star) and "
+      ],
+      [
+       "Dale Ellis",
+       "player/dale-ellis.html",
+       0
+      ],
+      [
+       " and now sits "
+      ],
+      [
+       "No. 90",
+       "lists/career-wins.html?hl=draymond-green#p-draymond-green",
+       0
+      ],
+      [
+       " in career wins with 628."
+      ]
+     ],
+     "passed": [
+      "dan-majerle",
+      "oscar-robertson",
+      "dale-ellis"
+     ],
+     "pid": "203110",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#7",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-CHA",
+     "key": "start:worst:CHA:21",
+     "parts": [
+      [
+       "At 5–16, "
+      ],
+      [
+       "the Charlotte Hornets",
+       "seasons/2026-27.html#t-CHA",
+       1
+      ],
+      [
+       " have their worst 21-game start since "
+      ],
+      [
+       "2011-12",
+       "seasons/2011-12.html#t-CHA",
+       0
+      ],
+      [
+       " (3–18)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "CHA",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       ", the Chicago Bulls are "
+      ],
+      [
+       "7–5",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       ". With him, 1–9 (10 played, 12 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+     "key": "ww:nolan-traore",
+     "parts": [
+      [
+       "The Brooklyn Nets have gone "
+      ],
+      [
+       "5–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+       0
+      ],
+      [
+       " in the 8 games "
+      ],
+      [
+       "Nolan Traore",
+       "player/nolan-traore.html",
+       1
+      ],
+      [
+       " has missed and 2–12 in the 14 he's played."
+      ]
+     ],
+     "pid": "1642849",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#4",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=trendon-watford#p-trendon-watford",
+     "key": "ww:trendon-watford",
+     "parts": [
+      [
+       "Big gap for the New Orleans Pelicans, who are 6–5 with "
+      ],
+      [
+       "Trendon Watford",
+       "player/trendon-watford.html",
+       1
+      ],
+      [
+       " and "
+      ],
+      [
+       "1–12",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=trendon-watford#p-trendon-watford",
+       0
+      ],
+      [
+       " without him (11 played, 13 missed)."
+      ]
+     ],
+     "pid": "1630570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=malevy-leons#p-malevy-leons",
+     "key": "ww:malevy-leons",
+     "parts": [
+      [
+       "Strange but true, the Golden State Warriors are "
+      ],
+      [
+       "8–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=malevy-leons#p-malevy-leons",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Malevy Leons",
+       "player/malevy-leons.html",
+       1
+      ],
+      [
+       " and 4–8 with him (12 played, 10 missed)."
+      ]
+     ],
+     "pid": "1642502",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+     "key": "ww:zach-collins",
+     "parts": [
+      [
+       "The Chicago Bulls are "
+      ],
+      [
+       "5–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Zach Collins",
+       "player/zach-collins.html",
+       1
+      ],
+      [
+       " and 3–11 with him (14 played, 8 missed)."
+      ]
+     ],
+     "pid": "1628380",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=leonard-miller#p-leonard-miller",
+     "key": "ww:leonard-miller",
+     "parts": [
+      [
+       "The Chicago Bulls are 3–11 when "
+      ],
+      [
+       "Leonard Miller",
+       "player/leonard-miller.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "5–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=leonard-miller#p-leonard-miller",
+       0
+      ],
+      [
+       " when he doesn't (14 played, 8 missed)."
+      ]
+     ],
+     "pid": "1631159",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#1",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "georges-niang",
+    "stephen-curry",
+    "draymond-green",
+    "caleb-wilson",
+    "nolan-traore",
+    "trendon-watford",
+    "malevy-leons",
+    "zach-collins",
+    "leonard-miller"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Kevin Durant now has a better career win rate than Chris Paul (12-time All-Star) at 62.4%, which is No. 85 among players with 500+ games.",
     "Jamal Murray climbed to No. 95 in career win % (62.1%) among players with 500+ games, ahead of Kobe Bryant (Hall of Famer) and Kurt Rambis.",
     "Steven Adams passed Shai Gilgeous-Alexander (4-time All-Star) in career win % and is now at 61.9%, No. 100 among players with 500+ games.",

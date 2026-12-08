@@ -1,68 +1,102 @@
 {
- "against": "2026-12-07|2026-12-06",
- "cutoff": "2026-12-06",
+ "against": "2026-12-08|2026-12-07",
+ "cutoff": "2026-12-07",
  "date": "2026-12-08",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:22|Team=The Sacramento Kings/k=79/n=22/rec=2–20/team=the Sacramento Kings",
    "parts": [
     [
-     "At 5–15, "
+     "Through 22 games, "
     ],
     [
-     "the Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " have their worst 20-game start since "
-    ],
-    [
-     "the 2014-15 Charlotte Hornets",
-     "seasons/2014-15.html#t-CHA",
-     0
-    ],
-    [
-     " (also 5–15)."
+     " are 2–20, worse than any start in their 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#2",
+   "tpl": "start-fr-ever-worst#5",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:22|Team=The LA Clippers/n=22/rec=5–17/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–17",
    "parts": [
     [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " haven't started this well since "
+     " sit at 5–17, a start they haven't seen through 22 games since "
     ],
     [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     ", when they were 17–6 through 23 games. This year they're 15–8."
+     " (also 5–17)."
     ]
    ],
    "pid": null,
    "team": [
-    "POR",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-since-best#1",
+   "tpl": "start-fr-since-worst#7",
    "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "It's 0–13 for the Milwaukee Bucks in the games "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " has played this season."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#7",
+   "type": "split"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=13/rec=13–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "Perfect so far with "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     ". The Minnesota Timberwolves are 13–0 when he plays."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#2",
+   "type": "split"
   },
   {
    "href": "player/keldon-johnson.html?vs=MEM#vs-MEM",
@@ -145,56 +179,6 @@
    ],
    "tpl": "archive-title#4",
    "type": "onthisday"
-  },
-  {
-   "href": "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
-   "key": "pass:career-wins:rudy-gobert:hersey-hawkins|P=Rudy Gobert/names=Hersey Hawkins, Taj Gibson and Walter Davis/rank=No. 172/val=545",
-   "parts": [
-    [
-     "Rudy Gobert",
-     "player/rudy-gobert.html",
-     1
-    ],
-    [
-     " now has more career wins than "
-    ],
-    [
-     "Hersey Hawkins",
-     "player/hersey-hawkins.html",
-     0
-    ],
-    [
-     ", "
-    ],
-    [
-     "Taj Gibson",
-     "player/taj-gibson.html",
-     0
-    ],
-    [
-     " and "
-    ],
-    [
-     "Walter Davis",
-     "player/walter-davis.html",
-     0
-    ],
-    [
-     ", 545 in all, good for "
-    ],
-    [
-     "No. 172",
-     "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
-     0
-    ],
-    [
-     "."
-    ]
-   ],
-   "pid": "203497",
-   "team": null,
-   "tpl": "wins-pass#6",
-   "type": "pass"
   }
  ],
  "history": {
@@ -370,12 +354,13 @@
    "onthisday:1950:PHI|AP=A/ap=a/final=51–13/pace=65/rec=15–1/season=1949-50/team=Syracuse Nationals"
   ],
   "2026-12-08": [
-   "start:worst:CHA:20|Team=The Charlotte Hornets/n=20/rec=5–15/team=the Charlotte Hornets/then=the 2014-15 Charlotte Hornets/then_rec=also 5–15",
-   "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
+   "start:worst:SAC:22|Team=The Sacramento Kings/k=79/n=22/rec=2–20/team=the Sacramento Kings",
+   "start:worst:LAC:22|Team=The LA Clippers/n=22/rec=5–17/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–17",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=13/rec=13–0/tm=the Minnesota Timberwolves",
    "matchup:keldon-johnson:MEM|Opp=The Memphis Grizzlies/P=Keldon Johnson/a=a/opp=the Memphis Grizzlies/pct=27.3%/rec=6–16/tries=only 6 times in 22 tries/won=6 of 22",
    "matchup:cj-mccollum:BOS|Opp=The Boston Celtics/P=CJ McCollum/a=a/opp=the Boston Celtics/pct=32.1%/rec=9–19/tries=only 9 times in 28 tries/won=9 of 28",
-   "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics",
-   "pass:career-wins:rudy-gobert:hersey-hawkins|P=Rudy Gobert/names=Hersey Hawkins, Taj Gibson and Walter Davis/rank=No. 172/val=545"
+   "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics"
   ]
  }
 }
