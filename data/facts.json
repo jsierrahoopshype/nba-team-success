@@ -1,184 +1,195 @@
 {
- "against": "2026-12-08|2026-12-07",
- "cutoff": "2026-12-07",
- "date": "2026-12-08",
+ "against": "2026-12-09|2026-12-08",
+ "cutoff": "2026-12-08",
+ "date": "2026-12-09",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:22|Team=The Sacramento Kings/k=79/n=22/rec=2–20/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-PHI",
+   "key": "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
    "parts": [
     [
-     "Through 22 games, "
+     "At 18–6, "
     ],
     [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "the Philadelphia 76ers",
+     "seasons/2026-27.html#t-PHI",
      1
     ],
     [
-     " are 2–20, worse than any start in their 79 seasons."
+     " have their best 24-game start since "
+    ],
+    [
+     "the 2000-01 Philadelphia 76ers",
+     "seasons/2000-01.html#t-PHI",
+     0
+    ],
+    [
+     " (also 18–6)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "PHI",
     2027
    ],
-   "tpl": "start-fr-ever-worst#5",
+   "tpl": "start-fr-since-best#2",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:22|Team=The LA Clippers/n=22/rec=5–17/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–17",
+   "href": "seasons/2026-27.html#t-CHA",
+   "key": "start:worst:CHA:21|Team=The Charlotte Hornets/n=21/rec=5–16/team=the Charlotte Hornets/then=the 2011-12 Charlotte Bobcats/then_rec=3–18",
    "parts": [
     [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
+     "The Charlotte Hornets",
+     "seasons/2026-27.html#t-CHA",
      1
     ],
     [
-     " sit at 5–17, a start they haven't seen through 22 games since "
+     " are 5–16 through 21 games. You have to go back to "
     ],
     [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
+     "the 2011-12 Charlotte Bobcats",
+     "seasons/2011-12.html#t-CHA",
      0
     ],
     [
-     " (also 5–17)."
+     " (3–18) to find a start this rough."
     ]
    ],
    "pid": null,
    "team": [
-    "LAC",
+    "CHA",
     2027
    ],
-   "tpl": "start-fr-since-worst#7",
+   "tpl": "start-fr-since-worst#3",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "href": "seasons/1963-64.html#t-BOS",
+   "key": "onthisday:1964:BOS|AP=A/ap=a/final=59–21/pace=60/rec=17–2/season=1963-64/team=Boston Celtics",
    "parts": [
     [
-     "It's 0–13 for the Milwaukee Bucks in the games "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     " has played this season."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#7",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=13/rec=13–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "Perfect so far with "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     ". The Minnesota Timberwolves are 13–0 when he plays."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#2",
-   "type": "split"
-  },
-  {
-   "href": "player/keldon-johnson.html?vs=MEM#vs-MEM",
-   "key": "matchup:keldon-johnson:MEM|Opp=The Memphis Grizzlies/P=Keldon Johnson/a=a/opp=the Memphis Grizzlies/pct=27.3%/rec=6–16/tries=only 6 times in 22 tries/won=6 of 22",
-   "parts": [
-    [
-     "The Memphis Grizzlies have had "
-    ],
-    [
-     "Keldon Johnson",
-     "player/keldon-johnson.html",
-     1
-    ],
-    [
-     "'s number, "
-    ],
-    [
-     "6–16",
-     "player/keldon-johnson.html?vs=MEM#vs-MEM",
-     0
-    ],
-    [
-     " against his teams. They meet again tonight."
-    ]
-   ],
-   "pid": "1629640",
-   "team": null,
-   "tpl": "tonight-bad#3",
-   "type": "matchup"
-  },
-  {
-   "href": "player/cj-mccollum.html?vs=BOS#vs-BOS",
-   "key": "matchup:cj-mccollum:BOS|Opp=The Boston Celtics/P=CJ McCollum/a=a/opp=the Boston Celtics/pct=32.1%/rec=9–19/tries=only 9 times in 28 tries/won=9 of 28",
-   "parts": [
-    [
-     "History isn't on "
-    ],
-    [
-     "CJ McCollum",
-     "player/cj-mccollum.html",
-     1
-    ],
-    [
-     "'s side tonight against the Boston Celtics, with his teams at "
-    ],
-    [
-     "9–19",
-     "player/cj-mccollum.html?vs=BOS#vs-BOS",
-     0
-    ],
-    [
-     " in the regular season."
-    ]
-   ],
-   "pid": "203468",
-   "team": null,
-   "tpl": "tonight-bad#5",
-   "type": "matchup"
-  },
-  {
-   "href": "seasons/1956-57.html#t-BOS",
-   "key": "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics",
-   "parts": [
-    [
-     "On this date in 1956-57, the eventual champion "
+     "Remember the 1963-64 "
     ],
     [
      "Boston Celtics",
-     "seasons/1956-57.html#t-BOS",
+     "seasons/1963-64.html#t-BOS",
      1
     ],
     [
-     " stood at 14–4. They finished 44–28."
+     "? On this date they were 17–2, on the way to a 59–21 finish and a title."
     ]
    ],
    "pid": null,
    "team": [
     "BOS",
-    1957
+    1964
    ],
-   "tpl": "archive-title#4",
+   "tpl": "archive-title#3",
    "type": "onthisday"
+  },
+  {
+   "href": "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+   "key": "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
+   "parts": [
+    [
+     "Harrison Barnes",
+     "player/harrison-barnes.html",
+     1
+    ],
+    [
+     " now has more career wins than "
+    ],
+    [
+     "Kurt Thomas",
+     "player/kurt-thomas.html",
+     0
+    ],
+    [
+     " and "
+    ],
+    [
+     "Rick Mahorn",
+     "player/rick-mahorn.html",
+     0
+    ],
+    [
+     ", 595 in all, good for "
+    ],
+    [
+     "No. 123",
+     "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+     0
+    ],
+    [
+     "."
+    ]
+   ],
+   "pid": "203084",
+   "team": null,
+   "tpl": "wins-pass#6",
+   "type": "pass"
+  },
+  {
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
+   "parts": [
+    [
+     "Through 24 games, "
+    ],
+    [
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
+     1
+    ],
+    [
+     " are 5–19. The last time they started this poorly was "
+    ],
+    [
+     "the 2013-14 Milwaukee Bucks",
+     "seasons/2013-14.html#t-MIL",
+     0
+    ],
+    [
+     " (also 5–19)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2027
+   ],
+   "tpl": "start-fr-since-worst#5",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-POR",
+   "key": "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
+   "parts": [
+    [
+     "The Portland Trail Blazers",
+     "seasons/2026-27.html#t-POR",
+     1
+    ],
+    [
+     " are 15–8, their best start through 23 games since "
+    ],
+    [
+     "the 2014-15 Portland Trail Blazers",
+     "seasons/2014-15.html#t-POR",
+     0
+    ],
+    [
+     " (17–6)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "POR",
+    2027
+   ],
+   "tpl": "start-fr-since-best#0",
+   "type": "start"
   }
  ],
  "history": {
@@ -361,6 +372,14 @@
    "matchup:keldon-johnson:MEM|Opp=The Memphis Grizzlies/P=Keldon Johnson/a=a/opp=the Memphis Grizzlies/pct=27.3%/rec=6–16/tries=only 6 times in 22 tries/won=6 of 22",
    "matchup:cj-mccollum:BOS|Opp=The Boston Celtics/P=CJ McCollum/a=a/opp=the Boston Celtics/pct=32.1%/rec=9–19/tries=only 9 times in 28 tries/won=9 of 28",
    "onthisday:1957:BOS|AP=A/ap=a/final=44–28/pace=50/rec=14–4/season=1956-57/team=Boston Celtics"
+  ],
+  "2026-12-09": [
+   "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
+   "start:worst:CHA:21|Team=The Charlotte Hornets/n=21/rec=5–16/team=the Charlotte Hornets/then=the 2011-12 Charlotte Bobcats/then_rec=3–18",
+   "onthisday:1964:BOS|AP=A/ap=a/final=59–21/pace=60/rec=17–2/season=1963-64/team=Boston Celtics",
+   "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
+   "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
+   "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6"
   ]
  }
 }

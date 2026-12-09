@@ -2,6 +2,297 @@
  "stories": [
   {
    "body": [
+    "Derrick White passed Matt Bonner in career win % and is now at 63.8%, No. 61 among players with 500+ games.",
+    "Paul George passed Bob Dandridge (Hall of Famer) and is now No. 114 in career wins minus losses (+185).",
+    "Sam Hauser climbed past Paul Westphal (Hall of Famer), Dick Barnett (Hall of Famer), Joel Embiid (7-time All-Star) and Steve Smith on the wins-minus-losses list. He's No. 156 at +160.",
+    "The Atlanta Hawks keep rolling at 14–9, their best mark after 23 games since 2015-16 (14–9).",
+    "The San Antonio Spurs haven't started this well since 2016-17, when they were 20–5 through 25 games. This year they're 20–5.",
+    "The Memphis Grizzlies look like a different team with Quinten Post, 13–3 with him and 3–6 without (16 played, 9 missed).",
+    "Without Chris Cenac Jr., the Boston Celtics are 12–2. With him, 4–6 (10 played, 14 missed)."
+   ],
+   "cutoff": "2026-12-08",
+   "date": "2026-12-09",
+   "games": 2,
+   "games_date": "2026-12-08",
+   "headline": "Last night in Team Success · Dec. 8 games",
+   "img": "stories/img/2026-12-09.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:matt-bonner",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Matt Bonner",
+       "player/matt-bonner.html",
+       0
+      ],
+      [
+       " in career win % and is now at 63.8%, "
+      ],
+      [
+       "No. 61",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "matt-bonner"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#1",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+     "key": "wl-pass:paul-george:bob-dandridge",
+     "parts": [
+      [
+       "Paul George",
+       "player/paul-george.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Bob Dandridge",
+       "player/bob-dandridge.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and is now "
+      ],
+      [
+       "No. 114",
+       "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+       0
+      ],
+      [
+       " in career wins minus losses (+185)."
+      ]
+     ],
+     "passed": [
+      "bob-dandridge"
+     ],
+     "pid": "202331",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#0",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=sam-hauser#p-sam-hauser",
+     "key": "wl-pass:sam-hauser:paul-westphal",
+     "parts": [
+      [
+       "Sam Hauser",
+       "player/sam-hauser.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Paul Westphal",
+       "player/paul-westphal.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Dick Barnett",
+       "player/dick-barnett.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Joel Embiid",
+       "player/joel-embiid.html",
+       0
+      ],
+      [
+       " (7-time All-Star) and "
+      ],
+      [
+       "Steve Smith",
+       "player/steve-smith.html",
+       0
+      ],
+      [
+       " on the wins-minus-losses list. He's "
+      ],
+      [
+       "No. 156",
+       "lists/wins-minus-losses.html?hl=sam-hauser#p-sam-hauser",
+       0
+      ],
+      [
+       " at +160."
+      ]
+     ],
+     "passed": [
+      "dick-barnett",
+      "steve-smith",
+      "paul-westphal",
+      "joel-embiid"
+     ],
+     "pid": "1630573",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#3",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:23",
+     "parts": [
+      [
+       "The Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " keep rolling at 14–9, their best mark after 23 games since "
+      ],
+      [
+       "2015-16",
+       "seasons/2015-16.html#t-ATL",
+       0
+      ],
+      [
+       " (14–9)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#7",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAS",
+     "key": "start:best:SAS:25",
+     "parts": [
+      [
+       "The San Antonio Spurs",
+       "seasons/2026-27.html#t-SAS",
+       1
+      ],
+      [
+       " haven't started this well since "
+      ],
+      [
+       "2016-17",
+       "seasons/2016-17.html#t-SAS",
+       0
+      ],
+      [
+       ", when they were 20–5 through 25 games. This year they're 20–5."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAS",
+      2027
+     ],
+     "tpl": "start-fr-since-best#1",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+     "key": "ww:quinten-post",
+     "parts": [
+      [
+       "The Memphis Grizzlies look like a different team with "
+      ],
+      [
+       "Quinten Post",
+       "player/quinten-post.html",
+       1
+      ],
+      [
+       ", 13–3 with him and "
+      ],
+      [
+       "3–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+       0
+      ],
+      [
+       " without (16 played, 9 missed)."
+      ]
+     ],
+     "pid": "1642366",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       ", the Boston Celtics are "
+      ],
+      [
+       "12–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       ". With him, 4–6 (10 played, 14 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "derrick-white",
+    "paul-george",
+    "sam-hauser",
+    "quinten-post",
+    "chris-cenac-jr"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Georges Niang climbed to No. 42 in career win % (65.0%) among players with 500+ games, ahead of Wali Jones.",
     "Stephen Curry climbed past Bill Russell (Hall of Famer) and Mike Conley on the career wins list. He's now No. 54 with 691.",
     "Draymond Green jumped Oscar Robertson (Hall of Famer), Dan Majerle (3-time All-Star) and Dale Ellis and now sits No. 90 in career wins with 628.",
