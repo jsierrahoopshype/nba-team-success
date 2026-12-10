@@ -1,195 +1,178 @@
 {
  "against": "2026-12-09|2026-12-08",
  "cutoff": "2026-12-08",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:22|Team=The Sacramento Kings/k=79/n=22/rec=2–20/team=the Sacramento Kings",
    "parts": [
     [
-     "At 18–6, "
-    ],
-    [
-     "the Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "The Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " have their best 24-game start since "
-    ],
-    [
-     "the 2000-01 Philadelphia 76ers",
-     "seasons/2000-01.html#t-PHI",
-     0
-    ],
-    [
-     " (also 18–6)."
+     " have never been here before. They're 2–20 through 22 games, their worst start in 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-best#2",
+   "tpl": "start-fr-ever-worst#6",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:21|Team=The Charlotte Hornets/n=21/rec=5–16/team=the Charlotte Hornets/then=the 2011-12 Charlotte Bobcats/then_rec=3–18",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:22|Team=The LA Clippers/n=22/rec=5–17/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–17",
    "parts": [
     [
-     "The Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " are 5–16 through 21 games. You have to go back to "
+     " are 5–17 through 22 games. You have to go back to "
     ],
     [
-     "the 2011-12 Charlotte Bobcats",
-     "seasons/2011-12.html#t-CHA",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     " (3–18) to find a start this rough."
+     " (also 5–17) to find a start this rough."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "LAC",
     2027
    ],
    "tpl": "start-fr-since-worst#3",
    "type": "start"
   },
   {
-   "href": "seasons/1963-64.html#t-BOS",
-   "key": "onthisday:1964:BOS|AP=A/ap=a/final=59–21/pace=60/rec=17–2/season=1963-64/team=Boston Celtics",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "Remember the 1963-64 "
+     "The Milwaukee Bucks are 0–13 in the games "
     ],
     [
-     "Boston Celtics",
-     "seasons/1963-64.html#t-BOS",
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     "? On this date they were 17–2, on the way to a 59–21 finish and a title."
+     " has played this season."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#0",
+   "type": "split"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=13/rec=13–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "When "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " plays, the Minnesota Timberwolves win. They're 13–0 with him this season."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#4",
+   "type": "split"
+  },
+  {
+   "href": "player/joel-embiid.html?vs=DET#vs-DET",
+   "key": "matchup:joel-embiid:DET|Opp=The Detroit Pistons/P=Joel Embiid/a=an/opp=the Detroit Pistons/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "parts": [
+    [
+     "Joel Embiid",
+     "player/joel-embiid.html",
+     1
+    ],
+    [
+     " takes on the Detroit Pistons tonight, a matchup his teams have won "
+    ],
+    [
+     "18 of 21",
+     "player/joel-embiid.html?vs=DET#vs-DET",
+     0
+    ],
+    [
+     " times."
+    ]
+   ],
+   "pid": "203954",
+   "team": null,
+   "tpl": "tonight-good#4",
+   "type": "matchup"
+  },
+  {
+   "href": "player/kris-dunn.html?vs=HOU#vs-HOU",
+   "key": "matchup:kris-dunn:HOU|Opp=The Houston Rockets/P=Kris Dunn/a=a/opp=the Houston Rockets/pct=20.0%/rec=4–16/tries=only 4 times in 20 tries/won=4 of 20",
+   "parts": [
+    [
+     "History isn't on "
+    ],
+    [
+     "Kris Dunn",
+     "player/kris-dunn.html",
+     1
+    ],
+    [
+     "'s side tonight against the Houston Rockets, with his teams at "
+    ],
+    [
+     "4–16",
+     "player/kris-dunn.html?vs=HOU#vs-HOU",
+     0
+    ],
+    [
+     " in the regular season."
+    ]
+   ],
+   "pid": "1627739",
+   "team": null,
+   "tpl": "tonight-bad#5",
+   "type": "matchup"
+  },
+  {
+   "href": "seasons/1984-85.html#t-BOS",
+   "key": "onthisday:1985:BOS|AP=A/ap=a/final=63–19/pace=63/rec=18–2/season=1984-85/team=Boston Celtics",
+   "parts": [
+    [
+     "On this date in 1984-85, the "
+    ],
+    [
+     "Boston Celtics",
+     "seasons/1984-85.html#t-BOS",
+     1
+    ],
+    [
+     " were 18–2. They finished 63–19, a 63-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
     "BOS",
-    1964
+    1985
    ],
-   "tpl": "archive-title#3",
+   "tpl": "archive-pace#0",
    "type": "onthisday"
-  },
-  {
-   "href": "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
-   "key": "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
-   "parts": [
-    [
-     "Harrison Barnes",
-     "player/harrison-barnes.html",
-     1
-    ],
-    [
-     " now has more career wins than "
-    ],
-    [
-     "Kurt Thomas",
-     "player/kurt-thomas.html",
-     0
-    ],
-    [
-     " and "
-    ],
-    [
-     "Rick Mahorn",
-     "player/rick-mahorn.html",
-     0
-    ],
-    [
-     ", 595 in all, good for "
-    ],
-    [
-     "No. 123",
-     "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
-     0
-    ],
-    [
-     "."
-    ]
-   ],
-   "pid": "203084",
-   "team": null,
-   "tpl": "wins-pass#6",
-   "type": "pass"
-  },
-  {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
-   "parts": [
-    [
-     "Through 24 games, "
-    ],
-    [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
-     1
-    ],
-    [
-     " are 5–19. The last time they started this poorly was "
-    ],
-    [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
-     0
-    ],
-    [
-     " (also 5–19)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "MIL",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#5",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
-   "parts": [
-    [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
-     1
-    ],
-    [
-     " are 15–8, their best start through 23 games since "
-    ],
-    [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
-     0
-    ],
-    [
-     " (17–6)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "POR",
-    2027
-   ],
-   "tpl": "start-fr-since-best#0",
-   "type": "start"
   }
  ],
  "history": {
@@ -380,6 +363,15 @@
    "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
    "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
    "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6"
+  ],
+  "2026-12-10": [
+   "start:worst:SAC:22|Team=The Sacramento Kings/k=79/n=22/rec=2–20/team=the Sacramento Kings",
+   "start:worst:LAC:22|Team=The LA Clippers/n=22/rec=5–17/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–17",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=13/rec=13–0/tm=the Minnesota Timberwolves",
+   "matchup:joel-embiid:DET|Opp=The Detroit Pistons/P=Joel Embiid/a=an/opp=the Detroit Pistons/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "matchup:kris-dunn:HOU|Opp=The Houston Rockets/P=Kris Dunn/a=a/opp=the Houston Rockets/pct=20.0%/rec=4–16/tries=only 4 times in 20 tries/won=4 of 20",
+   "onthisday:1985:BOS|AP=A/ap=a/final=63–19/pace=63/rec=18–2/season=1984-85/team=Boston Celtics"
   ]
  }
 }
