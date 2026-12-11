@@ -2,6 +2,400 @@
  "stories": [
   {
    "body": [
+    "With last night's win, Kevin Huerter's teams have 300 wins with him playing. That's No. 860 all-time.",
+    "Kevin Durant now has more career wins than Steve Nash (Hall of Famer), 765 in all, good for No. 26.",
+    "Stephen Curry climbed past Paul Silas on the wins-minus-losses list. He's No. 40 at +303.",
+    "With a 65.1% career win rate, Georges Niang is now ahead of Horace Grant and James Jones, No. 40 among players with 500+ games.",
+    "Klay Thompson's 62.3% career win rate now tops Predrag Stojakovic (3-time All-Star) and Pat Connaughton. He's No. 88 among players with 500+ games.",
+    "A franchise low for the Sacramento Kings, who are 3–20 through 23 games, their worst start in 79 seasons.",
+    "The LA Clippers haven't started this badly since 2010-11, when they were 5–18 through 23 games. This year they're 5–18.",
+    "At 5–17, the Charlotte Hornets have their worst 22-game start since 2011-12 (3–19).",
+    "The Minnesota Timberwolves are 5–7 without Cody Williams and 13–0 with him (13 played, 12 missed).",
+    "The Brooklyn Nets are 6–3 without Nolan Traore and 2–12 with him (14 played, 9 missed)."
+   ],
+   "cutoff": "2026-12-10",
+   "date": "2026-12-11",
+   "games": 13,
+   "games_date": "2026-12-10",
+   "headline": "Last night in Team Success · Dec. 10 games",
+   "img": "stories/img/2026-12-11.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=kevin-huerter#p-kevin-huerter",
+     "key": "wins-mark:kevin-huerter:300",
+     "parts": [
+      [
+       "With last night's win, "
+      ],
+      [
+       "Kevin Huerter",
+       "player/kevin-huerter.html",
+       1
+      ],
+      [
+       "'s teams have "
+      ],
+      [
+       "300",
+       "lists/career-wins.html?hl=kevin-huerter#p-kevin-huerter",
+       0
+      ],
+      [
+       " wins with him playing. That's "
+      ],
+      [
+       "No. 860",
+       "lists/career-wins.html?hl=kevin-huerter#p-kevin-huerter",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "1628989",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#3",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+     "key": "wins-pass:kevin-durant:steve-nash",
+     "parts": [
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " now has more career wins than "
+      ],
+      [
+       "Steve Nash",
+       "player/steve-nash.html",
+       0
+      ],
+      [
+       " (Hall of Famer), 765 in all, good for "
+      ],
+      [
+       "No. 26",
+       "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "steve-nash"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#6",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=stephen-curry#p-stephen-curry",
+     "key": "wl-pass:stephen-curry:paul-silas",
+     "parts": [
+      [
+       "Stephen Curry",
+       "player/stephen-curry.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Paul Silas",
+       "player/paul-silas.html",
+       0
+      ],
+      [
+       " on the wins-minus-losses list. He's "
+      ],
+      [
+       "No. 40",
+       "lists/wins-minus-losses.html?hl=stephen-curry#p-stephen-curry",
+       0
+      ],
+      [
+       " at +303."
+      ]
+     ],
+     "passed": [
+      "paul-silas"
+     ],
+     "pid": "201939",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#3",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+     "key": "pct-pass:georges-niang:horace-grant",
+     "parts": [
+      [
+       "With a 65.1% career win rate, "
+      ],
+      [
+       "Georges Niang",
+       "player/georges-niang.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Horace Grant",
+       "player/horace-grant.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "James Jones",
+       "player/james-jones.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "No. 40",
+       "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "horace-grant",
+      "james-jones"
+     ],
+     "pid": "1627777",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#3",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+     "key": "pct-pass:klay-thompson:predrag-stojakovic",
+     "parts": [
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       "'s 62.3% career win rate now tops "
+      ],
+      [
+       "Predrag Stojakovic",
+       "player/predrag-stojakovic.html",
+       0
+      ],
+      [
+       " (3-time All-Star) and "
+      ],
+      [
+       "Pat Connaughton",
+       "player/pat-connaughton.html",
+       0
+      ],
+      [
+       ". He's "
+      ],
+      [
+       "No. 88",
+       "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "pat-connaughton",
+      "predrag-stojakovic"
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#0",
+     "type": "pct-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:23",
+     "parts": [
+      [
+       "A franchise low for "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       ", who are 3–20 through 23 games, their worst start in 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#7",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:23",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " haven't started this badly since "
+      ],
+      [
+       "2010-11",
+       "seasons/2010-11.html#t-LAC",
+       0
+      ],
+      [
+       ", when they were 5–18 through 23 games. This year they're 5–18."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-CHA",
+     "key": "start:worst:CHA:22",
+     "parts": [
+      [
+       "At 5–17, "
+      ],
+      [
+       "the Charlotte Hornets",
+       "seasons/2026-27.html#t-CHA",
+       1
+      ],
+      [
+       " have their worst 22-game start since "
+      ],
+      [
+       "2011-12",
+       "seasons/2011-12.html#t-CHA",
+       0
+      ],
+      [
+       " (3–19)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "CHA",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are "
+      ],
+      [
+       "5–7",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and 13–0 with him (13 played, 12 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+     "key": "ww:nolan-traore",
+     "parts": [
+      [
+       "The Brooklyn Nets are "
+      ],
+      [
+       "6–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Nolan Traore",
+       "player/nolan-traore.html",
+       1
+      ],
+      [
+       " and 2–12 with him (14 played, 9 missed)."
+      ]
+     ],
+     "pid": "1642849",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "kevin-huerter",
+    "kevin-durant",
+    "stephen-curry",
+    "georges-niang",
+    "klay-thompson",
+    "cody-williams",
+    "nolan-traore"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Derrick White passed Matt Bonner in career win % and is now at 63.8%, No. 61 among players with 500+ games.",
     "Paul George passed Bob Dandridge (Hall of Famer) and is now No. 114 in career wins minus losses (+185).",
     "Sam Hauser climbed past Paul Westphal (Hall of Famer), Dick Barnett (Hall of Famer), Joel Embiid (7-time All-Star) and Steve Smith on the wins-minus-losses list. He's No. 156 at +160.",

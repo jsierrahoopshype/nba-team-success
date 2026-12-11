@@ -1,67 +1,64 @@
 {
- "against": "2026-12-09|2026-12-08",
- "cutoff": "2026-12-08",
+ "against": "2026-12-11|2026-12-10",
+ "cutoff": "2026-12-10",
  "date": "2026-12-11",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-PHI",
-   "key": "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:25|Team=The Milwaukee Bucks/n=25/rec=5–20/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–20",
    "parts": [
     [
-     "At 18–6, "
-    ],
-    [
-     "the Philadelphia 76ers",
-     "seasons/2026-27.html#t-PHI",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " have their best 24-game start since "
+     " are off to a 5–20 start, the franchise's worst through 25 games since "
     ],
     [
-     "the 2000-01 Philadelphia 76ers",
-     "seasons/2000-01.html#t-PHI",
+     "the 2013-14 Milwaukee Bucks",
+     "seasons/2013-14.html#t-MIL",
      0
     ],
     [
-     " (also 18–6)."
+     " (also 5–20)."
     ]
    ],
    "pid": null,
    "team": [
-    "PHI",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-since-best#2",
+   "tpl": "start-fr-since-worst#4",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-CHA",
-   "key": "start:worst:CHA:21|Team=The Charlotte Hornets/n=21/rec=5–16/team=the Charlotte Hornets/then=the 2011-12 Charlotte Bobcats/then_rec=3–18",
+   "href": "seasons/2026-27.html#t-POR",
+   "key": "start:best:POR:24|Team=The Portland Trail Blazers/n=24/rec=15–9/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=18–6",
    "parts": [
     [
-     "The Charlotte Hornets",
-     "seasons/2026-27.html#t-CHA",
+     "The Portland Trail Blazers",
+     "seasons/2026-27.html#t-POR",
      1
     ],
     [
-     " haven't started this badly since "
+     " are off to a 15–9 start, the franchise's best through 24 games since "
     ],
     [
-     "the 2011-12 Charlotte Bobcats",
-     "seasons/2011-12.html#t-CHA",
+     "the 2014-15 Portland Trail Blazers",
+     "seasons/2014-15.html#t-POR",
      0
     ],
     [
-     ", when they were 3–18 through 21 games. This year they're 5–16."
+     " (18–6)."
     ]
    ],
    "pid": null,
    "team": [
-    "CHA",
+    "POR",
     2027
    ],
-   "tpl": "start-fr-since-worst#1",
+   "tpl": "start-fr-since-best#4",
    "type": "start"
   },
   {
@@ -89,104 +86,89 @@
    "type": "onthisday"
   },
   {
-   "href": "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
-   "key": "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9",
    "parts": [
     [
-     "Harrison Barnes",
-     "player/harrison-barnes.html",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " jumped "
+     " haven't started this well since "
     ],
     [
-     "Kurt Thomas",
-     "player/kurt-thomas.html",
+     "the 2015-16 Atlanta Hawks",
+     "seasons/2015-16.html#t-ATL",
      0
     ],
     [
-     " and "
-    ],
-    [
-     "Rick Mahorn",
-     "player/rick-mahorn.html",
-     0
-    ],
-    [
-     " and now sits "
-    ],
-    [
-     "No. 123",
-     "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
-     0
-    ],
-    [
-     " in career wins with 595."
+     ", when they were also 14–9 through 23 games. This year they're 14–9."
     ]
    ],
-   "pid": "203084",
-   "team": null,
-   "tpl": "wins-pass#7",
-   "type": "pass"
+   "pid": null,
+   "team": [
+    "ATL",
+    2027
+   ],
+   "tpl": "start-fr-since-best#1",
+   "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
    "parts": [
     [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "At 20–5, "
+    ],
+    [
+     "the San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " are off to a 5–19 start, the franchise's worst through 24 games since "
+     " have their best 25-game start since "
     ],
     [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
      0
     ],
     [
-     " (also 5–19)."
+     " (also 20–5)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#2",
+   "type": "start"
+  },
+  {
+   "href": "seasons/1980-81.html#t-MIL",
+   "key": "onthisday:1981:MIL|AP=A/ap=a/final=60–22/pace=60/rec=23–8/season=1980-81/team=Milwaukee Bucks",
+   "parts": [
+    [
+     "On this date in 1980-81, the "
+    ],
+    [
+     "Milwaukee Bucks",
+     "seasons/1980-81.html#t-MIL",
+     1
+    ],
+    [
+     " stood at 23–8. They ended at 60–22, a 60-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
     "MIL",
-    2027
+    1981
    ],
-   "tpl": "start-fr-since-worst#4",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6",
-   "parts": [
-    [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
-     1
-    ],
-    [
-     " are off to a 15–8 start, the franchise's best through 23 games since "
-    ],
-    [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
-     0
-    ],
-    [
-     " (17–6)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "POR",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
+   "tpl": "archive-pace#4",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -388,12 +370,12 @@
    "onthisday:1985:BOS|AP=A/ap=a/final=63–19/pace=63/rec=18–2/season=1984-85/team=Boston Celtics"
   ],
   "2026-12-11": [
-   "start:best:PHI:24|Team=The Philadelphia 76ers/n=24/rec=18–6/team=the Philadelphia 76ers/then=the 2000-01 Philadelphia 76ers/then_rec=also 18–6",
-   "start:worst:CHA:21|Team=The Charlotte Hornets/n=21/rec=5–16/team=the Charlotte Hornets/then=the 2011-12 Charlotte Bobcats/then_rec=3–18",
+   "start:worst:MIL:25|Team=The Milwaukee Bucks/n=25/rec=5–20/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–20",
+   "start:best:POR:24|Team=The Portland Trail Blazers/n=24/rec=15–9/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=18–6",
    "onthisday:1973:LAL|AP=A/ap=a/final=60–22/pace=60/rec=23–4/season=1972-73/team=Los Angeles Lakers",
-   "pass:career-wins:harrison-barnes:kurt-thomas|P=Harrison Barnes/names=Kurt Thomas and Rick Mahorn/rank=No. 123/val=595",
-   "start:worst:MIL:24|Team=The Milwaukee Bucks/n=24/rec=5–19/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–19",
-   "start:best:POR:23|Team=The Portland Trail Blazers/n=23/rec=15–8/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=17–6"
+   "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9",
+   "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
+   "onthisday:1981:MIL|AP=A/ap=a/final=60–22/pace=60/rec=23–8/season=1980-81/team=Milwaukee Bucks"
   ]
  }
 }
