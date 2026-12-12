@@ -1,174 +1,159 @@
 {
  "against": "2026-12-11|2026-12-10",
  "cutoff": "2026-12-10",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:25|Team=The Milwaukee Bucks/n=25/rec=5–20/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–20",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "It's 0–13 for the Milwaukee Bucks in the games "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " are off to a 5–20 start, the franchise's worst through 25 games since "
-    ],
-    [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
-     0
-    ],
-    [
-     " (also 5–20)."
+     " has played this season."
     ]
    ],
-   "pid": null,
-   "team": [
-    "MIL",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#4",
-   "type": "start"
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#7",
+   "type": "split"
   },
   {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:24|Team=The Portland Trail Blazers/n=24/rec=15–9/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=18–6",
+   "href": "player/josh-okogie.html?vs=DEN#vs-DEN",
+   "key": "matchup:josh-okogie:DEN|Opp=The Denver Nuggets/P=Josh Okogie/a=a/opp=the Denver Nuggets/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
    "parts": [
     [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
+     "Josh Okogie",
+     "player/josh-okogie.html",
      1
     ],
     [
-     " are off to a 15–9 start, the franchise's best through 24 games since "
+     " gets the Denver Nuggets tonight. His teams have won only 22.7% of those games ("
     ],
     [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
+     "5–17",
+     "player/josh-okogie.html?vs=DEN#vs-DEN",
      0
     ],
     [
-     " (18–6)."
+     ")."
+    ]
+   ],
+   "pid": "1629006",
+   "team": null,
+   "tpl": "tonight-bad#4",
+   "type": "matchup"
+  },
+  {
+   "href": "player/royce-o-neale.html?vs=WAS#vs-WAS",
+   "key": "matchup:royce-o-neale:WAS|Opp=The Washington Wizards/P=Royce O'Neale/a=a/opp=the Washington Wizards/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "parts": [
+    [
+     "Good sign for "
+    ],
+    [
+     "Royce O'Neale",
+     "player/royce-o-neale.html",
+     1
+    ],
+    [
+     " tonight. His teams are "
+    ],
+    [
+     "17–5",
+     "player/royce-o-neale.html?vs=WAS#vs-WAS",
+     0
+    ],
+    [
+     " against the Washington Wizards."
+    ]
+   ],
+   "pid": "1626220",
+   "team": null,
+   "tpl": "tonight-good#3",
+   "type": "matchup"
+  },
+  {
+   "href": "seasons/1976-77.html#t-POR",
+   "key": "onthisday:1977:POR|AP=A/ap=a/final=49–33/pace=49/rec=18–8/season=1976-77/team=Portland Trail Blazers",
+   "parts": [
+    [
+     "A title team on this date in 1976-77, the "
+    ],
+    [
+     "Portland Trail Blazers",
+     "seasons/1976-77.html#t-POR",
+     1
+    ],
+    [
+     " were 18–8 and finished 49–33."
     ]
    ],
    "pid": null,
    "team": [
     "POR",
-    2027
+    1977
    ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "seasons/1972-73.html#t-LAL",
-   "key": "onthisday:1973:LAL|AP=A/ap=a/final=60–22/pace=60/rec=23–4/season=1972-73/team=Los Angeles Lakers",
-   "parts": [
-    [
-     "The "
-    ],
-    [
-     "Los Angeles Lakers",
-     "seasons/1972-73.html#t-LAL",
-     1
-    ],
-    [
-     " were 23–4 on this date in 1972-73 and finished 60–22, a 60-win pace."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAL",
-    1973
-   ],
-   "tpl": "archive-pace#5",
+   "tpl": "archive-title#7",
    "type": "onthisday"
   },
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9",
+   "href": "player/anthony-davis.html?vs=CHA#vs-CHA",
+   "key": "matchup:anthony-davis:CHA|Opp=The Charlotte Hornets/P=Anthony Davis/a=a/opp=the Charlotte Hornets/pct=76.2%/rec=16–5/tries=only 16 times in 21 tries/won=16 of 21",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "Anthony Davis",
+     "player/anthony-davis.html",
      1
     ],
     [
-     " haven't started this well since "
+     "' teams are "
     ],
     [
-     "the 2015-16 Atlanta Hawks",
-     "seasons/2015-16.html#t-ATL",
+     "16–5",
+     "player/anthony-davis.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     ", when they were also 14–9 through 23 games. This year they're 14–9."
+     " against the Charlotte Hornets, who they play tonight."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#1",
-   "type": "start"
+   "pid": "203076",
+   "team": null,
+   "tpl": "tonight-good#1",
+   "type": "matchup"
   },
   {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
+   "href": "player/trey-lyles.html?vs=PHX#vs-PHX",
+   "key": "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=73.3%/rec=22–8/tries=only 22 times in 30 tries/won=22 of 30",
    "parts": [
     [
-     "At 20–5, "
-    ],
-    [
-     "the San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
+     "Trey Lyles",
+     "player/trey-lyles.html",
      1
     ],
     [
-     " have their best 25-game start since "
+     " takes on the Phoenix Suns tonight, a matchup his teams have won "
     ],
     [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
+     "22 of 30",
+     "player/trey-lyles.html?vs=PHX#vs-PHX",
      0
     ],
     [
-     " (also 20–5)."
+     " times."
     ]
    ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#2",
-   "type": "start"
-  },
-  {
-   "href": "seasons/1980-81.html#t-MIL",
-   "key": "onthisday:1981:MIL|AP=A/ap=a/final=60–22/pace=60/rec=23–8/season=1980-81/team=Milwaukee Bucks",
-   "parts": [
-    [
-     "On this date in 1980-81, the "
-    ],
-    [
-     "Milwaukee Bucks",
-     "seasons/1980-81.html#t-MIL",
-     1
-    ],
-    [
-     " stood at 23–8. They ended at 60–22, a 60-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "MIL",
-    1981
-   ],
-   "tpl": "archive-pace#4",
-   "type": "onthisday"
+   "pid": "1626168",
+   "team": null,
+   "tpl": "tonight-good#4",
+   "type": "matchup"
   }
  ],
  "history": {
@@ -376,6 +361,14 @@
    "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9",
    "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
    "onthisday:1981:MIL|AP=A/ap=a/final=60–22/pace=60/rec=23–8/season=1980-81/team=Milwaukee Bucks"
+  ],
+  "2026-12-12": [
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "matchup:josh-okogie:DEN|Opp=The Denver Nuggets/P=Josh Okogie/a=a/opp=the Denver Nuggets/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
+   "matchup:royce-o-neale:WAS|Opp=The Washington Wizards/P=Royce O'Neale/a=a/opp=the Washington Wizards/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "onthisday:1977:POR|AP=A/ap=a/final=49–33/pace=49/rec=18–8/season=1976-77/team=Portland Trail Blazers",
+   "matchup:anthony-davis:CHA|Opp=The Charlotte Hornets/P=Anthony Davis/a=a/opp=the Charlotte Hornets/pct=76.2%/rec=16–5/tries=only 16 times in 21 tries/won=16 of 21",
+   "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=73.3%/rec=22–8/tries=only 22 times in 30 tries/won=22 of 30"
   ]
  }
 }
