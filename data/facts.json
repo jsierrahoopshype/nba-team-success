@@ -1,173 +1,165 @@
 {
  "against": "2026-12-11|2026-12-10",
  "cutoff": "2026-12-10",
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:25|Team=The Milwaukee Bucks/n=25/rec=5–20/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–20",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
    "parts": [
     [
-     "At 5–20, "
-    ],
-    [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " have their worst 25-game start since "
+     " haven't started this well since "
     ],
     [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
      0
     ],
     [
-     " (also 5–20)."
+     ", when they were also 20–5 through 25 games. This year they're 20–5."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-since-worst#2",
+   "tpl": "start-fr-since-best#1",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-POR",
-   "key": "start:best:POR:24|Team=The Portland Trail Blazers/n=24/rec=15–9/team=the Portland Trail Blazers/then=the 2014-15 Portland Trail Blazers/then_rec=18–6",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "The Portland Trail Blazers",
-     "seasons/2026-27.html#t-POR",
+     "The Milwaukee Bucks are still looking for a win with "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " are off to a 15–9 start, the franchise's best through 24 games since "
-    ],
-    [
-     "the 2014-15 Portland Trail Blazers",
-     "seasons/2014-15.html#t-POR",
-     0
-    ],
-    [
-     " (18–6)."
+     " on the floor (0–13)."
     ]
    ],
-   "pid": null,
-   "team": [
-    "POR",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "player/coby-white.html?vs=WAS#vs-WAS",
-   "key": "matchup:coby-white:WAS|Opp=The Washington Wizards/P=Coby White/a=a/opp=the Washington Wizards/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
-   "parts": [
-    [
-     "Coby White",
-     "player/coby-white.html",
-     1
-    ],
-    [
-     "'s teams are "
-    ],
-    [
-     "16–6",
-     "player/coby-white.html?vs=WAS#vs-WAS",
-     0
-    ],
-    [
-     " against the Washington Wizards, who they play tonight."
-    ]
-   ],
-   "pid": "1629632",
+   "pid": "1630579",
    "team": null,
-   "tpl": "tonight-good#1",
-   "type": "matchup"
+   "tpl": "split-winless-with#4",
+   "type": "split"
   },
   {
-   "href": "player/dillon-brooks.html?vs=MIN#vs-MIN",
-   "key": "matchup:dillon-brooks:MIN|Opp=The Minnesota Timberwolves/P=Dillon Brooks/a=a/opp=the Minnesota Timberwolves/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "href": "player/al-horford.html?vs=MEM#vs-MEM",
+   "key": "matchup:al-horford:MEM|Opp=The Memphis Grizzlies/P=Al Horford/a=an/opp=the Memphis Grizzlies/pct=87.5%/rec=28–4/tries=only 28 times in 32 tries/won=28 of 32",
    "parts": [
     [
-     "Dillon Brooks",
-     "player/dillon-brooks.html",
+     "Al Horford",
+     "player/al-horford.html",
      1
     ],
     [
-     " has owned the Minnesota Timberwolves, going "
+     " has owned the Memphis Grizzlies, going "
     ],
     [
-     "14–6",
-     "player/dillon-brooks.html?vs=MIN#vs-MIN",
+     "28–4",
+     "player/al-horford.html?vs=MEM#vs-MEM",
      0
     ],
     [
      " in his career. They meet again tonight."
     ]
    ],
-   "pid": "1628415",
+   "pid": "201143",
    "team": null,
    "tpl": "tonight-good#2",
    "type": "matchup"
   },
   {
-   "href": "seasons/1980-81.html#t-BOS",
-   "key": "onthisday:1981:BOS|AP=A/ap=a/final=62–20/pace=62/rec=22–8/season=1980-81/team=Boston Celtics",
+   "href": "player/payton-pritchard.html?vs=WAS#vs-WAS",
+   "key": "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
    "parts": [
     [
-     "A title team on this date in 1980-81, the "
+     "The Washington Wizards have been a good matchup for "
     ],
     [
-     "Boston Celtics",
-     "seasons/1980-81.html#t-BOS",
+     "Payton Pritchard",
+     "player/payton-pritchard.html",
      1
     ],
     [
-     " were 22–8 and finished 62–20."
+     ". His teams are "
+    ],
+    [
+     "18–3",
+     "player/payton-pritchard.html?vs=WAS#vs-WAS",
+     0
+    ],
+    [
+     " against them, and they play tonight."
+    ]
+   ],
+   "pid": "1630202",
+   "team": null,
+   "tpl": "tonight-good#7",
+   "type": "matchup"
+  },
+  {
+   "href": "seasons/1985-86.html#t-BOS",
+   "key": "onthisday:1986:BOS|AP=A/ap=a/final=67–15/pace=67/rec=19–4/season=1985-86/team=Boston Celtics",
+   "parts": [
+    [
+     "The 1985-86 "
+    ],
+    [
+     "Boston Celtics",
+     "seasons/1985-86.html#t-BOS",
+     1
+    ],
+    [
+     " were 19–4 on this date. They went on to finish 67–15 and win the championship."
     ]
    ],
    "pid": null,
    "team": [
     "BOS",
-    1981
+    1986
    ],
-   "tpl": "archive-title#7",
+   "tpl": "archive-title#1",
    "type": "onthisday"
   },
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9",
+   "href": "player/kawhi-leonard.html?vs=CHA#vs-CHA",
+   "key": "matchup:kawhi-leonard:CHA|Opp=The Charlotte Hornets/P=Kawhi Leonard/a=an/opp=the Charlotte Hornets/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "Tonight "
+    ],
+    [
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
      1
     ],
     [
-     " are 14–9 through 23 games. You have to go back to "
+     " sees the Charlotte Hornets again. His teams have won 85.0% of those games ("
     ],
     [
-     "the 2015-16 Atlanta Hawks",
-     "seasons/2015-16.html#t-ATL",
+     "17–3",
+     "player/kawhi-leonard.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " (also 14–9) to find a start this good."
+     ")."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#3",
-   "type": "start"
+   "pid": "202695",
+   "team": null,
+   "tpl": "tonight-good#5",
+   "type": "matchup"
   }
  ],
  "history": {
@@ -391,6 +383,14 @@
    "matchup:dillon-brooks:MIN|Opp=The Minnesota Timberwolves/P=Dillon Brooks/a=a/opp=the Minnesota Timberwolves/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
    "onthisday:1981:BOS|AP=A/ap=a/final=62–20/pace=62/rec=22–8/season=1980-81/team=Boston Celtics",
    "start:best:ATL:23|Team=The Atlanta Hawks/n=23/rec=14–9/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 14–9"
+  ],
+  "2026-12-14": [
+   "start:best:SAS:25|Team=The San Antonio Spurs/n=25/rec=20–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 20–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=13/rec=0–13/tm=the Milwaukee Bucks",
+   "matchup:al-horford:MEM|Opp=The Memphis Grizzlies/P=Al Horford/a=an/opp=the Memphis Grizzlies/pct=87.5%/rec=28–4/tries=only 28 times in 32 tries/won=28 of 32",
+   "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "onthisday:1986:BOS|AP=A/ap=a/final=67–15/pace=67/rec=19–4/season=1985-86/team=Boston Celtics",
+   "matchup:kawhi-leonard:CHA|Opp=The Charlotte Hornets/P=Kawhi Leonard/a=an/opp=the Charlotte Hornets/pct=85.0%/rec=17–3/tries=only 17 times in 20 tries/won=17 of 20"
   ]
  }
 }
