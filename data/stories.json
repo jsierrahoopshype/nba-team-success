@@ -2,6 +2,377 @@
  "stories": [
   {
    "body": [
+    "Jayson Tatum now has a better career win rate than Bobby Jones (Hall of Famer) at 67.5%, which is No. 24 among players with 500+ games.",
+    "Mike Conley passed Bill Russell (Hall of Famer) and is now No. 55 in career wins (691).",
+    "Derrick White's 63.9% career win rate now tops Jerry West (Hall of Famer) and Clint Richardson. He's No. 59 among players with 500+ games.",
+    "Harrison Barnes jumped Jerry West (Hall of Famer) and now sits No. 124 in career wins with 596.",
+    "In 79 seasons, the Sacramento Kings have never been worse through 24 games. They're 3–21.",
+    "The LA Clippers are off to a 5–19 start, the franchise's worst through 24 games since 2010-11 (5–19).",
+    "The San Antonio Spurs haven't started this well since 2016-17, when they were 21–5 through 26 games. This year they're 21–5.",
+    "The Chicago Bulls are 9–5 without Caleb Wilson and 1–9 with him (10 played, 14 missed).",
+    "The Chicago Bulls are 3–11 when Zach Collins plays and 7–3 when he doesn't (14 played, 10 missed).",
+    "Without Leonard Miller, the Chicago Bulls are 7–3. With him, 3–11 (14 played, 10 missed)."
+   ],
+   "cutoff": "2026-12-13",
+   "date": "2026-12-14",
+   "games": 6,
+   "games_date": "2026-12-13",
+   "headline": "Last night in Team Success · Dec. 13 games",
+   "img": "stories/img/2026-12-14.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jayson-tatum#p-jayson-tatum",
+     "key": "pct-pass:jayson-tatum:bobby-jones",
+     "parts": [
+      [
+       "Jayson Tatum",
+       "player/jayson-tatum.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Bobby Jones",
+       "player/bobby-jones.html",
+       0
+      ],
+      [
+       " (Hall of Famer) at 67.5%, which is "
+      ],
+      [
+       "No. 24",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jayson-tatum#p-jayson-tatum",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "bobby-jones"
+     ],
+     "pid": "1628369",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=mike-conley#p-mike-conley",
+     "key": "wins-pass:mike-conley:bill-russell",
+     "parts": [
+      [
+       "Mike Conley",
+       "player/mike-conley.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Bill Russell",
+       "player/bill-russell.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and is now "
+      ],
+      [
+       "No. 55",
+       "lists/career-wins.html?hl=mike-conley#p-mike-conley",
+       0
+      ],
+      [
+       " in career wins (691)."
+      ]
+     ],
+     "passed": [
+      "bill-russell"
+     ],
+     "pid": "201144",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#0",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:jerry-west",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       "'s 63.9% career win rate now tops "
+      ],
+      [
+       "Jerry West",
+       "player/jerry-west.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Clint Richardson",
+       "player/clint-richardson.html",
+       0
+      ],
+      [
+       ". He's "
+      ],
+      [
+       "No. 59",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "jerry-west",
+      "clint-richardson"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#0",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+     "key": "wins-pass:harrison-barnes:jerry-west",
+     "parts": [
+      [
+       "Harrison Barnes",
+       "player/harrison-barnes.html",
+       1
+      ],
+      [
+       " jumped "
+      ],
+      [
+       "Jerry West",
+       "player/jerry-west.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and now sits "
+      ],
+      [
+       "No. 124",
+       "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+       0
+      ],
+      [
+       " in career wins with 596."
+      ]
+     ],
+     "passed": [
+      "jerry-west"
+     ],
+     "pid": "203084",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#7",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:24",
+     "parts": [
+      [
+       "In 79 seasons, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " have never been worse through 24 games. They're 3–21."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:24",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are off to a 5–19 start, the franchise's worst through 24 games since "
+      ],
+      [
+       "2010-11",
+       "seasons/2010-11.html#t-LAC",
+       0
+      ],
+      [
+       " (5–19)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#4",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAS",
+     "key": "start:best:SAS:26",
+     "parts": [
+      [
+       "The San Antonio Spurs",
+       "seasons/2026-27.html#t-SAS",
+       1
+      ],
+      [
+       " haven't started this well since "
+      ],
+      [
+       "2016-17",
+       "seasons/2016-17.html#t-SAS",
+       0
+      ],
+      [
+       ", when they were 21–5 through 26 games. This year they're 21–5."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAS",
+      2027
+     ],
+     "tpl": "start-fr-since-best#1",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "The Chicago Bulls are "
+      ],
+      [
+       "9–5",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–9 with him (10 played, 14 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+     "key": "ww:zach-collins",
+     "parts": [
+      [
+       "The Chicago Bulls are 3–11 when "
+      ],
+      [
+       "Zach Collins",
+       "player/zach-collins.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "7–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+       0
+      ],
+      [
+       " when he doesn't (14 played, 10 missed)."
+      ]
+     ],
+     "pid": "1628380",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#1",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=leonard-miller#p-leonard-miller",
+     "key": "ww:leonard-miller",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Leonard Miller",
+       "player/leonard-miller.html",
+       1
+      ],
+      [
+       ", the Chicago Bulls are "
+      ],
+      [
+       "7–3",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=leonard-miller#p-leonard-miller",
+       0
+      ],
+      [
+       ". With him, 3–11 (14 played, 10 missed)."
+      ]
+     ],
+     "pid": "1631159",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "jayson-tatum",
+    "mike-conley",
+    "derrick-white",
+    "harrison-barnes",
+    "caleb-wilson",
+    "zach-collins",
+    "leonard-miller"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "With last night's win, Kevin Huerter's teams have 300 wins with him playing. That's No. 860 all-time.",
     "Kevin Durant now has more career wins than Steve Nash (Hall of Famer), 765 in all, good for No. 26.",
     "Stephen Curry climbed past Paul Silas on the wins-minus-losses list. He's No. 40 at +303.",
