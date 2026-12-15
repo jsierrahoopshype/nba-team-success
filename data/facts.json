@@ -1,211 +1,141 @@
 {
  "against": "2026-12-14|2026-12-13",
  "cutoff": "2026-12-13",
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:26|Team=The Milwaukee Bucks/n=26/rec=5–21/team=the Milwaukee Bucks/then=the 2013-14 Milwaukee Bucks/then_rec=also 5–21",
+   "href": "player/jamal-murray.html?vs=POR#vs-POR",
+   "key": "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
    "parts": [
     [
-     "Through 26 games, "
-    ],
-    [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "Jamal Murray",
+     "player/jamal-murray.html",
      1
     ],
     [
-     " are 5–21. The last time they started this poorly was "
+     " has owned the Portland Trail Blazers, going "
     ],
     [
-     "the 2013-14 Milwaukee Bucks",
-     "seasons/2013-14.html#t-MIL",
-     0
-    ],
-    [
-     " (also 5–21)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "MIL",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#5",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:24|Team=The Atlanta Hawks/n=24/rec=15–9/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=17–7",
-   "parts": [
-    [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
-     1
-    ],
-    [
-     " are off to a 15–9 start, the franchise's best through 24 games since "
-    ],
-    [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
-     0
-    ],
-    [
-     " (17–7)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=14/rec=0–14/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks are still looking for a win with "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     " on the floor (0–14)."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#4",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     " has played 14 games for the Minnesota Timberwolves this season, and they've won all of them (14–0)."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#3",
-   "type": "split"
-  },
-  {
-   "href": "player/al-horford.html?vs=MEM#vs-MEM",
-   "key": "matchup:al-horford:MEM|Opp=The Memphis Grizzlies/P=Al Horford/a=an/opp=the Memphis Grizzlies/pct=87.5%/rec=28–4/tries=only 28 times in 32 tries/won=28 of 32",
-   "parts": [
-    [
-     "Al Horford",
-     "player/al-horford.html",
-     1
-    ],
-    [
-     " has owned the Memphis Grizzlies, going "
-    ],
-    [
-     "28–4",
-     "player/al-horford.html?vs=MEM#vs-MEM",
+     "21–9",
+     "player/jamal-murray.html?vs=POR#vs-POR",
      0
     ],
     [
      " in his career. They meet again tonight."
     ]
    ],
-   "pid": "201143",
+   "pid": "1627750",
    "team": null,
    "tpl": "tonight-good#2",
    "type": "matchup"
   },
   {
-   "href": "player/payton-pritchard.html?vs=WAS#vs-WAS",
-   "key": "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "href": "lists/teammate-swings.html#as-tobias-harris--joel-embiid",
+   "key": "mates:drop:tobias-harris:joel-embiid|P=Tobias Harris/Q=Joel Embiid/gap=23.2/o=49–58/op=45.8%/t=185–83/tag=the No. 10 drop for an active player/tp=69.0%",
    "parts": [
     [
-     "The Washington Wizards have been a good matchup for "
+     "Few drops are as steep as this one. "
     ],
-    [
-     "Payton Pritchard",
-     "player/payton-pritchard.html",
-     1
-    ],
-    [
-     ". His teams are "
-    ],
-    [
-     "18–3",
-     "player/payton-pritchard.html?vs=WAS#vs-WAS",
-     0
-    ],
-    [
-     " against them, and they play tonight."
-    ]
-   ],
-   "pid": "1630202",
-   "team": null,
-   "tpl": "tonight-good#7",
-   "type": "matchup"
-  },
-  {
-   "href": "player/tobias-harris.html#cap-seasons",
-   "key": "streak:winning:tobias-harris|P=Tobias Harris/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
-   "parts": [
     [
      "Tobias Harris",
      "player/tobias-harris.html",
      1
     ],
     [
-     " has been on a winning team "
+     "' teams are 185–83 with "
     ],
     [
-     "8 seasons",
-     "player/tobias-harris.html#cap-seasons",
+     "Joel Embiid",
+     "player/joel-embiid.html",
      0
     ],
     [
-     " straight (2018-19 to 2025-26), No. 6 among active players."
+     " and 49–58 without him, "
+    ],
+    [
+     "the No. 10 drop for an active player",
+     "lists/teammate-swings.html#as-tobias-harris--joel-embiid",
+     0
+    ],
+    [
+     "."
     ]
    ],
    "pid": "202699",
    "team": null,
-   "tpl": "career-winning#1",
-   "type": "streak"
+   "tpl": "mates-drop#5",
+   "type": "mates"
   },
   {
-   "href": "seasons/1985-86.html#t-BOS",
-   "key": "onthisday:1986:BOS|AP=A/ap=a/final=67–15/pace=67/rec=19–4/season=1985-86/team=Boston Celtics",
+   "href": "seasons/1990-91.html#t-POR",
+   "key": "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers",
    "parts": [
     [
-     "The 1985-86 "
+     "A 63-win pace team, the 1990-91 "
     ],
     [
-     "Boston Celtics",
-     "seasons/1985-86.html#t-BOS",
+     "Portland Trail Blazers",
+     "seasons/1990-91.html#t-POR",
      1
     ],
     [
-     " were 19–4 on this date. They went on to finish 67–15 and win the championship."
+     " were 20–2 on this date and finished 63–19."
     ]
    ],
    "pid": null,
    "team": [
-    "BOS",
-    1986
+    "POR",
+    1991
    ],
-   "tpl": "archive-title#1",
+   "tpl": "archive-pace#7",
+   "type": "onthisday"
+  },
+  {
+   "href": "seasons/1995-96.html#t-ORL",
+   "key": "onthisday:1996:ORL|AP=A/ap=a/final=60–22/pace=60/rec=18–5/season=1995-96/team=Orlando Magic",
+   "parts": [
+    [
+     "The 1995-96 "
+    ],
+    [
+     "Orlando Magic",
+     "seasons/1995-96.html#t-ORL",
+     1
+    ],
+    [
+     " were 18–5 on this date. They finished 60–22, a 60-win pace over 82 games."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "ORL",
+    1996
+   ],
+   "tpl": "archive-pace#1",
+   "type": "onthisday"
+  },
+  {
+   "href": "seasons/2002-03.html#t-DAL",
+   "key": "onthisday:2003:DAL|AP=A/ap=a/final=60–22/pace=60/rec=20–3/season=2002-03/team=Dallas Mavericks",
+   "parts": [
+    [
+     "On this date in 2002-03, the "
+    ],
+    [
+     "Dallas Mavericks",
+     "seasons/2002-03.html#t-DAL",
+     1
+    ],
+    [
+     " were 20–3. They finished 60–22, a 60-win pace over 82 games."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "DAL",
+    2003
+   ],
+   "tpl": "archive-pace#0",
    "type": "onthisday"
   }
  ],
@@ -440,6 +370,13 @@
    "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
    "streak:winning:tobias-harris|P=Tobias Harris/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
    "onthisday:1986:BOS|AP=A/ap=a/final=67–15/pace=67/rec=19–4/season=1985-86/team=Boston Celtics"
+  ],
+  "2026-12-15": [
+   "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
+   "mates:drop:tobias-harris:joel-embiid|P=Tobias Harris/Q=Joel Embiid/gap=23.2/o=49–58/op=45.8%/t=185–83/tag=the No. 10 drop for an active player/tp=69.0%",
+   "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers",
+   "onthisday:1996:ORL|AP=A/ap=a/final=60–22/pace=60/rec=18–5/season=1995-96/team=Orlando Magic",
+   "onthisday:2003:DAL|AP=A/ap=a/final=60–22/pace=60/rec=20–3/season=2002-03/team=Dallas Mavericks"
   ]
  }
 }
