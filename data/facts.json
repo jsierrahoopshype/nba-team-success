@@ -1,8 +1,82 @@
 {
- "against": "2026-12-14|2026-12-13",
- "cutoff": "2026-12-13",
+ "against": "2026-12-15|2026-12-14",
+ "cutoff": "2026-12-14",
  "date": "2026-12-15",
  "facts": [
+  {
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
+   "parts": [
+    [
+     "Through 24 games, "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
+     1
+    ],
+    [
+     " are 3–21, worse than any start in their 79 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#5",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
+   "parts": [
+    [
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
+     1
+    ],
+    [
+     " are 5–19 through 24 games. You have to go back to "
+    ],
+    [
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
+     0
+    ],
+    [
+     " (also 5–19) to find a start this rough."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "LAC",
+    2027
+   ],
+   "tpl": "start-fr-since-worst#3",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "The Milwaukee Bucks are winless in "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     "' 15 games this season (0–15)."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#5",
+   "type": "split"
+  },
   {
    "href": "player/jamal-murray.html?vs=POR#vs-POR",
    "key": "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
@@ -88,54 +162,6 @@
     1991
    ],
    "tpl": "archive-pace#7",
-   "type": "onthisday"
-  },
-  {
-   "href": "seasons/1995-96.html#t-ORL",
-   "key": "onthisday:1996:ORL|AP=A/ap=a/final=60–22/pace=60/rec=18–5/season=1995-96/team=Orlando Magic",
-   "parts": [
-    [
-     "The 1995-96 "
-    ],
-    [
-     "Orlando Magic",
-     "seasons/1995-96.html#t-ORL",
-     1
-    ],
-    [
-     " were 18–5 on this date. They finished 60–22, a 60-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "ORL",
-    1996
-   ],
-   "tpl": "archive-pace#1",
-   "type": "onthisday"
-  },
-  {
-   "href": "seasons/2002-03.html#t-DAL",
-   "key": "onthisday:2003:DAL|AP=A/ap=a/final=60–22/pace=60/rec=20–3/season=2002-03/team=Dallas Mavericks",
-   "parts": [
-    [
-     "On this date in 2002-03, the "
-    ],
-    [
-     "Dallas Mavericks",
-     "seasons/2002-03.html#t-DAL",
-     1
-    ],
-    [
-     " were 20–3. They finished 60–22, a 60-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "DAL",
-    2003
-   ],
-   "tpl": "archive-pace#0",
    "type": "onthisday"
   }
  ],
@@ -372,11 +398,12 @@
    "onthisday:1986:BOS|AP=A/ap=a/final=67–15/pace=67/rec=19–4/season=1985-86/team=Boston Celtics"
   ],
   "2026-12-15": [
+   "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
+   "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
    "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
    "mates:drop:tobias-harris:joel-embiid|P=Tobias Harris/Q=Joel Embiid/gap=23.2/o=49–58/op=45.8%/t=185–83/tag=the No. 10 drop for an active player/tp=69.0%",
-   "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers",
-   "onthisday:1996:ORL|AP=A/ap=a/final=60–22/pace=60/rec=18–5/season=1995-96/team=Orlando Magic",
-   "onthisday:2003:DAL|AP=A/ap=a/final=60–22/pace=60/rec=20–3/season=2002-03/team=Dallas Mavericks"
+   "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers"
   ]
  }
 }

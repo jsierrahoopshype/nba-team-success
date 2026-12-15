@@ -2,6 +2,431 @@
  "stories": [
   {
    "body": [
+    "With a 62.4% career win rate, Klay Thompson is now ahead of Kevin Durant (16-time All-Star) and Chris Paul (12-time All-Star), No. 85 among players with 500+ games.",
+    "OG Anunoby climbed to No. 91 in career win % (62.2%) among players with 500+ games, ahead of Fred VanVleet, Don Nelson (Hall of Famer as a coach), Marc Iavaroni and Kurt Rambis.",
+    "Paul George's teams are now +186 with him playing, which moves him past Bill Sharman (Hall of Famer) and Jimmy Butler (6-time All-Star) to No. 111 all-time.",
+    "Rudy Gobert climbed past Jimmy Butler (6-time All-Star) and Kurt Rambis on the career wins list. He's now No. 170 with 547.",
+    "The Milwaukee Bucks are 5–22 through 27 games. You have to go back to 1976-77 (4–23) to find a start this rough.",
+    "The Atlanta Hawks are 15–10, their best start through 25 games since 2014-15 (18–7).",
+    "The Minnesota Timberwolves are 6–7 without Cody Williams and 14–0 with him (14 played, 13 missed).",
+    "The Chicago Bulls are 9–6 without Caleb Wilson and 1–9 with him (10 played, 15 missed).",
+    "Strange but true, the Brooklyn Nets are 7–4 without Nolan Traore and 2–12 with him (14 played, 11 missed).",
+    "When Chris Cenac Jr. sits, the Boston Celtics are 14–2. When he plays, 4–6 (10 played, 16 missed)."
+   ],
+   "cutoff": "2026-12-14",
+   "date": "2026-12-15",
+   "games": 11,
+   "games_date": "2026-12-14",
+   "headline": "Last night in Team Success · Dec. 14 games",
+   "img": "stories/img/2026-12-15.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+     "key": "pct-pass:klay-thompson:kevin-durant",
+     "parts": [
+      [
+       "With a 62.4% career win rate, "
+      ],
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       0
+      ],
+      [
+       " (16-time All-Star) and "
+      ],
+      [
+       "Chris Paul",
+       "player/chris-paul.html",
+       0
+      ],
+      [
+       " (12-time All-Star), "
+      ],
+      [
+       "No. 85",
+       "lists/career-wins.html?sort=pct&cg=500&hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "chris-paul",
+      "kevin-durant"
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#3",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=og-anunoby#p-og-anunoby",
+     "key": "pct-pass:og-anunoby:fred-vanvleet",
+     "parts": [
+      [
+       "OG Anunoby",
+       "player/og-anunoby.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 91",
+       "lists/career-wins.html?sort=pct&cg=500&hl=og-anunoby#p-og-anunoby",
+       0
+      ],
+      [
+       " in career win % (62.2%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Fred VanVleet",
+       "player/fred-vanvleet.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "Don Nelson",
+       "player/don-nelson.html",
+       0
+      ],
+      [
+       " (Hall of Famer as a coach), "
+      ],
+      [
+       "Marc Iavaroni",
+       "player/marc-iavaroni.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "fred-vanvleet",
+      "marc-iavaroni",
+      "don-nelson",
+      "kurt-rambis"
+     ],
+     "pid": "1628384",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+     "key": "wl-pass:paul-george:bill-sharman",
+     "parts": [
+      [
+       "Paul George",
+       "player/paul-george.html",
+       1
+      ],
+      [
+       "'s teams are now +186 with him playing, which moves him past "
+      ],
+      [
+       "Bill Sharman",
+       "player/bill-sharman.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Jimmy Butler",
+       "player/jimmy-butler.html",
+       0
+      ],
+      [
+       " (6-time All-Star) to "
+      ],
+      [
+       "No. 111",
+       "lists/wins-minus-losses.html?hl=paul-george#p-paul-george",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "jimmy-butler",
+      "bill-sharman"
+     ],
+     "pid": "202331",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#2",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+     "key": "wins-pass:rudy-gobert:jimmy-butler",
+     "parts": [
+      [
+       "Rudy Gobert",
+       "player/rudy-gobert.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Jimmy Butler",
+       "player/jimmy-butler.html",
+       0
+      ],
+      [
+       " (6-time All-Star) and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       " on the career wins list. He's now "
+      ],
+      [
+       "No. 170",
+       "lists/career-wins.html?hl=rudy-gobert#p-rudy-gobert",
+       0
+      ],
+      [
+       " with 547."
+      ]
+     ],
+     "passed": [
+      "kurt-rambis",
+      "jimmy-butler"
+     ],
+     "pid": "203497",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#2",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:27",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are 5–22 through 27 games. You have to go back to "
+      ],
+      [
+       "1976-77",
+       "seasons/1976-77.html#t-MIL",
+       0
+      ],
+      [
+       " (4–23) to find a start this rough."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:25",
+     "parts": [
+      [
+       "The Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " are 15–10, their best start through 25 games since "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-ATL",
+       0
+      ],
+      [
+       " (18–7)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#0",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are "
+      ],
+      [
+       "6–7",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and 14–0 with him (14 played, 13 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "The Chicago Bulls are "
+      ],
+      [
+       "9–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–9 with him (10 played, 15 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+     "key": "ww:nolan-traore",
+     "parts": [
+      [
+       "Strange but true, the Brooklyn Nets are "
+      ],
+      [
+       "7–4",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Nolan Traore",
+       "player/nolan-traore.html",
+       1
+      ],
+      [
+       " and 2–12 with him (14 played, 11 missed)."
+      ]
+     ],
+     "pid": "1642849",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       " sits, the Boston Celtics are "
+      ],
+      [
+       "14–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       ". When he plays, 4–6 (10 played, 16 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#6",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "klay-thompson",
+    "og-anunoby",
+    "paul-george",
+    "rudy-gobert",
+    "cody-williams",
+    "caleb-wilson",
+    "nolan-traore",
+    "chris-cenac-jr"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Jayson Tatum now has a better career win rate than Bobby Jones (Hall of Famer) at 67.5%, which is No. 24 among players with 500+ games.",
     "Mike Conley passed Bill Russell (Hall of Famer) and is now No. 55 in career wins (691).",
     "Derrick White's 63.9% career win rate now tops Jerry West (Hall of Famer) and Clint Richardson. He's No. 59 among players with 500+ games.",
