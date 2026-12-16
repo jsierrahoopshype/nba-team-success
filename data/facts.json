@@ -1,62 +1,86 @@
 {
- "against": "2026-12-15|2026-12-14",
- "cutoff": "2026-12-14",
+ "against": "2026-12-16|2026-12-15",
+ "cutoff": "2026-12-15",
  "date": "2026-12-16",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:26|Team=The San Antonio Spurs/n=26/rec=21–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 21–5",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:27|Team=The Milwaukee Bucks/n=27/rec=5–22/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–23",
    "parts": [
     [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " are 21–5, their best start through 26 games since "
+     " are off to a 5–22 start, the franchise's worst through 27 games since "
     ],
     [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
+     "the 1976-77 Milwaukee Bucks",
+     "seasons/1976-77.html#t-MIL",
      0
     ],
     [
-     " (also 21–5)."
+     " (4–23)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAS",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-since-best#0",
+   "tpl": "start-fr-since-worst#4",
    "type": "start"
   },
   {
-   "href": "player/derrick-white.html?vs=WAS#vs-WAS",
-   "key": "matchup:derrick-white:WAS|Opp=The Washington Wizards/P=Derrick White/a=a/opp=the Washington Wizards/pct=95.0%/rec=19–1/tries=only 19 times in 20 tries/won=19 of 20",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:25|Team=The Atlanta Hawks/n=25/rec=15–10/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=18–7",
    "parts": [
     [
-     "Derrick White",
-     "player/derrick-white.html",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " faces the Washington Wizards tonight. His teams are "
+     " are off to a 15–10 start, the franchise's best through 25 games since "
     ],
     [
-     "19–1",
-     "player/derrick-white.html?vs=WAS#vs-WAS",
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
      0
     ],
     [
-     " against them, a 95.0% win rate."
+     " (18–7)."
     ]
    ],
-   "pid": "1628401",
+   "pid": null,
+   "team": [
+    "ATL",
+    2027
+   ],
+   "tpl": "start-fr-since-best#4",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "It's 14–0 for the Minnesota Timberwolves in the games "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " has played this season, still perfect."
+    ]
+   ],
+   "pid": "1642262",
    "team": null,
-   "tpl": "tonight-good#0",
-   "type": "matchup"
+   "tpl": "split-perfect-with#7",
+   "type": "split"
   },
   {
    "href": "player/payton-pritchard.html?vs=WAS#vs-WAS",
@@ -88,30 +112,6 @@
    "type": "matchup"
   },
   {
-   "href": "seasons/1993-94.html#t-OKC",
-   "key": "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
-   "parts": [
-    [
-     "Looking back to 1993-94, the "
-    ],
-    [
-     "Seattle SuperSonics",
-     "seasons/1993-94.html#t-OKC",
-     1
-    ],
-    [
-     " were 17–2 on this date. They finished 63–19, a 63-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "OKC",
-    1994
-   ],
-   "tpl": "archive-pace#6",
-   "type": "onthisday"
-  },
-  {
    "href": "player/zach-lavine.html?vs=OKC#vs-OKC",
    "key": "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
    "parts": [
@@ -141,33 +141,28 @@
    "type": "matchup"
   },
   {
-   "href": "player/larry-nance-jr.html?vs=GSW#vs-GSW",
-   "key": "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "href": "seasons/1993-94.html#t-OKC",
+   "key": "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
    "parts": [
     [
-     "History isn't on "
+     "Looking back to 1993-94, the "
     ],
     [
-     "Larry Nance Jr",
-     "player/larry-nance-jr.html",
+     "Seattle SuperSonics",
+     "seasons/1993-94.html#t-OKC",
      1
     ],
     [
-     "'s side tonight against the Golden State Warriors, with his teams at "
-    ],
-    [
-     "5–18",
-     "player/larry-nance-jr.html?vs=GSW#vs-GSW",
-     0
-    ],
-    [
-     " in the regular season."
+     " were 17–2 on this date. They finished 63–19, a 63-win pace over 82 games."
     ]
    ],
-   "pid": "1626204",
-   "team": null,
-   "tpl": "tonight-bad#5",
-   "type": "matchup"
+   "pid": null,
+   "team": [
+    "OKC",
+    1994
+   ],
+   "tpl": "archive-pace#6",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -411,12 +406,12 @@
    "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers"
   ],
   "2026-12-16": [
-   "start:best:SAS:26|Team=The San Antonio Spurs/n=26/rec=21–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 21–5",
-   "matchup:derrick-white:WAS|Opp=The Washington Wizards/P=Derrick White/a=a/opp=the Washington Wizards/pct=95.0%/rec=19–1/tries=only 19 times in 20 tries/won=19 of 20",
+   "start:worst:MIL:27|Team=The Milwaukee Bucks/n=27/rec=5–22/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–23",
+   "start:best:ATL:25|Team=The Atlanta Hawks/n=25/rec=15–10/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=18–7",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
    "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
-   "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
    "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
-   "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23"
+   "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics"
   ]
  }
 }

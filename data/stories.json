@@ -2,6 +2,214 @@
  "stories": [
   {
    "body": [
+    "Another round number for Harrison Barnes, whose teams are 100 games over .500 with him playing, No. 320 all-time.",
+    "Jamal Murray is up to No. 94 in career win % among players with 500+ games at 62.1%, after passing Kobe Bryant (Hall of Famer), Don Nelson (Hall of Famer as a coach) and Kurt Rambis.",
+    "The San Antonio Spurs are 22–5, their best start through 27 games since 2016-17 (22–5).",
+    "Derrick White faces the Washington Wizards tonight. His teams are 19–1 against them, a 95.0% win rate.",
+    "Tough matchup for Saddiq Bey tonight. His teams have gone 1–15 against the New York Knicks."
+   ],
+   "cutoff": "2026-12-15",
+   "date": "2026-12-16",
+   "games": 2,
+   "games_date": "2026-12-15",
+   "headline": "Last night in Team Success · Dec. 15 games",
+   "img": "stories/img/2026-12-16.png",
+   "items": [
+    {
+     "href": "lists/wins-minus-losses.html?hl=harrison-barnes#p-harrison-barnes",
+     "key": "wl-mark:harrison-barnes:100",
+     "parts": [
+      [
+       "Another round number for "
+      ],
+      [
+       "Harrison Barnes",
+       "player/harrison-barnes.html",
+       1
+      ],
+      [
+       ", whose teams are "
+      ],
+      [
+       "100",
+       "lists/wins-minus-losses.html?hl=harrison-barnes#p-harrison-barnes",
+       0
+      ],
+      [
+       " games over .500 with him playing, "
+      ],
+      [
+       "No. 320",
+       "lists/wins-minus-losses.html?hl=harrison-barnes#p-harrison-barnes",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "203084",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-mark-up#7",
+     "type": "wl-mark"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+     "key": "pct-pass:jamal-murray:kobe-bryant",
+     "parts": [
+      [
+       "Jamal Murray",
+       "player/jamal-murray.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 94",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+       0
+      ],
+      [
+       " in career win % among players with 500+ games at 62.1%, after passing "
+      ],
+      [
+       "Kobe Bryant",
+       "player/kobe-bryant.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Don Nelson",
+       "player/don-nelson.html",
+       0
+      ],
+      [
+       " (Hall of Famer as a coach) and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "don-nelson",
+      "kurt-rambis",
+      "kobe-bryant"
+     ],
+     "pid": "1627750",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#5",
+     "type": "pct-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAS",
+     "key": "start:best:SAS:27",
+     "parts": [
+      [
+       "The San Antonio Spurs",
+       "seasons/2026-27.html#t-SAS",
+       1
+      ],
+      [
+       " are 22–5, their best start through 27 games since "
+      ],
+      [
+       "2016-17",
+       "seasons/2016-17.html#t-SAS",
+       0
+      ],
+      [
+       " (22–5)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAS",
+      2027
+     ],
+     "tpl": "start-fr-since-best#0",
+     "type": "start"
+    },
+    {
+     "href": "player/derrick-white.html?vs=WAS#vs-WAS",
+     "key": "tonight:derrick-white:WAS",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " faces the Washington Wizards tonight. His teams are "
+      ],
+      [
+       "19–1",
+       "player/derrick-white.html?vs=WAS#vs-WAS",
+       0
+      ],
+      [
+       " against them, a 95.0% win rate."
+      ]
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#0",
+     "type": "tonight"
+    },
+    {
+     "href": "player/saddiq-bey.html?vs=NYK#vs-NYK",
+     "key": "tonight:saddiq-bey:NYK",
+     "parts": [
+      [
+       "Tough matchup for "
+      ],
+      [
+       "Saddiq Bey",
+       "player/saddiq-bey.html",
+       1
+      ],
+      [
+       " tonight. His teams have gone "
+      ],
+      [
+       "1–15",
+       "player/saddiq-bey.html?vs=NYK#vs-NYK",
+       0
+      ],
+      [
+       " against the New York Knicks."
+      ]
+     ],
+     "pid": "1630180",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-bad#1",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "harrison-barnes",
+    "jamal-murray",
+    "derrick-white",
+    "saddiq-bey"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "With a 62.4% career win rate, Klay Thompson is now ahead of Kevin Durant (16-time All-Star) and Chris Paul (12-time All-Star), No. 85 among players with 500+ games.",
     "OG Anunoby climbed to No. 91 in career win % (62.2%) among players with 500+ games, ahead of Fred VanVleet, Don Nelson (Hall of Famer as a coach), Marc Iavaroni and Kurt Rambis.",
     "Paul George's teams are now +186 with him playing, which moves him past Bill Sharman (Hall of Famer) and Jimmy Butler (6-time All-Star) to No. 111 all-time.",
