@@ -1,168 +1,173 @@
 {
  "against": "2026-12-15|2026-12-14",
  "cutoff": "2026-12-14",
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:26|Team=The San Antonio Spurs/n=26/rec=21–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 21–5",
    "parts": [
     [
-     "Through 24 games, "
-    ],
-    [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " are 3–21, worse than any start in their 79 seasons."
+     " are 21–5, their best start through 26 games since "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 21–5)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-ever-worst#5",
+   "tpl": "start-fr-since-best#0",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
+   "href": "player/derrick-white.html?vs=WAS#vs-WAS",
+   "key": "matchup:derrick-white:WAS|Opp=The Washington Wizards/P=Derrick White/a=a/opp=the Washington Wizards/pct=95.0%/rec=19–1/tries=only 19 times in 20 tries/won=19 of 20",
    "parts": [
     [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
+     "Derrick White",
+     "player/derrick-white.html",
      1
     ],
     [
-     " are 5–19 through 24 games. You have to go back to "
+     " faces the Washington Wizards tonight. His teams are "
     ],
     [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
+     "19–1",
+     "player/derrick-white.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " (also 5–19) to find a start this rough."
+     " against them, a 95.0% win rate."
     ]
    ],
-   "pid": null,
-   "team": [
-    "LAC",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#3",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks are winless in "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     "' 15 games this season (0–15)."
-    ]
-   ],
-   "pid": "1630579",
+   "pid": "1628401",
    "team": null,
-   "tpl": "split-winless-with#5",
-   "type": "split"
-  },
-  {
-   "href": "player/jamal-murray.html?vs=POR#vs-POR",
-   "key": "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
-   "parts": [
-    [
-     "Jamal Murray",
-     "player/jamal-murray.html",
-     1
-    ],
-    [
-     " has owned the Portland Trail Blazers, going "
-    ],
-    [
-     "21–9",
-     "player/jamal-murray.html?vs=POR#vs-POR",
-     0
-    ],
-    [
-     " in his career. They meet again tonight."
-    ]
-   ],
-   "pid": "1627750",
-   "team": null,
-   "tpl": "tonight-good#2",
+   "tpl": "tonight-good#0",
    "type": "matchup"
   },
   {
-   "href": "lists/teammate-swings.html#as-tobias-harris--joel-embiid",
-   "key": "mates:drop:tobias-harris:joel-embiid|P=Tobias Harris/Q=Joel Embiid/gap=23.2/o=49–58/op=45.8%/t=185–83/tag=the No. 10 drop for an active player/tp=69.0%",
+   "href": "player/payton-pritchard.html?vs=WAS#vs-WAS",
+   "key": "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
    "parts": [
     [
-     "Few drops are as steep as this one. "
+     "Good sign for "
     ],
     [
-     "Tobias Harris",
-     "player/tobias-harris.html",
+     "Payton Pritchard",
+     "player/payton-pritchard.html",
      1
     ],
     [
-     "' teams are 185–83 with "
+     " tonight. His teams are "
     ],
     [
-     "Joel Embiid",
-     "player/joel-embiid.html",
+     "18–3",
+     "player/payton-pritchard.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " and 49–58 without him, "
-    ],
-    [
-     "the No. 10 drop for an active player",
-     "lists/teammate-swings.html#as-tobias-harris--joel-embiid",
-     0
-    ],
-    [
-     "."
+     " against the Washington Wizards."
     ]
    ],
-   "pid": "202699",
+   "pid": "1630202",
    "team": null,
-   "tpl": "mates-drop#5",
-   "type": "mates"
+   "tpl": "tonight-good#3",
+   "type": "matchup"
   },
   {
-   "href": "seasons/1990-91.html#t-POR",
-   "key": "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers",
+   "href": "seasons/1993-94.html#t-OKC",
+   "key": "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
    "parts": [
     [
-     "A 63-win pace team, the 1990-91 "
+     "Looking back to 1993-94, the "
     ],
     [
-     "Portland Trail Blazers",
-     "seasons/1990-91.html#t-POR",
+     "Seattle SuperSonics",
+     "seasons/1993-94.html#t-OKC",
      1
     ],
     [
-     " were 20–2 on this date and finished 63–19."
+     " were 17–2 on this date. They finished 63–19, a 63-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "POR",
-    1991
+    "OKC",
+    1994
    ],
-   "tpl": "archive-pace#7",
+   "tpl": "archive-pace#6",
    "type": "onthisday"
+  },
+  {
+   "href": "player/zach-lavine.html?vs=OKC#vs-OKC",
+   "key": "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
+   "parts": [
+    [
+     "The Oklahoma City Thunder have had "
+    ],
+    [
+     "Zach LaVine",
+     "player/zach-lavine.html",
+     1
+    ],
+    [
+     "'s number, "
+    ],
+    [
+     "4–20",
+     "player/zach-lavine.html?vs=OKC#vs-OKC",
+     0
+    ],
+    [
+     " against his teams. They meet again tonight."
+    ]
+   ],
+   "pid": "203897",
+   "team": null,
+   "tpl": "tonight-bad#3",
+   "type": "matchup"
+  },
+  {
+   "href": "player/larry-nance-jr.html?vs=GSW#vs-GSW",
+   "key": "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "parts": [
+    [
+     "History isn't on "
+    ],
+    [
+     "Larry Nance Jr",
+     "player/larry-nance-jr.html",
+     1
+    ],
+    [
+     "'s side tonight against the Golden State Warriors, with his teams at "
+    ],
+    [
+     "5–18",
+     "player/larry-nance-jr.html?vs=GSW#vs-GSW",
+     0
+    ],
+    [
+     " in the regular season."
+    ]
+   ],
+   "pid": "1626204",
+   "team": null,
+   "tpl": "tonight-bad#5",
+   "type": "matchup"
   }
  ],
  "history": {
@@ -404,6 +409,14 @@
    "matchup:jamal-murray:POR|Opp=The Portland Trail Blazers/P=Jamal Murray/a=a/opp=the Portland Trail Blazers/pct=70.0%/rec=21–9/tries=only 21 times in 30 tries/won=21 of 30",
    "mates:drop:tobias-harris:joel-embiid|P=Tobias Harris/Q=Joel Embiid/gap=23.2/o=49–58/op=45.8%/t=185–83/tag=the No. 10 drop for an active player/tp=69.0%",
    "onthisday:1991:POR|AP=A/ap=a/final=63–19/pace=63/rec=20–2/season=1990-91/team=Portland Trail Blazers"
+  ],
+  "2026-12-16": [
+   "start:best:SAS:26|Team=The San Antonio Spurs/n=26/rec=21–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 21–5",
+   "matchup:derrick-white:WAS|Opp=The Washington Wizards/P=Derrick White/a=a/opp=the Washington Wizards/pct=95.0%/rec=19–1/tries=only 19 times in 20 tries/won=19 of 20",
+   "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
+   "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
+   "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23"
   ]
  }
 }
