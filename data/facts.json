@@ -1,67 +1,43 @@
 {
- "against": "2026-12-16|2026-12-15",
- "cutoff": "2026-12-15",
+ "against": "2026-12-17|2026-12-16",
+ "cutoff": "2026-12-16",
  "date": "2026-12-17",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
    "parts": [
     [
-     "In 79 seasons, "
-    ],
-    [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " have never been worse through 24 games. They're 3–21."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#1",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
-   "parts": [
-    [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
-     1
+     " are 23–5, their best start through 28 games since "
     ],
     [
-     " are off to a 5–19 start, the franchise's worst through 24 games since "
-    ],
-    [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
      0
     ],
     [
-     " (also 5–19)."
+     " (also 23–5)."
     ]
    ],
    "pid": null,
    "team": [
-    "LAC",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-since-worst#4",
+   "tpl": "start-fr-since-best#0",
    "type": "start"
   },
   {
    "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "The Milwaukee Bucks are 0–15 in the games "
+     "The Milwaukee Bucks are 0–16 in the games "
     ],
     [
      "Jericho Sims",
@@ -78,58 +54,82 @@
    "type": "split"
   },
   {
-   "href": "player/larry-nance-jr.html?vs=GSW#vs-GSW",
-   "key": "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
    "parts": [
     [
-     "History isn't on "
+     "The Sacramento Kings haven't won with "
     ],
     [
-     "Larry Nance Jr",
-     "player/larry-nance-jr.html",
+     "Alex Karaban",
+     "player/alex-karaban.html",
      1
     ],
     [
-     "'s side tonight against the Golden State Warriors, with his teams at "
+     " in the lineup this season, 0–10 in his 10 games."
+    ]
+   ],
+   "pid": "1642284",
+   "team": null,
+   "tpl": "split-winless-with#1",
+   "type": "split"
+  },
+  {
+   "href": "player/ivica-zubac.html?vs=POR#vs-POR",
+   "key": "matchup:ivica-zubac:POR|Opp=The Portland Trail Blazers/P=Ivica Zubac/a=a/opp=the Portland Trail Blazers/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
+   "parts": [
+    [
+     "History favors "
     ],
     [
-     "5–18",
-     "player/larry-nance-jr.html?vs=GSW#vs-GSW",
+     "Ivica Zubac",
+     "player/ivica-zubac.html",
+     1
+    ],
+    [
+     " tonight against the Portland Trail Blazers, with his teams at "
+    ],
+    [
+     "20–7",
+     "player/ivica-zubac.html?vs=POR#vs-POR",
      0
     ],
     [
      " in the regular season."
     ]
    ],
-   "pid": "1626204",
+   "pid": "1627826",
    "team": null,
-   "tpl": "tonight-bad#5",
+   "tpl": "tonight-good#6",
    "type": "matchup"
   },
   {
-   "href": "player/trae-young.html?vs=BOS#vs-BOS",
-   "key": "matchup:trae-young:BOS|Opp=The Boston Celtics/P=Trae Young/a=a/opp=the Boston Celtics/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
+   "href": "player/anfernee-simons.html?vs=DAL#vs-DAL",
+   "key": "matchup:anfernee-simons:DAL|Opp=The Dallas Mavericks/P=Anfernee Simons/a=a/opp=the Dallas Mavericks/pct=30.0%/rec=6–14/tries=only 6 times in 20 tries/won=6 of 20",
    "parts": [
     [
-     "Trae Young",
-     "player/trae-young.html",
+     "History isn't on "
+    ],
+    [
+     "Anfernee Simons",
+     "player/anfernee-simons.html",
      1
     ],
     [
-     "'s teams have struggled against the Boston Celtics, going "
+     "' side tonight against the Dallas Mavericks, with his teams at "
     ],
     [
-     "5–17",
-     "player/trae-young.html?vs=BOS#vs-BOS",
+     "6–14",
+     "player/anfernee-simons.html?vs=DAL#vs-DAL",
      0
     ],
     [
-     ". They play tonight."
+     " in the regular season."
     ]
    ],
-   "pid": "1629027",
+   "pid": "1629014",
    "team": null,
-   "tpl": "tonight-bad#7",
+   "tpl": "tonight-bad#5",
    "type": "matchup"
   },
   {
@@ -406,11 +406,11 @@
    "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics"
   ],
   "2026-12-17": [
-   "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
-   "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
-   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
-   "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
-   "matchup:trae-young:BOS|Opp=The Boston Celtics/P=Trae Young/a=a/opp=the Boston Celtics/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
+   "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "matchup:ivica-zubac:POR|Opp=The Portland Trail Blazers/P=Ivica Zubac/a=a/opp=the Portland Trail Blazers/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
+   "matchup:anfernee-simons:DAL|Opp=The Dallas Mavericks/P=Anfernee Simons/a=a/opp=the Dallas Mavericks/pct=30.0%/rec=6–14/tries=only 6 times in 20 tries/won=6 of 20",
    "onthisday:1997:CHI|AP=A/ap=a/final=69–13/pace=69/rec=21–3/season=1996-97/team=Chicago Bulls"
   ]
  }

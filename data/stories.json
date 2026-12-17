@@ -2,6 +2,379 @@
  "stories": [
   {
    "body": [
+    "Another round number for Luka Doncic, whose teams are 100 games over .500 with him playing, No. 321 all-time.",
+    "Last night's win moved James Harden ahead of Dennis Johnson (Hall of Famer). He's No. 26 in wins minus losses at +348.",
+    "Kevin Durant passed Stephen Curry (12-time All-Star) and is now No. 39 in career wins minus losses (+304).",
+    "Donovan Mitchell passed Kevin Johnson (3-time All-Star) in career win % and is now at 64.3%, No. 51 among players with 500+ games.",
+    "Mike Conley is up to No. 52 in career wins with 693, after passing Shawn Marion (4-time All-Star).",
+    "In 79 seasons, the Sacramento Kings have never been worse through 25 games. They're 3–22.",
+    "The Milwaukee Bucks are 5–23, their worst start through 28 games since 1976-77 (4–24).",
+    "The LA Clippers are off to a 5–20 start, the franchise's worst through 25 games since 2010-11 (5–20).",
+    "With Cody Williams, the Minnesota Timberwolves are 14–0. Without him, 6–8 (14 played, 14 missed).",
+    "The Chicago Bulls are 10–6 without Caleb Wilson and 1–9 with him (10 played, 16 missed)."
+   ],
+   "cutoff": "2026-12-16",
+   "date": "2026-12-17",
+   "games": 13,
+   "games_date": "2026-12-16",
+   "headline": "Last night in Team Success · Dec. 16 games",
+   "img": "stories/img/2026-12-17.png",
+   "items": [
+    {
+     "href": "lists/wins-minus-losses.html?hl=luka-doncic#p-luka-doncic",
+     "key": "wl-mark:luka-doncic:100",
+     "parts": [
+      [
+       "Another round number for "
+      ],
+      [
+       "Luka Doncic",
+       "player/luka-doncic.html",
+       1
+      ],
+      [
+       ", whose teams are "
+      ],
+      [
+       "100",
+       "lists/wins-minus-losses.html?hl=luka-doncic#p-luka-doncic",
+       0
+      ],
+      [
+       " games over .500 with him playing, "
+      ],
+      [
+       "No. 321",
+       "lists/wins-minus-losses.html?hl=luka-doncic#p-luka-doncic",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "1629029",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-mark-up#7",
+     "type": "wl-mark"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=james-harden#p-james-harden",
+     "key": "wl-pass:james-harden:dennis-johnson",
+     "parts": [
+      [
+       "Last night's win moved "
+      ],
+      [
+       "James Harden",
+       "player/james-harden.html",
+       1
+      ],
+      [
+       " ahead of "
+      ],
+      [
+       "Dennis Johnson",
+       "player/dennis-johnson.html",
+       0
+      ],
+      [
+       " (Hall of Famer). He's "
+      ],
+      [
+       "No. 26",
+       "lists/wins-minus-losses.html?hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " in wins minus losses at +348."
+      ]
+     ],
+     "passed": [
+      "dennis-johnson"
+     ],
+     "pid": "201935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#6",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=kevin-durant#p-kevin-durant",
+     "key": "wl-pass:kevin-durant:stephen-curry",
+     "parts": [
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Stephen Curry",
+       "player/stephen-curry.html",
+       0
+      ],
+      [
+       " (12-time All-Star) and is now "
+      ],
+      [
+       "No. 39",
+       "lists/wins-minus-losses.html?hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       " in career wins minus losses (+304)."
+      ]
+     ],
+     "passed": [
+      "stephen-curry"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#0",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+     "key": "pct-pass:donovan-mitchell:kevin-johnson",
+     "parts": [
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Kevin Johnson",
+       "player/kevin-johnson.html",
+       0
+      ],
+      [
+       " (3-time All-Star) in career win % and is now at 64.3%, "
+      ],
+      [
+       "No. 51",
+       "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "kevin-johnson"
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#1",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=mike-conley#p-mike-conley",
+     "key": "wins-pass:mike-conley:shawn-marion",
+     "parts": [
+      [
+       "Mike Conley",
+       "player/mike-conley.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 52",
+       "lists/career-wins.html?hl=mike-conley#p-mike-conley",
+       0
+      ],
+      [
+       " in career wins with 693, after passing "
+      ],
+      [
+       "Shawn Marion",
+       "player/shawn-marion.html",
+       0
+      ],
+      [
+       " (4-time All-Star)."
+      ]
+     ],
+     "passed": [
+      "shawn-marion"
+     ],
+     "pid": "201144",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#4",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:25",
+     "parts": [
+      [
+       "In 79 seasons, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " have never been worse through 25 games. They're 3–22."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:28",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are 5–23, their worst start through 28 games since "
+      ],
+      [
+       "1976-77",
+       "seasons/1976-77.html#t-MIL",
+       0
+      ],
+      [
+       " (4–24)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:25",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are off to a 5–20 start, the franchise's worst through 25 games since "
+      ],
+      [
+       "2010-11",
+       "seasons/2010-11.html#t-LAC",
+       0
+      ],
+      [
+       " (5–20)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#4",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "With "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       ", the Minnesota Timberwolves are 14–0. Without him, "
+      ],
+      [
+       "6–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " (14 played, 14 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#3",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "The Chicago Bulls are "
+      ],
+      [
+       "10–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–9 with him (10 played, 16 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "luka-doncic",
+    "james-harden",
+    "kevin-durant",
+    "donovan-mitchell",
+    "mike-conley",
+    "cody-williams",
+    "caleb-wilson"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Another round number for Harrison Barnes, whose teams are 100 games over .500 with him playing, No. 320 all-time.",
     "Jamal Murray is up to No. 94 in career win % among players with 500+ games at 62.1%, after passing Kobe Bryant (Hall of Famer), Don Nelson (Hall of Famer as a coach) and Kurt Rambis.",
     "The San Antonio Spurs are 22–5, their best start through 27 games since 2016-17 (22–5).",
