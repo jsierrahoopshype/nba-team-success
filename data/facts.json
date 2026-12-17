@@ -1,167 +1,159 @@
 {
  "against": "2026-12-16|2026-12-15",
  "cutoff": "2026-12-15",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:27|Team=The Milwaukee Bucks/n=27/rec=5–22/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–23",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
    "parts": [
     [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "In 79 seasons, "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " are off to a 5–22 start, the franchise's worst through 27 games since "
-    ],
-    [
-     "the 1976-77 Milwaukee Bucks",
-     "seasons/1976-77.html#t-MIL",
-     0
-    ],
-    [
-     " (4–23)."
+     " have never been worse through 24 games. They're 3–21."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#1",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
+   "parts": [
+    [
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
+     1
+    ],
+    [
+     " are off to a 5–19 start, the franchise's worst through 24 games since "
+    ],
+    [
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
+     0
+    ],
+    [
+     " (also 5–19)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "LAC",
     2027
    ],
    "tpl": "start-fr-since-worst#4",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:25|Team=The Atlanta Hawks/n=25/rec=15–10/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=18–7",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "The Milwaukee Bucks are 0–15 in the games "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " are off to a 15–10 start, the franchise's best through 25 games since "
-    ],
-    [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
-     0
-    ],
-    [
-     " (18–7)."
+     " has played this season."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "It's 14–0 for the Minnesota Timberwolves in the games "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     " has played this season, still perfect."
-    ]
-   ],
-   "pid": "1642262",
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-perfect-with#7",
+   "tpl": "split-winless-with#0",
    "type": "split"
   },
   {
-   "href": "player/payton-pritchard.html?vs=WAS#vs-WAS",
-   "key": "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "href": "player/larry-nance-jr.html?vs=GSW#vs-GSW",
+   "key": "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
    "parts": [
     [
-     "Good sign for "
+     "History isn't on "
     ],
     [
-     "Payton Pritchard",
-     "player/payton-pritchard.html",
+     "Larry Nance Jr",
+     "player/larry-nance-jr.html",
      1
     ],
     [
-     " tonight. His teams are "
+     "'s side tonight against the Golden State Warriors, with his teams at "
     ],
     [
-     "18–3",
-     "player/payton-pritchard.html?vs=WAS#vs-WAS",
+     "5–18",
+     "player/larry-nance-jr.html?vs=GSW#vs-GSW",
      0
     ],
     [
-     " against the Washington Wizards."
+     " in the regular season."
     ]
    ],
-   "pid": "1630202",
+   "pid": "1626204",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-bad#5",
    "type": "matchup"
   },
   {
-   "href": "player/zach-lavine.html?vs=OKC#vs-OKC",
-   "key": "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
+   "href": "player/trae-young.html?vs=BOS#vs-BOS",
+   "key": "matchup:trae-young:BOS|Opp=The Boston Celtics/P=Trae Young/a=a/opp=the Boston Celtics/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
    "parts": [
     [
-     "The Oklahoma City Thunder have had "
-    ],
-    [
-     "Zach LaVine",
-     "player/zach-lavine.html",
+     "Trae Young",
+     "player/trae-young.html",
      1
     ],
     [
-     "'s number, "
+     "'s teams have struggled against the Boston Celtics, going "
     ],
     [
-     "4–20",
-     "player/zach-lavine.html?vs=OKC#vs-OKC",
+     "5–17",
+     "player/trae-young.html?vs=BOS#vs-BOS",
      0
     ],
     [
-     " against his teams. They meet again tonight."
+     ". They play tonight."
     ]
    ],
-   "pid": "203897",
+   "pid": "1629027",
    "team": null,
-   "tpl": "tonight-bad#3",
+   "tpl": "tonight-bad#7",
    "type": "matchup"
   },
   {
-   "href": "seasons/1993-94.html#t-OKC",
-   "key": "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics",
+   "href": "seasons/1996-97.html#t-CHI",
+   "key": "onthisday:1997:CHI|AP=A/ap=a/final=69–13/pace=69/rec=21–3/season=1996-97/team=Chicago Bulls",
    "parts": [
     [
-     "Looking back to 1993-94, the "
+     "A title team on this date in 1996-97, the "
     ],
     [
-     "Seattle SuperSonics",
-     "seasons/1993-94.html#t-OKC",
+     "Chicago Bulls",
+     "seasons/1996-97.html#t-CHI",
      1
     ],
     [
-     " were 17–2 on this date. They finished 63–19, a 63-win pace over 82 games."
+     " were 21–3 and finished 69–13."
     ]
    ],
    "pid": null,
    "team": [
-    "OKC",
-    1994
+    "CHI",
+    1997
    ],
-   "tpl": "archive-pace#6",
+   "tpl": "archive-title#7",
    "type": "onthisday"
   }
  ],
@@ -412,6 +404,14 @@
    "matchup:payton-pritchard:WAS|Opp=The Washington Wizards/P=Payton Pritchard/a=an/opp=the Washington Wizards/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
    "matchup:zach-lavine:OKC|Opp=The Oklahoma City Thunder/P=Zach LaVine/a=a/opp=the Oklahoma City Thunder/pct=16.7%/rec=4–20/tries=only 4 times in 24 tries/won=4 of 24",
    "onthisday:1994:OKC|AP=A/ap=a/final=63–19/pace=63/rec=17–2/season=1993-94/team=Seattle SuperSonics"
+  ],
+  "2026-12-17": [
+   "start:worst:SAC:24|Team=The Sacramento Kings/k=79/n=24/rec=3–21/team=the Sacramento Kings",
+   "start:worst:LAC:24|Team=The LA Clippers/n=24/rec=5–19/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–19",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=15/rec=0–15/tm=the Milwaukee Bucks",
+   "matchup:larry-nance-jr:GSW|Opp=The Golden State Warriors/P=Larry Nance Jr/a=a/opp=the Golden State Warriors/pct=21.7%/rec=5–18/tries=only 5 times in 23 tries/won=5 of 23",
+   "matchup:trae-young:BOS|Opp=The Boston Celtics/P=Trae Young/a=a/opp=the Boston Celtics/pct=22.7%/rec=5–17/tries=only 5 times in 22 tries/won=5 of 22",
+   "onthisday:1997:CHI|AP=A/ap=a/final=69–13/pace=69/rec=21–3/season=1996-97/team=Chicago Bulls"
   ]
  }
 }
