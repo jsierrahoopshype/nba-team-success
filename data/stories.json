@@ -2,6 +2,202 @@
  "stories": [
   {
    "body": [
+    "Last night moved LeBron James past Byron Scott in career win %. He's at 64.6%, No. 47 among players with 500+ games.",
+    "Jaylen Brown climbed past Oscar Robertson (Hall of Famer) on the wins-minus-losses list. He's No. 82 at +215.",
+    "The Atlanta Hawks are 16–10, their best start through 26 games since 2014-15 (19–7).",
+    "Good sign for Marcus Smart tonight. His teams are 17–2 against the Memphis Grizzlies.",
+    "The Charlotte Hornets have been a good matchup for Isaiah Hartenstein. His teams are 14–2 against them, and they play tonight."
+   ],
+   "cutoff": "2026-12-17",
+   "date": "2026-12-18",
+   "games": 3,
+   "games_date": "2026-12-17",
+   "headline": "Last night in Team Success · Dec. 17 games",
+   "img": "stories/img/2026-12-18.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=lebron-james#p-lebron-james",
+     "key": "pct-pass:lebron-james:byron-scott",
+     "parts": [
+      [
+       "Last night moved "
+      ],
+      [
+       "LeBron James",
+       "player/lebron-james.html",
+       1
+      ],
+      [
+       " past "
+      ],
+      [
+       "Byron Scott",
+       "player/byron-scott.html",
+       0
+      ],
+      [
+       " in career win %. He's at 64.6%, "
+      ],
+      [
+       "No. 47",
+       "lists/career-wins.html?sort=pct&cg=500&hl=lebron-james#p-lebron-james",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "byron-scott"
+     ],
+     "pid": "2544",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#6",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=jaylen-brown#p-jaylen-brown",
+     "key": "wl-pass:jaylen-brown:oscar-robertson",
+     "parts": [
+      [
+       "Jaylen Brown",
+       "player/jaylen-brown.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Oscar Robertson",
+       "player/oscar-robertson.html",
+       0
+      ],
+      [
+       " (Hall of Famer) on the wins-minus-losses list. He's "
+      ],
+      [
+       "No. 82",
+       "lists/wins-minus-losses.html?hl=jaylen-brown#p-jaylen-brown",
+       0
+      ],
+      [
+       " at +215."
+      ]
+     ],
+     "passed": [
+      "oscar-robertson"
+     ],
+     "pid": "1627759",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#3",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:26",
+     "parts": [
+      [
+       "The Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " are 16–10, their best start through 26 games since "
+      ],
+      [
+       "2014-15",
+       "seasons/2014-15.html#t-ATL",
+       0
+      ],
+      [
+       " (19–7)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#0",
+     "type": "start"
+    },
+    {
+     "href": "player/marcus-smart.html?vs=MEM#vs-MEM",
+     "key": "tonight:marcus-smart:MEM",
+     "parts": [
+      [
+       "Good sign for "
+      ],
+      [
+       "Marcus Smart",
+       "player/marcus-smart.html",
+       1
+      ],
+      [
+       " tonight. His teams are "
+      ],
+      [
+       "17–2",
+       "player/marcus-smart.html?vs=MEM#vs-MEM",
+       0
+      ],
+      [
+       " against the Memphis Grizzlies."
+      ]
+     ],
+     "pid": "203935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#3",
+     "type": "tonight"
+    },
+    {
+     "href": "player/isaiah-hartenstein.html?vs=CHA#vs-CHA",
+     "key": "tonight:isaiah-hartenstein:CHA",
+     "parts": [
+      [
+       "The Charlotte Hornets have been a good matchup for "
+      ],
+      [
+       "Isaiah Hartenstein",
+       "player/isaiah-hartenstein.html",
+       1
+      ],
+      [
+       ". His teams are "
+      ],
+      [
+       "14–2",
+       "player/isaiah-hartenstein.html?vs=CHA#vs-CHA",
+       0
+      ],
+      [
+       " against them, and they play tonight."
+      ]
+     ],
+     "pid": "1628392",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#7",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "lebron-james",
+    "jaylen-brown",
+    "marcus-smart",
+    "isaiah-hartenstein"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Another round number for Luka Doncic, whose teams are 100 games over .500 with him playing, No. 321 all-time.",
     "Last night's win moved James Harden ahead of Dennis Johnson (Hall of Famer). He's No. 26 in wins minus losses at +348.",
     "Kevin Durant passed Stephen Curry (12-time All-Star) and is now No. 39 in career wins minus losses (+304).",
