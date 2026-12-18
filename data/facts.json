@@ -1,159 +1,133 @@
 {
  "against": "2026-12-17|2026-12-16",
  "cutoff": "2026-12-16",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:25|Team=The Atlanta Hawks/n=25/rec=15–10/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=18–7",
    "parts": [
     [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " are 23–5, their best start through 28 games since "
+     " are 15–10, their best start through 25 games since "
     ],
     [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
      0
     ],
     [
-     " (also 23–5)."
+     " (18–7)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAS",
+    "ATL",
     2027
    ],
    "tpl": "start-fr-since-best#0",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "href": "player/tj-mcconnell.html?vs=POR#vs-POR",
+   "key": "matchup:tj-mcconnell:POR|Opp=The Portland Trail Blazers/P=TJ McConnell/a=a/opp=the Portland Trail Blazers/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
    "parts": [
     [
-     "The Milwaukee Bucks are 0–16 in the games "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
+     "TJ McConnell",
+     "player/tj-mcconnell.html",
      1
     ],
     [
-     " has played this season."
-    ]
-   ],
-   "pid": "1630579",
-   "team": null,
-   "tpl": "split-winless-with#0",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "parts": [
-    [
-     "The Sacramento Kings haven't won with "
+     " faces the Portland Trail Blazers tonight. His teams are "
     ],
     [
-     "Alex Karaban",
-     "player/alex-karaban.html",
-     1
-    ],
-    [
-     " in the lineup this season, 0–10 in his 10 games."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#1",
-   "type": "split"
-  },
-  {
-   "href": "player/ivica-zubac.html?vs=POR#vs-POR",
-   "key": "matchup:ivica-zubac:POR|Opp=The Portland Trail Blazers/P=Ivica Zubac/a=a/opp=the Portland Trail Blazers/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
-   "parts": [
-    [
-     "History favors "
-    ],
-    [
-     "Ivica Zubac",
-     "player/ivica-zubac.html",
-     1
-    ],
-    [
-     " tonight against the Portland Trail Blazers, with his teams at "
-    ],
-    [
-     "20–7",
-     "player/ivica-zubac.html?vs=POR#vs-POR",
+     "7–13",
+     "player/tj-mcconnell.html?vs=POR#vs-POR",
      0
     ],
     [
-     " in the regular season."
+     " against them, a 35.0% win rate."
     ]
    ],
-   "pid": "1627826",
+   "pid": "204456",
    "team": null,
-   "tpl": "tonight-good#6",
+   "tpl": "tonight-bad#0",
    "type": "matchup"
   },
   {
-   "href": "player/anfernee-simons.html?vs=DAL#vs-DAL",
-   "key": "matchup:anfernee-simons:DAL|Opp=The Dallas Mavericks/P=Anfernee Simons/a=a/opp=the Dallas Mavericks/pct=30.0%/rec=6–14/tries=only 6 times in 20 tries/won=6 of 20",
+   "href": "seasons/1999-00.html#t-LAL",
+   "key": "onthisday:2000:LAL|AP=A/ap=a/final=67–15/pace=67/rec=20–5/season=1999-00/team=Los Angeles Lakers",
    "parts": [
     [
-     "History isn't on "
+     "The "
     ],
     [
-     "Anfernee Simons",
-     "player/anfernee-simons.html",
+     "Los Angeles Lakers",
+     "seasons/1999-00.html#t-LAL",
      1
     ],
     [
-     "' side tonight against the Dallas Mavericks, with his teams at "
-    ],
-    [
-     "6–14",
-     "player/anfernee-simons.html?vs=DAL#vs-DAL",
-     0
-    ],
-    [
-     " in the regular season."
-    ]
-   ],
-   "pid": "1629014",
-   "team": null,
-   "tpl": "tonight-bad#5",
-   "type": "matchup"
-  },
-  {
-   "href": "seasons/1996-97.html#t-CHI",
-   "key": "onthisday:1997:CHI|AP=A/ap=a/final=69–13/pace=69/rec=21–3/season=1996-97/team=Chicago Bulls",
-   "parts": [
-    [
-     "A title team on this date in 1996-97, the "
-    ],
-    [
-     "Chicago Bulls",
-     "seasons/1996-97.html#t-CHI",
-     1
-    ],
-    [
-     " were 21–3 and finished 69–13."
+     " were 20–5 on this date in 1999-00 and finished 67–15 with a championship."
     ]
    ],
    "pid": null,
    "team": [
-    "CHI",
-    1997
+    "LAL",
+    2000
    ],
-   "tpl": "archive-title#7",
+   "tpl": "archive-title#5",
+   "type": "onthisday"
+  },
+  {
+   "href": "seasons/2005-06.html#t-MIA",
+   "key": "onthisday:2006:MIA|AP=A/ap=a/final=52–30/pace=52/rec=14–11/season=2005-06/team=Miami Heat",
+   "parts": [
+    [
+     "This date in 2005-06 found the "
+    ],
+    [
+     "Miami Heat",
+     "seasons/2005-06.html#t-MIA",
+     1
+    ],
+    [
+     " at 14–11. They finished 52–30 and won the title."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIA",
+    2006
+   ],
+   "tpl": "archive-title#2",
+   "type": "onthisday"
+  },
+  {
+   "href": "seasons/2018-19.html#t-TOR",
+   "key": "onthisday:2019:TOR|AP=A/ap=a/final=58–24/pace=58/rec=23–9/season=2018-19/team=Toronto Raptors",
+   "parts": [
+    [
+     "Looking back to 2018-19, the "
+    ],
+    [
+     "Toronto Raptors",
+     "seasons/2018-19.html#t-TOR",
+     1
+    ],
+    [
+     " were 23–9 on this date. They ended at 58–24 and won the title."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "TOR",
+    2019
+   ],
+   "tpl": "archive-title#6",
    "type": "onthisday"
   }
  ],
@@ -412,6 +386,13 @@
    "matchup:ivica-zubac:POR|Opp=The Portland Trail Blazers/P=Ivica Zubac/a=a/opp=the Portland Trail Blazers/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
    "matchup:anfernee-simons:DAL|Opp=The Dallas Mavericks/P=Anfernee Simons/a=a/opp=the Dallas Mavericks/pct=30.0%/rec=6–14/tries=only 6 times in 20 tries/won=6 of 20",
    "onthisday:1997:CHI|AP=A/ap=a/final=69–13/pace=69/rec=21–3/season=1996-97/team=Chicago Bulls"
+  ],
+  "2026-12-18": [
+   "start:best:ATL:25|Team=The Atlanta Hawks/n=25/rec=15–10/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=18–7",
+   "matchup:tj-mcconnell:POR|Opp=The Portland Trail Blazers/P=TJ McConnell/a=a/opp=the Portland Trail Blazers/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
+   "onthisday:2000:LAL|AP=A/ap=a/final=67–15/pace=67/rec=20–5/season=1999-00/team=Los Angeles Lakers",
+   "onthisday:2006:MIA|AP=A/ap=a/final=52–30/pace=52/rec=14–11/season=2005-06/team=Miami Heat",
+   "onthisday:2019:TOR|AP=A/ap=a/final=58–24/pace=58/rec=23–9/season=2018-19/team=Toronto Raptors"
   ]
  }
 }
