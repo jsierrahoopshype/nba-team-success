@@ -1,156 +1,188 @@
 {
  "against": "2026-12-18|2026-12-17",
  "cutoff": "2026-12-17",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:25|Team=The Sacramento Kings/k=79/n=25/rec=3–22/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
    "parts": [
     [
-     "The Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "Through 25 games, "
+    ],
+    [
+     "the LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " are 3–22, the worst start through 25 games in their 79 seasons."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#0",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:28|Team=The Milwaukee Bucks/n=28/rec=5–23/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–24",
-   "parts": [
-    [
-     "It's been a rough start for "
+     " are 5–20. The last time they started this poorly was "
     ],
     [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
-     1
-    ],
-    [
-     ", who are 5–23 through 28 games, their worst since "
-    ],
-    [
-     "the 1976-77 Milwaukee Bucks",
-     "seasons/1976-77.html#t-MIL",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     " (4–24)."
+     " (also 5–20)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#6",
+   "tpl": "start-fr-since-worst#5",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
    "parts": [
     [
-     "When "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " plays, the Minnesota Timberwolves win. They're 14–0 with him this season."
+     " are 23–5, their best start through 28 games since "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 23–5)."
     ]
    ],
-   "pid": "1642262",
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#0",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "No wins yet for the Milwaukee Bucks with "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " playing. They're 0–16 with him."
+    ]
+   ],
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-perfect-with#4",
+   "tpl": "split-winless-with#2",
    "type": "split"
   },
   {
-   "href": "player/og-anunoby.html?vs=WAS#vs-WAS",
-   "key": "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
    "parts": [
     [
-     "OG Anunoby",
-     "player/og-anunoby.html",
+     "A tough run for "
+    ],
+    [
+     "Alex Karaban",
+     "player/alex-karaban.html",
      1
     ],
     [
-     " has owned the Washington Wizards, going "
+     ", with the Sacramento Kings 0–10 in the games he's played this season."
+    ]
+   ],
+   "pid": "1642284",
+   "team": null,
+   "tpl": "split-winless-with#6",
+   "type": "split"
+  },
+  {
+   "href": "player/josh-hart.html?vs=WAS#vs-WAS",
+   "key": "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "parts": [
+    [
+     "Josh Hart",
+     "player/josh-hart.html",
+     1
     ],
     [
-     "22–4",
-     "player/og-anunoby.html?vs=WAS#vs-WAS",
+     " takes on the Washington Wizards tonight, a matchup his teams have won "
+    ],
+    [
+     "17 of 21",
+     "player/josh-hart.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " in his career. They meet again tonight."
+     " times."
     ]
    ],
-   "pid": "1628384",
+   "pid": "1628404",
    "team": null,
-   "tpl": "tonight-good#2",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
-   "href": "player/draymond-green.html?vs=TOR#vs-TOR",
-   "key": "matchup:draymond-green:TOR|Opp=The Toronto Raptors/P=Draymond Green/a=an/opp=the Toronto Raptors/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "href": "player/thomas-bryant.html?vs=DET#vs-DET",
+   "key": "matchup:thomas-bryant:DET|Opp=The Detroit Pistons/P=Thomas Bryant/a=a/opp=the Detroit Pistons/pct=78.3%/rec=18–5/tries=only 18 times in 23 tries/won=18 of 23",
    "parts": [
     [
-     "Draymond Green",
-     "player/draymond-green.html",
+     "Tonight "
+    ],
+    [
+     "Thomas Bryant",
+     "player/thomas-bryant.html",
      1
     ],
     [
-     " faces the Toronto Raptors tonight. His teams are "
+     " sees the Detroit Pistons again. His teams have won 78.3% of those games ("
     ],
     [
-     "17–4",
-     "player/draymond-green.html?vs=TOR#vs-TOR",
+     "18–5",
+     "player/thomas-bryant.html?vs=DET#vs-DET",
      0
     ],
     [
-     " against them, an 81.0% win rate."
+     ")."
     ]
    ],
-   "pid": "203110",
+   "pid": "1628418",
    "team": null,
-   "tpl": "tonight-good#0",
+   "tpl": "tonight-good#5",
    "type": "matchup"
   },
   {
-   "href": "seasons/1999-00.html#t-LAL",
-   "key": "onthisday:2000:LAL|AP=A/ap=a/final=67–15/pace=67/rec=20–5/season=1999-00/team=Los Angeles Lakers",
+   "href": "seasons/2003-04.html#t-IND",
+   "key": "onthisday:2004:IND|AP=A/ap=a/final=61–21/pace=61/rec=20–7/season=2003-04/team=Indiana Pacers",
    "parts": [
     [
-     "The "
+     "This date in 2003-04 found the "
     ],
     [
-     "Los Angeles Lakers",
-     "seasons/1999-00.html#t-LAL",
+     "Indiana Pacers",
+     "seasons/2003-04.html#t-IND",
      1
     ],
     [
-     " were 20–5 on this date in 1999-00 and finished 67–15 with a championship."
+     " at 20–7. They finished 61–21, good for a 61-win pace."
     ]
    ],
    "pid": null,
    "team": [
-    "LAL",
-    2000
+    "IND",
+    2004
    ],
-   "tpl": "archive-title#5",
+   "tpl": "archive-pace#2",
    "type": "onthisday"
   }
  ],
@@ -417,6 +449,15 @@
    "matchup:og-anunoby:WAS|Opp=The Washington Wizards/P=OG Anunoby/a=an/opp=the Washington Wizards/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
    "matchup:draymond-green:TOR|Opp=The Toronto Raptors/P=Draymond Green/a=an/opp=the Toronto Raptors/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
    "onthisday:2000:LAL|AP=A/ap=a/final=67–15/pace=67/rec=20–5/season=1999-00/team=Los Angeles Lakers"
+  ],
+  "2026-12-19": [
+   "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
+   "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
+   "matchup:thomas-bryant:DET|Opp=The Detroit Pistons/P=Thomas Bryant/a=a/opp=the Detroit Pistons/pct=78.3%/rec=18–5/tries=only 18 times in 23 tries/won=18 of 23",
+   "onthisday:2004:IND|AP=A/ap=a/final=61–21/pace=61/rec=20–7/season=2003-04/team=Indiana Pacers"
   ]
  }
 }
