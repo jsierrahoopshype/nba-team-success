@@ -1,188 +1,188 @@
 {
  "against": "2026-12-18|2026-12-17",
  "cutoff": "2026-12-17",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:25|Team=The Sacramento Kings/k=79/n=25/rec=3–22/team=the Sacramento Kings",
    "parts": [
     [
-     "Through 25 games, "
-    ],
-    [
-     "the LA Clippers",
-     "seasons/2026-27.html#t-LAC",
+     "The Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " are 5–20. The last time they started this poorly was "
-    ],
-    [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
-     0
-    ],
-    [
-     " (also 5–20)."
+     " are 3–22 through 25 games, a franchise low in 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "LAC",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#5",
+   "tpl": "start-fr-ever-worst#3",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:28|Team=The Milwaukee Bucks/n=28/rec=5–23/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–24",
    "parts": [
     [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
      1
     ],
     [
-     " are 23–5, their best start through 28 games since "
+     " are 5–23 through 28 games. You have to go back to "
     ],
     [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
+     "the 1976-77 Milwaukee Bucks",
+     "seasons/1976-77.html#t-MIL",
      0
     ],
     [
-     " (also 23–5)."
+     " (4–24) to find a start this rough."
     ]
    ],
    "pid": null,
    "team": [
-    "SAS",
+    "MIL",
     2027
    ],
-   "tpl": "start-fr-since-best#0",
+   "tpl": "start-fr-since-worst#3",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
    "parts": [
     [
-     "No wins yet for the Milwaukee Bucks with "
+     "Still no losses for the Minnesota Timberwolves with "
     ],
     [
-     "Jericho Sims",
-     "player/jericho-sims.html",
+     "Cody Williams",
+     "player/cody-williams.html",
      1
     ],
     [
-     " playing. They're 0–16 with him."
+     " playing, 14–0 this season."
     ]
    ],
-   "pid": "1630579",
+   "pid": "1642262",
    "team": null,
-   "tpl": "split-winless-with#2",
+   "tpl": "split-perfect-with#6",
    "type": "split"
   },
   {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "href": "player/damian-lillard.html?vs=CHA#vs-CHA",
+   "key": "matchup:damian-lillard:CHA|Opp=The Charlotte Hornets/P=Damian Lillard/a=an/opp=the Charlotte Hornets/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
    "parts": [
     [
-     "A tough run for "
+     "Good sign for "
     ],
     [
-     "Alex Karaban",
-     "player/alex-karaban.html",
+     "Damian Lillard",
+     "player/damian-lillard.html",
      1
     ],
     [
-     ", with the Sacramento Kings 0–10 in the games he's played this season."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#6",
-   "type": "split"
-  },
-  {
-   "href": "player/josh-hart.html?vs=WAS#vs-WAS",
-   "key": "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
-   "parts": [
-    [
-     "Josh Hart",
-     "player/josh-hart.html",
-     1
+     " tonight. His teams are "
     ],
     [
-     " takes on the Washington Wizards tonight, a matchup his teams have won "
-    ],
-    [
-     "17 of 21",
-     "player/josh-hart.html?vs=WAS#vs-WAS",
+     "22–4",
+     "player/damian-lillard.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " times."
+     " against the Charlotte Hornets."
     ]
    ],
-   "pid": "1628404",
+   "pid": "203081",
    "team": null,
-   "tpl": "tonight-good#4",
+   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
-   "href": "player/thomas-bryant.html?vs=DET#vs-DET",
-   "key": "matchup:thomas-bryant:DET|Opp=The Detroit Pistons/P=Thomas Bryant/a=a/opp=the Detroit Pistons/pct=78.3%/rec=18–5/tries=only 18 times in 23 tries/won=18 of 23",
+   "href": "player/onyeka-okongwu.html?vs=ORL#vs-ORL",
+   "key": "matchup:onyeka-okongwu:ORL|Opp=The Orlando Magic/P=Onyeka Okongwu/a=a/opp=the Orlando Magic/pct=75.0%/rec=15–5/tries=only 15 times in 20 tries/won=15 of 20",
    "parts": [
     [
      "Tonight "
     ],
     [
-     "Thomas Bryant",
-     "player/thomas-bryant.html",
+     "Onyeka Okongwu",
+     "player/onyeka-okongwu.html",
      1
     ],
     [
-     " sees the Detroit Pistons again. His teams have won 78.3% of those games ("
+     " sees the Orlando Magic again. His teams have won 75.0% of those games ("
     ],
     [
-     "18–5",
-     "player/thomas-bryant.html?vs=DET#vs-DET",
+     "15–5",
+     "player/onyeka-okongwu.html?vs=ORL#vs-ORL",
      0
     ],
     [
      ")."
     ]
    ],
-   "pid": "1628418",
+   "pid": "1630168",
    "team": null,
    "tpl": "tonight-good#5",
    "type": "matchup"
   },
   {
-   "href": "seasons/2003-04.html#t-IND",
-   "key": "onthisday:2004:IND|AP=A/ap=a/final=61–21/pace=61/rec=20–7/season=2003-04/team=Indiana Pacers",
+   "href": "player/tre-mann.html#cap-seasons",
+   "key": "streak:drought:tre-mann|P=Tre Mann/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "parts": [
     [
-     "This date in 2003-04 found the "
+     "No playoffs for "
     ],
     [
-     "Indiana Pacers",
-     "seasons/2003-04.html#t-IND",
+     "Tre Mann",
+     "player/tre-mann.html",
      1
     ],
     [
-     " at 20–7. They finished 61–21, good for a 61-win pace."
+     " in his last "
+    ],
+    [
+     "5 seasons",
+     "player/tre-mann.html#cap-seasons",
+     0
+    ],
+    [
+     " (2021-22 to 2025-26), No. 7 among active players."
+    ]
+   ],
+   "pid": "1630544",
+   "team": null,
+   "tpl": "career-drought#4",
+   "type": "streak"
+  },
+  {
+   "href": "seasons/2006-07.html#t-PHX",
+   "key": "onthisday:2007:PHX|AP=A/ap=a/final=61–21/pace=61/rec=18–6/season=2006-07/team=Phoenix Suns",
+   "parts": [
+    [
+     "The 2006-07 "
+    ],
+    [
+     "Phoenix Suns",
+     "seasons/2006-07.html#t-PHX",
+     1
+    ],
+    [
+     " were 18–6 on this date. They finished 61–21, a 61-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "IND",
-    2004
+    "PHX",
+    2007
    ],
-   "tpl": "archive-pace#2",
+   "tpl": "archive-pace#1",
    "type": "onthisday"
   }
  ],
@@ -458,6 +458,15 @@
    "matchup:josh-hart:WAS|Opp=The Washington Wizards/P=Josh Hart/a=an/opp=the Washington Wizards/pct=81.0%/rec=17–4/tries=only 17 times in 21 tries/won=17 of 21",
    "matchup:thomas-bryant:DET|Opp=The Detroit Pistons/P=Thomas Bryant/a=a/opp=the Detroit Pistons/pct=78.3%/rec=18–5/tries=only 18 times in 23 tries/won=18 of 23",
    "onthisday:2004:IND|AP=A/ap=a/final=61–21/pace=61/rec=20–7/season=2003-04/team=Indiana Pacers"
+  ],
+  "2026-12-20": [
+   "start:worst:SAC:25|Team=The Sacramento Kings/k=79/n=25/rec=3–22/team=the Sacramento Kings",
+   "start:worst:MIL:28|Team=The Milwaukee Bucks/n=28/rec=5–23/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–24",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "matchup:damian-lillard:CHA|Opp=The Charlotte Hornets/P=Damian Lillard/a=an/opp=the Charlotte Hornets/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "matchup:onyeka-okongwu:ORL|Opp=The Orlando Magic/P=Onyeka Okongwu/a=a/opp=the Orlando Magic/pct=75.0%/rec=15–5/tries=only 15 times in 20 tries/won=15 of 20",
+   "streak:drought:tre-mann|P=Tre Mann/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "onthisday:2007:PHX|AP=A/ap=a/final=61–21/pace=61/rec=18–6/season=2006-07/team=Phoenix Suns"
   ]
  }
 }
