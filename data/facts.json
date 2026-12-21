@@ -1,43 +1,43 @@
 {
- "against": "2026-12-18|2026-12-17",
- "cutoff": "2026-12-17",
+ "against": "2026-12-21|2026-12-20",
+ "cutoff": "2026-12-20",
  "date": "2026-12-21",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
    "parts": [
     [
-     "At 5–20, "
+     "Through 28 games, "
     ],
     [
-     "the LA Clippers",
-     "seasons/2026-27.html#t-LAC",
+     "the Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " have their worst 25-game start since "
+     " are 17–11. The last time they started this well was "
     ],
     [
-     "the 2010-11 Los Angeles Clippers",
-     "seasons/2010-11.html#t-LAC",
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
      0
     ],
     [
-     " (also 5–20)."
+     " (21–7)."
     ]
    ],
    "pid": null,
    "team": [
-    "LAC",
+    "ATL",
     2027
    ],
-   "tpl": "start-fr-since-worst#2",
+   "tpl": "start-fr-since-best#5",
    "type": "start"
   },
   {
    "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "key": "start:best:SAS:30|Team=The San Antonio Spurs/n=30/rec=24–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 24–6",
    "parts": [
     [
      "The San Antonio Spurs",
@@ -45,7 +45,7 @@
      1
     ],
     [
-     " are off to a 23–5 start, the franchise's best through 28 games since "
+     " are off to a 24–6 start, the franchise's best through 30 games since "
     ],
     [
      "the 2016-17 San Antonio Spurs",
@@ -53,7 +53,7 @@
      0
     ],
     [
-     " (also 23–5)."
+     " (also 24–6)."
     ]
    ],
    "pid": null,
@@ -107,58 +107,58 @@
    "type": "split"
   },
   {
-   "href": "player/paul-george.html?vs=DET#vs-DET",
-   "key": "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=77.5%/rec=31–9/tries=only 31 times in 40 tries/won=31 of 40",
+   "href": "player/joel-embiid.html?vs=CHA#vs-CHA",
+   "key": "matchup:joel-embiid:CHA|Opp=The Charlotte Hornets/P=Joel Embiid/a=a/opp=the Charlotte Hornets/pct=95.5%/rec=21–1/tries=only 21 times in 22 tries/won=21 of 22",
    "parts": [
     [
-     "Paul George",
-     "player/paul-george.html",
+     "The Charlotte Hornets have been a good matchup for "
+    ],
+    [
+     "Joel Embiid",
+     "player/joel-embiid.html",
      1
     ],
     [
-     " takes on the Detroit Pistons tonight, a matchup his teams have won "
+     ". His teams are "
     ],
     [
-     "31 of 40",
-     "player/paul-george.html?vs=DET#vs-DET",
+     "21–1",
+     "player/joel-embiid.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " times."
+     " against them, and they play tonight."
     ]
    ],
-   "pid": "202331",
+   "pid": "203954",
    "team": null,
-   "tpl": "tonight-good#4",
+   "tpl": "tonight-good#7",
    "type": "matchup"
   },
   {
-   "href": "player/john-collins.html?vs=BOS#vs-BOS",
-   "key": "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=24.0%/rec=6–19/tries=only 6 times in 25 tries/won=6 of 25",
+   "href": "player/lebron-james.html?vs=CHA#vs-CHA",
+   "key": "matchup:lebron-james:CHA|Opp=The Charlotte Hornets/P=LeBron James/a=an/opp=the Charlotte Hornets/pct=84.7%/rec=50–9/tries=only 50 times in 59 tries/won=50 of 59",
    "parts": [
     [
-     "History isn't on "
-    ],
-    [
-     "John Collins",
-     "player/john-collins.html",
+     "LeBron James",
+     "player/lebron-james.html",
      1
     ],
     [
-     "' side tonight against the Boston Celtics, with his teams at "
+     " faces the Charlotte Hornets tonight. His teams are "
     ],
     [
-     "6–19",
-     "player/john-collins.html?vs=BOS#vs-BOS",
+     "50–9",
+     "player/lebron-james.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " in the regular season."
+     " against them, an 84.7% win rate."
     ]
    ],
-   "pid": "1628381",
+   "pid": "2544",
    "team": null,
-   "tpl": "tonight-bad#5",
+   "tpl": "tonight-good#0",
    "type": "matchup"
   },
   {
@@ -495,12 +495,12 @@
    "onthisday:2007:PHX|AP=A/ap=a/final=61–21/pace=61/rec=18–6/season=2006-07/team=Phoenix Suns"
   ],
   "2026-12-21": [
-   "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
-   "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "start:best:SAS:30|Team=The San Antonio Spurs/n=30/rec=24–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 24–6",
    "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
    "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=77.5%/rec=31–9/tries=only 31 times in 40 tries/won=31 of 40",
-   "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=24.0%/rec=6–19/tries=only 6 times in 25 tries/won=6 of 25",
+   "matchup:joel-embiid:CHA|Opp=The Charlotte Hornets/P=Joel Embiid/a=a/opp=the Charlotte Hornets/pct=95.5%/rec=21–1/tries=only 21 times in 22 tries/won=21 of 22",
+   "matchup:lebron-james:CHA|Opp=The Charlotte Hornets/P=LeBron James/a=an/opp=the Charlotte Hornets/pct=84.7%/rec=50–9/tries=only 50 times in 59 tries/won=50 of 59",
    "streak:winning:kawhi-leonard|P=Kawhi Leonard/n=14 seasons/span=2011-12 to 2025-26/tag=the longest active streak",
    "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers"
   ]

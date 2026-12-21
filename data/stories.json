@@ -2,6 +2,397 @@
  "stories": [
   {
    "body": [
+    "Add Klay Thompson to the 600-win club. He ranks No. 121 all-time.",
+    "James Harden's teams are now +348 with him playing, which moves him past Dennis Johnson (Hall of Famer) to No. 26 all-time.",
+    "Stephen Curry climbed past Paul Silas on the wins-minus-losses list. He's No. 40 at +303.",
+    "Derrick White now has a better career win rate than Adam Keefe at 64.0%, which is No. 55 among players with 500+ games.",
+    "Payton Pritchard now sits No. 157 in career wins minus losses at +160, ahead of Paul Westphal (Hall of Famer), Dick Barnett (Hall of Famer) and Steve Smith.",
+    "In 79 seasons, the Sacramento Kings have never been worse through 27 games. They're 4–23.",
+    "The Milwaukee Bucks are 5–25 through 30 games. You have to go back to 1976-77 (5–25) to find a start this rough.",
+    "At 5–22, the LA Clippers have their worst 27-game start since 1998-99 (3–24).",
+    "The Boston Celtics are 17–2 without Chris Cenac Jr. and 4–6 with him (10 played, 19 missed).",
+    "The split for the Memphis Grizzlies with Quinten Post this season is 14–3, against 5–8 without him (17 played, 13 missed)."
+   ],
+   "cutoff": "2026-12-20",
+   "date": "2026-12-21",
+   "games": 10,
+   "games_date": "2026-12-20",
+   "headline": "Last night in Team Success · Dec. 20 games",
+   "img": "stories/img/2026-12-21.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=klay-thompson#p-klay-thompson",
+     "key": "wins-mark:klay-thompson:600",
+     "parts": [
+      [
+       "Add "
+      ],
+      [
+       "Klay Thompson",
+       "player/klay-thompson.html",
+       1
+      ],
+      [
+       " to the "
+      ],
+      [
+       "600",
+       "lists/career-wins.html?hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       "-win club. He ranks "
+      ],
+      [
+       "No. 121",
+       "lists/career-wins.html?hl=klay-thompson#p-klay-thompson",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "202691",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#5",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=james-harden#p-james-harden",
+     "key": "wl-pass:james-harden:dennis-johnson",
+     "parts": [
+      [
+       "James Harden",
+       "player/james-harden.html",
+       1
+      ],
+      [
+       "'s teams are now +348 with him playing, which moves him past "
+      ],
+      [
+       "Dennis Johnson",
+       "player/dennis-johnson.html",
+       0
+      ],
+      [
+       " (Hall of Famer) to "
+      ],
+      [
+       "No. 26",
+       "lists/wins-minus-losses.html?hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "passed": [
+      "dennis-johnson"
+     ],
+     "pid": "201935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#2",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=stephen-curry#p-stephen-curry",
+     "key": "wl-pass:stephen-curry:paul-silas",
+     "parts": [
+      [
+       "Stephen Curry",
+       "player/stephen-curry.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Paul Silas",
+       "player/paul-silas.html",
+       0
+      ],
+      [
+       " on the wins-minus-losses list. He's "
+      ],
+      [
+       "No. 40",
+       "lists/wins-minus-losses.html?hl=stephen-curry#p-stephen-curry",
+       0
+      ],
+      [
+       " at +303."
+      ]
+     ],
+     "passed": [
+      "paul-silas"
+     ],
+     "pid": "201939",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#3",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:adam-keefe",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Adam Keefe",
+       "player/adam-keefe.html",
+       0
+      ],
+      [
+       " at 64.0%, which is "
+      ],
+      [
+       "No. 55",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "adam-keefe"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=payton-pritchard#p-payton-pritchard",
+     "key": "wl-pass:payton-pritchard:paul-westphal",
+     "parts": [
+      [
+       "Payton Pritchard",
+       "player/payton-pritchard.html",
+       1
+      ],
+      [
+       " now sits "
+      ],
+      [
+       "No. 157",
+       "lists/wins-minus-losses.html?hl=payton-pritchard#p-payton-pritchard",
+       0
+      ],
+      [
+       " in career wins minus losses at +160, ahead of "
+      ],
+      [
+       "Paul Westphal",
+       "player/paul-westphal.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Dick Barnett",
+       "player/dick-barnett.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Steve Smith",
+       "player/steve-smith.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "dick-barnett",
+      "steve-smith",
+      "paul-westphal"
+     ],
+     "pid": "1630202",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#7",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:27",
+     "parts": [
+      [
+       "In 79 seasons, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " have never been worse through 27 games. They're 4–23."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:30",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are 5–25 through 30 games. You have to go back to "
+      ],
+      [
+       "1976-77",
+       "seasons/1976-77.html#t-MIL",
+       0
+      ],
+      [
+       " (5–25) to find a start this rough."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:27",
+     "parts": [
+      [
+       "At 5–22, "
+      ],
+      [
+       "the LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " have their worst 27-game start since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–24)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "The Boston Celtics are "
+      ],
+      [
+       "17–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       " and 4–6 with him (10 played, 19 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+     "key": "ww:quinten-post",
+     "parts": [
+      [
+       "The split for the Memphis Grizzlies with "
+      ],
+      [
+       "Quinten Post",
+       "player/quinten-post.html",
+       1
+      ],
+      [
+       " this season is 14–3, against "
+      ],
+      [
+       "5–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=quinten-post#p-quinten-post",
+       0
+      ],
+      [
+       " without him (17 played, 13 missed)."
+      ]
+     ],
+     "pid": "1642366",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#2",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "klay-thompson",
+    "james-harden",
+    "stephen-curry",
+    "derrick-white",
+    "payton-pritchard",
+    "chris-cenac-jr",
+    "quinten-post"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Last night moved LeBron James past Byron Scott in career win %. He's at 64.6%, No. 47 among players with 500+ games.",
     "Jaylen Brown climbed past Oscar Robertson (Hall of Famer) on the wins-minus-losses list. He's No. 82 at +215.",
     "The Atlanta Hawks are 16–10, their best start through 26 games since 2014-15 (19–7).",
