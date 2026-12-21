@@ -1317,16 +1317,24 @@ def current_block(s, pid, up):
     rows = []
     for st in s.cur["players"][pid]:
         oo = A.onoff({"on": st["on"], "off": st["off"]})
+        oc = A.net100(st["on"])
         gap = (A.pct(st["w"], st["l"]) - A.pct(st["ow"], st["ol"])) if st["ow"] + st["ol"] else None
         rows.append("<tr>" + "".join([
             td("Team", s.tlink(st["f"], CURRENT_SEASON)), td("His games", str(st["g"]), None, "mono"),
             td("With him", rec_cell(st["w"], st["l"])), td("Without him", rec_cell(st["ow"], st["ol"])),
-            td("Gap", pp(gap), None, f"mono {cls_gap(gap)}"), td("On/off per 100", fnum(oo), None, f"mono {cls_gap(oo)}"),
+            td("Gap", pp(gap), None, f"mono {cls_gap(gap)}"),
+            td("On court per 100", fnum(oc), None, f"mono {cls_gap(oc)}"),
+            td("On/off per 100", fnum(oo), None, f"mono {cls_gap(oo)}"),
             td("Started / bench", f"{wl2(st['st'])} / {wl2(st['bn'])}", None, "mono"),
             td("Close games", wl2(st["cl"]), None, "mono")]) + "</tr>")
+    # same rule as the sortable tables: a column with nothing but N/A is left out
+    heads = [f'<th scope="col">{x}</th>' for x in
+             ("Team", "His games", "With him", "Without him", "Gap", "On court per 100",
+              "On/off per 100", "Started / bench", "Close games")]
+    heads, rows = drop_columns(heads, rows, na_columns(heads, rows))
     return (f"""<section><h2>{season_label(CURRENT_SEASON)} so far</h2>
 <p class="note">Games through {e(nice_date(s.cur['through']))}, the last game in the nightly data. These games are already in his career records above (W{EN}L, win %, W {MINUS} L, with and without, all marked "incl. {season_label(CURRENT_SEASON)}"). Season counts, final finishes and teammate help use completed seasons through {season_label(LAST_COMPLETE)}; {season_label(CURRENT_SEASON)} joins them when the season ends.</p>
-<table class="tt"><thead><tr><th scope="col">Team</th><th scope="col">His games</th><th scope="col">With him</th><th scope="col">Without him</th><th scope="col">Gap</th><th scope="col">On/off per 100</th><th scope="col">Started / bench</th><th scope="col">Close games</th></tr></thead><tbody>"""
+<table class="tt"><thead><tr>""" + "".join(heads) + """</tr></thead><tbody>"""
             + "".join(rows) + "</tbody></table></section>")
 
 
