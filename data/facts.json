@@ -1,188 +1,214 @@
 {
  "against": "2026-12-18|2026-12-17",
  "cutoff": "2026-12-17",
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:25|Team=The Sacramento Kings/k=79/n=25/rec=3–22/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
    "parts": [
     [
-     "The Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "At 5–20, "
+    ],
+    [
+     "the LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " are 3–22 through 25 games, a franchise low in 79 seasons."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#3",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:28|Team=The Milwaukee Bucks/n=28/rec=5–23/team=the Milwaukee Bucks/then=the 1976-77 Milwaukee Bucks/then_rec=4–24",
-   "parts": [
-    [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
-     1
+     " have their worst 25-game start since "
     ],
     [
-     " are 5–23 through 28 games. You have to go back to "
-    ],
-    [
-     "the 1976-77 Milwaukee Bucks",
-     "seasons/1976-77.html#t-MIL",
+     "the 2010-11 Los Angeles Clippers",
+     "seasons/2010-11.html#t-LAC",
      0
     ],
     [
-     " (4–24) to find a start this rough."
+     " (also 5–20)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-since-worst#3",
+   "tpl": "start-fr-since-worst#2",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
    "parts": [
     [
-     "Still no losses for the Minnesota Timberwolves with "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " playing, 14–0 this season."
+     " are off to a 23–5 start, the franchise's best through 28 games since "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 23–5)."
     ]
    ],
-   "pid": "1642262",
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#4",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "The Milwaukee Bucks are winless in "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     "' 16 games this season (0–16)."
+    ]
+   ],
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-perfect-with#6",
+   "tpl": "split-winless-with#5",
    "type": "split"
   },
   {
-   "href": "player/damian-lillard.html?vs=CHA#vs-CHA",
-   "key": "matchup:damian-lillard:CHA|Opp=The Charlotte Hornets/P=Damian Lillard/a=an/opp=the Charlotte Hornets/pct=84.6%/rec=22–4/tries=only 22 times in 26 tries/won=22 of 26",
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
    "parts": [
     [
-     "Good sign for "
+     "The Sacramento Kings are still looking for a win with "
     ],
     [
-     "Damian Lillard",
-     "player/damian-lillard.html",
+     "Alex Karaban",
+     "player/alex-karaban.html",
      1
     ],
     [
-     " tonight. His teams are "
+     " on the floor (0–10)."
+    ]
+   ],
+   "pid": "1642284",
+   "team": null,
+   "tpl": "split-winless-with#4",
+   "type": "split"
+  },
+  {
+   "href": "player/paul-george.html?vs=DET#vs-DET",
+   "key": "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=77.5%/rec=31–9/tries=only 31 times in 40 tries/won=31 of 40",
+   "parts": [
+    [
+     "Paul George",
+     "player/paul-george.html",
+     1
     ],
     [
-     "22–4",
-     "player/damian-lillard.html?vs=CHA#vs-CHA",
+     " takes on the Detroit Pistons tonight, a matchup his teams have won "
+    ],
+    [
+     "31 of 40",
+     "player/paul-george.html?vs=DET#vs-DET",
      0
     ],
     [
-     " against the Charlotte Hornets."
+     " times."
     ]
    ],
-   "pid": "203081",
+   "pid": "202331",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
-   "href": "player/onyeka-okongwu.html?vs=ORL#vs-ORL",
-   "key": "matchup:onyeka-okongwu:ORL|Opp=The Orlando Magic/P=Onyeka Okongwu/a=a/opp=the Orlando Magic/pct=75.0%/rec=15–5/tries=only 15 times in 20 tries/won=15 of 20",
+   "href": "player/john-collins.html?vs=BOS#vs-BOS",
+   "key": "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=24.0%/rec=6–19/tries=only 6 times in 25 tries/won=6 of 25",
    "parts": [
     [
-     "Tonight "
+     "History isn't on "
     ],
     [
-     "Onyeka Okongwu",
-     "player/onyeka-okongwu.html",
+     "John Collins",
+     "player/john-collins.html",
      1
     ],
     [
-     " sees the Orlando Magic again. His teams have won 75.0% of those games ("
+     "' side tonight against the Boston Celtics, with his teams at "
     ],
     [
-     "15–5",
-     "player/onyeka-okongwu.html?vs=ORL#vs-ORL",
+     "6–19",
+     "player/john-collins.html?vs=BOS#vs-BOS",
      0
     ],
     [
-     ")."
+     " in the regular season."
     ]
    ],
-   "pid": "1630168",
+   "pid": "1628381",
    "team": null,
-   "tpl": "tonight-good#5",
+   "tpl": "tonight-bad#5",
    "type": "matchup"
   },
   {
-   "href": "player/tre-mann.html#cap-seasons",
-   "key": "streak:drought:tre-mann|P=Tre Mann/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "href": "player/kawhi-leonard.html#cap-seasons",
+   "key": "streak:winning:kawhi-leonard|P=Kawhi Leonard/n=14 seasons/span=2011-12 to 2025-26/tag=the longest active streak",
    "parts": [
     [
-     "No playoffs for "
-    ],
-    [
-     "Tre Mann",
-     "player/tre-mann.html",
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
      1
     ],
     [
-     " in his last "
+     "'s teams have had a winning record in each of his last "
     ],
     [
-     "5 seasons",
-     "player/tre-mann.html#cap-seasons",
+     "14 seasons",
+     "player/kawhi-leonard.html#cap-seasons",
      0
     ],
     [
-     " (2021-22 to 2025-26), No. 7 among active players."
+     " (2011-12 to 2025-26), the longest active streak."
     ]
    ],
-   "pid": "1630544",
+   "pid": "202695",
    "team": null,
-   "tpl": "career-drought#4",
+   "tpl": "career-winning#0",
    "type": "streak"
   },
   {
-   "href": "seasons/2006-07.html#t-PHX",
-   "key": "onthisday:2007:PHX|AP=A/ap=a/final=61–21/pace=61/rec=18–6/season=2006-07/team=Phoenix Suns",
+   "href": "seasons/2009-10.html#t-CLE",
+   "key": "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers",
    "parts": [
     [
-     "The 2006-07 "
+     "On this date in 2009-10, the "
     ],
     [
-     "Phoenix Suns",
-     "seasons/2006-07.html#t-PHX",
+     "Cleveland Cavaliers",
+     "seasons/2009-10.html#t-CLE",
      1
     ],
     [
-     " were 18–6 on this date. They finished 61–21, a 61-win pace over 82 games."
+     " were 21–8. They finished 61–21, a 61-win pace over 82 games."
     ]
    ],
    "pid": null,
    "team": [
-    "PHX",
-    2007
+    "CLE",
+    2010
    ],
-   "tpl": "archive-pace#1",
+   "tpl": "archive-pace#0",
    "type": "onthisday"
   }
  ],
@@ -467,6 +493,16 @@
    "matchup:onyeka-okongwu:ORL|Opp=The Orlando Magic/P=Onyeka Okongwu/a=a/opp=the Orlando Magic/pct=75.0%/rec=15–5/tries=only 15 times in 20 tries/won=15 of 20",
    "streak:drought:tre-mann|P=Tre Mann/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "onthisday:2007:PHX|AP=A/ap=a/final=61–21/pace=61/rec=18–6/season=2006-07/team=Phoenix Suns"
+  ],
+  "2026-12-21": [
+   "start:worst:LAC:25|Team=The LA Clippers/n=25/rec=5–20/team=the LA Clippers/then=the 2010-11 Los Angeles Clippers/then_rec=also 5–20",
+   "start:best:SAS:28|Team=The San Antonio Spurs/n=28/rec=23–5/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 23–5",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "matchup:paul-george:DET|Opp=The Detroit Pistons/P=Paul George/a=a/opp=the Detroit Pistons/pct=77.5%/rec=31–9/tries=only 31 times in 40 tries/won=31 of 40",
+   "matchup:john-collins:BOS|Opp=The Boston Celtics/P=John Collins/a=a/opp=the Boston Celtics/pct=24.0%/rec=6–19/tries=only 6 times in 25 tries/won=6 of 25",
+   "streak:winning:kawhi-leonard|P=Kawhi Leonard/n=14 seasons/span=2011-12 to 2025-26/tag=the longest active streak",
+   "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers"
   ]
  }
 }
