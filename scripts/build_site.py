@@ -640,8 +640,10 @@ def season_rows(s, pid, up):
                 td("Gap", pp(gap), fval(gap), f"mono {cls_gap(gap)}"),
             ]) + "</tr>")
             if modern and rm:
+                oc = A.net100(rm["on"])
                 lineup.append("<tr>" + "".join([
                     td("Season", season_label(sy), sy, "mono"), td("Team", s.tlink(st["f"], sy), t["name"]),
+                    td("On court per 100", fnum(oc) if oc is not None else "N/A", fval(oc), f"mono {cls_gap(oc)}"),
                     td("On/off per 100", fnum(oo) if oo is not None else "N/A", fval(oo), f"mono {cls_gap(oo)}"),
                     td("Started", rec_cell(*rm["st"]), sum(rm["st"])),
                     td("Off the bench", rec_cell(*rm["bn"]), sum(rm["bn"])),
@@ -684,8 +686,10 @@ def season_rows_live(s, pid, up):
         ]) + "</tr>")
         if "on" in st:
             oo = A.onoff({"on": st["on"], "off": st["off"]})
+            oc = A.net100(st["on"])
             lineup.append('<tr class="live">' + "".join([
                 td("Season", lab, sy, "mono"), td("Team", s.tlink(st["f"], sy), t["name"]),
+                td("On court per 100", fnum(oc) if oc is not None else "N/A", fval(oc), f"mono {cls_gap(oc)}"),
                 td("On/off per 100", fnum(oo) if oo is not None else "N/A", fval(oo), f"mono {cls_gap(oo)}"),
                 td("Started", rec_cell(*st["st"]), sum(st["st"])),
                 td("Off the bench", rec_cell(*st["bn"]), sum(st["bn"])),
@@ -695,8 +699,8 @@ def season_rows_live(s, pid, up):
 
 SEASON_HEADS = [th("Season", sort="descending"), th("Team", "text"), th("Final NBA finish", first="ascending"),
                 th("Team W\u2013L"), th("Playoffs"), th("His games"), th("With him"), th("Without him"), th("Gap")]
-LINEUP_HEADS = [th("Season", sort="descending"), th("Team", "text"), th("On/off per 100"), th("Started"),
-                th("Off the bench"), th("Close games")]
+LINEUP_HEADS = [th("Season", sort="descending"), th("Team", "text"), th("On court per 100"),
+                th("On/off per 100"), th("Started"), th("Off the bench"), th("Close games")]
 
 
 # --- career cards -------------------------------------------------------------------------------
@@ -2324,7 +2328,7 @@ def player_page(s, pid):
 {sortable("cap-seasons", "", SEASON_HEADS, rows, "season")}</section>""")
         if lineup:
             parts.append(f"""<section><h2 id="cap-lineup">On/off, starts and close games</h2>
-<p class="note">From the lineup data, {season_label(RAMIRO_FIRST)} on{(", incl. " + season_label(CURRENT_SEASON) + " through " + e(nice_date(s.through))) if live_note else ""}. On/off is net points per 100 possessions with him on the floor minus off, a different unit from the win-rate gaps. Started and off the bench are team records in those games; close games are those within 5 points in the last 5 minutes with him on the floor.</p>
+<p class="note">From the lineup data, {season_label(RAMIRO_FIRST)} on{(", incl. " + season_label(CURRENT_SEASON) + " through " + e(nice_date(s.through))) if live_note else ""}. On court is the team’s net points per 100 possessions while he is on the floor. On/off is that number minus the team’s net per 100 with him off the floor, a different unit from the win-rate gaps. Started and off the bench are team records in those games; close games are those within 5 points in the last 5 minutes with him on the floor.</p>
 {sortable("cap-lineup", "", LINEUP_HEADS, lineup)}</section>""")
         parts.append(help_table(s, pid, up))
         parts.append(opponents_section(s, pid, up))
@@ -3362,7 +3366,8 @@ def how_page(s):
 <h2>Playoffs</h2>
 <p>Playoff with/without works the same way, shown separately, for each team he played at least one playoff game for. A team's playoff result always comes from the standings; series scores come from the playoff games. Play-in games are in neither the regular season nor the playoffs. In 1953-54 the first round was a round robin: the Fort Wayne Pistons and New York Knicks played playoff games but are listed as missing the playoffs, as in the standings.</p>
 <h2>On/off, starts and close games ({season_label(RAMIRO_FIRST)} on)</h2>
-<ul><li><strong>On/off per 100</strong>: the team's net points per 100 possessions with him on the floor minus with him off, in the games he played for that team. A different unit from the win-rate gaps.</li>
+<ul><li><strong>On court per 100</strong>: the team's net points per 100 possessions while he is on the floor, in the games he played for that team.</li>
+<li><strong>On/off per 100</strong>: that number minus the team's net points per 100 possessions with him off the floor, in the same games. A different unit from the win-rate gaps.</li>
 <li><strong>Started / bench</strong>: the team's record in games he was in the first five vs games he came off the bench.</li>
 <li><strong>Close games</strong>: games where the margin was 5 points or fewer at some point in the last 5 minutes of the 4th quarter or overtime, and he was on the floor for at least one of those possessions.</li></ul>
 <p>These come from Ramiro Bentes' public lineup and possession data, which starts in {season_label(RAMIRO_FIRST)}. Before that they show N/A.</p>
