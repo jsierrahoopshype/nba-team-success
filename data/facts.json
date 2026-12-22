@@ -1,215 +1,159 @@
 {
  "against": "2026-12-21|2026-12-20",
  "cutoff": "2026-12-20",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
    "parts": [
     [
-     "Through 28 games, "
-    ],
-    [
-     "the Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "Cody Williams",
+     "player/cody-williams.html",
      1
     ],
     [
-     " are 17–11. The last time they started this well was "
-    ],
-    [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
-     0
-    ],
-    [
-     " (21–7)."
+     " has played 14 games for the Minnesota Timberwolves this season, and they've won all of them (14–0)."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#5",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:30|Team=The San Antonio Spurs/n=30/rec=24–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 24–6",
-   "parts": [
-    [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
-     1
-    ],
-    [
-     " are off to a 24–6 start, the franchise's best through 30 games since "
-    ],
-    [
-     "the 2016-17 San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
-     0
-    ],
-    [
-     " (also 24–6)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=16/rec=0–16/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks are winless in "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     "' 16 games this season (0–16)."
-    ]
-   ],
-   "pid": "1630579",
+   "pid": "1642262",
    "team": null,
-   "tpl": "split-winless-with#5",
+   "tpl": "split-perfect-with#3",
    "type": "split"
   },
   {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "href": "player/jaylen-brown.html?vs=CHA#vs-CHA",
+   "key": "matchup:jaylen-brown:CHA|Opp=The Charlotte Hornets/P=Jaylen Brown/a=a/opp=the Charlotte Hornets/pct=75.0%/rec=18–6/tries=only 18 times in 24 tries/won=18 of 24",
    "parts": [
     [
-     "The Sacramento Kings are still looking for a win with "
-    ],
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
+     "Jaylen Brown",
+     "player/jaylen-brown.html",
      1
     ],
     [
-     " on the floor (0–10)."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#4",
-   "type": "split"
-  },
-  {
-   "href": "player/joel-embiid.html?vs=CHA#vs-CHA",
-   "key": "matchup:joel-embiid:CHA|Opp=The Charlotte Hornets/P=Joel Embiid/a=a/opp=the Charlotte Hornets/pct=95.5%/rec=21–1/tries=only 21 times in 22 tries/won=21 of 22",
-   "parts": [
-    [
-     "The Charlotte Hornets have been a good matchup for "
+     " has owned the Charlotte Hornets, going "
     ],
     [
-     "Joel Embiid",
-     "player/joel-embiid.html",
+     "18–6",
+     "player/jaylen-brown.html?vs=CHA#vs-CHA",
+     0
+    ],
+    [
+     " in his career. They meet again tonight."
+    ]
+   ],
+   "pid": "1627759",
+   "team": null,
+   "tpl": "tonight-good#2",
+   "type": "matchup"
+  },
+  {
+   "href": "player/trey-lyles.html?vs=PHX#vs-PHX",
+   "key": "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=74.2%/rec=23–8/tries=only 23 times in 31 tries/won=23 of 31",
+   "parts": [
+    [
+     "The Phoenix Suns have been a good matchup for "
+    ],
+    [
+     "Trey Lyles",
+     "player/trey-lyles.html",
      1
     ],
     [
      ". His teams are "
     ],
     [
-     "21–1",
-     "player/joel-embiid.html?vs=CHA#vs-CHA",
+     "23–8",
+     "player/trey-lyles.html?vs=PHX#vs-PHX",
      0
     ],
     [
      " against them, and they play tonight."
     ]
    ],
-   "pid": "203954",
+   "pid": "1626168",
    "team": null,
    "tpl": "tonight-good#7",
    "type": "matchup"
   },
   {
-   "href": "player/lebron-james.html?vs=CHA#vs-CHA",
-   "key": "matchup:lebron-james:CHA|Opp=The Charlotte Hornets/P=LeBron James/a=an/opp=the Charlotte Hornets/pct=84.7%/rec=50–9/tries=only 50 times in 59 tries/won=50 of 59",
+   "href": "player/collin-sexton.html#cap-seasons",
+   "key": "streak:drought:collin-sexton|P=Collin Sexton/n=8 seasons/span=2018-19 to 2025-26/tag=No. 2 among active players",
    "parts": [
     [
-     "LeBron James",
-     "player/lebron-james.html",
+     "Collin Sexton",
+     "player/collin-sexton.html",
      1
     ],
     [
-     " faces the Charlotte Hornets tonight. His teams are "
+     " has not been on a playoff team in his last "
     ],
     [
-     "50–9",
-     "player/lebron-james.html?vs=CHA#vs-CHA",
+     "8 seasons",
+     "player/collin-sexton.html#cap-seasons",
      0
     ],
     [
-     " against them, an 84.7% win rate."
+     " (2018-19 to 2025-26), No. 2 among active players."
     ]
    ],
-   "pid": "2544",
+   "pid": "1629012",
    "team": null,
-   "tpl": "tonight-good#0",
-   "type": "matchup"
-  },
-  {
-   "href": "player/kawhi-leonard.html#cap-seasons",
-   "key": "streak:winning:kawhi-leonard|P=Kawhi Leonard/n=14 seasons/span=2011-12 to 2025-26/tag=the longest active streak",
-   "parts": [
-    [
-     "Kawhi Leonard",
-     "player/kawhi-leonard.html",
-     1
-    ],
-    [
-     "'s teams have had a winning record in each of his last "
-    ],
-    [
-     "14 seasons",
-     "player/kawhi-leonard.html#cap-seasons",
-     0
-    ],
-    [
-     " (2011-12 to 2025-26), the longest active streak."
-    ]
-   ],
-   "pid": "202695",
-   "team": null,
-   "tpl": "career-winning#0",
+   "tpl": "career-drought#0",
    "type": "streak"
   },
   {
-   "href": "seasons/2009-10.html#t-CLE",
-   "key": "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers",
+   "href": "seasons/2013-14.html#t-SAS",
+   "key": "onthisday:2014:SAS|AP=A/ap=a/final=62–20/pace=62/rec=21–6/season=2013-14/team=San Antonio Spurs",
    "parts": [
     [
-     "On this date in 2009-10, the "
+     "A title team on this date in 2013-14, the "
     ],
     [
-     "Cleveland Cavaliers",
-     "seasons/2009-10.html#t-CLE",
+     "San Antonio Spurs",
+     "seasons/2013-14.html#t-SAS",
      1
     ],
     [
-     " were 21–8. They finished 61–21, a 61-win pace over 82 games."
+     " were 21–6 and finished 62–20."
     ]
    ],
    "pid": null,
    "team": [
-    "CLE",
-    2010
+    "SAS",
+    2014
    ],
-   "tpl": "archive-pace#0",
+   "tpl": "archive-title#7",
    "type": "onthisday"
+  },
+  {
+   "href": "player/jrue-holiday.html?vs=BKN#vs-BKN",
+   "key": "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=72.7%/rec=32–12/tries=only 32 times in 44 tries/won=32 of 44",
+   "parts": [
+    [
+     "Good sign for "
+    ],
+    [
+     "Jrue Holiday",
+     "player/jrue-holiday.html",
+     1
+    ],
+    [
+     " tonight. His teams are "
+    ],
+    [
+     "32–12",
+     "player/jrue-holiday.html?vs=BKN#vs-BKN",
+     0
+    ],
+    [
+     " against the Brooklyn Nets."
+    ]
+   ],
+   "pid": "201950",
+   "team": null,
+   "tpl": "tonight-good#3",
+   "type": "matchup"
   }
  ],
  "history": {
@@ -503,6 +447,14 @@
    "matchup:lebron-james:CHA|Opp=The Charlotte Hornets/P=LeBron James/a=an/opp=the Charlotte Hornets/pct=84.7%/rec=50–9/tries=only 50 times in 59 tries/won=50 of 59",
    "streak:winning:kawhi-leonard|P=Kawhi Leonard/n=14 seasons/span=2011-12 to 2025-26/tag=the longest active streak",
    "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers"
+  ],
+  "2026-12-22": [
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "matchup:jaylen-brown:CHA|Opp=The Charlotte Hornets/P=Jaylen Brown/a=a/opp=the Charlotte Hornets/pct=75.0%/rec=18–6/tries=only 18 times in 24 tries/won=18 of 24",
+   "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=74.2%/rec=23–8/tries=only 23 times in 31 tries/won=23 of 31",
+   "streak:drought:collin-sexton|P=Collin Sexton/n=8 seasons/span=2018-19 to 2025-26/tag=No. 2 among active players",
+   "onthisday:2014:SAS|AP=A/ap=a/final=62–20/pace=62/rec=21–6/season=2013-14/team=San Antonio Spurs",
+   "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=72.7%/rec=32–12/tries=only 32 times in 44 tries/won=32 of 44"
   ]
  }
 }
