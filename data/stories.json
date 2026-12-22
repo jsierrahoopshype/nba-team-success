@@ -2,6 +2,388 @@
  "stories": [
   {
    "body": [
+    "Add Harrison Barnes to the 600-win club. He ranks No. 122 all-time.",
+    "Another milestone for Luke Kennard, who now has 300 career wins, which ranks No. 861 all-time.",
+    "Donovan Mitchell climbed to No. 51 in career win % (64.3%) among players with 500+ games, ahead of Kevin Johnson (3-time All-Star).",
+    "Last night moved James Harden past Stephen Curry (12-time All-Star) and Devean George in career win %. He's at 64.0%, No. 57 among players with 500+ games.",
+    "Jamal Murray now has a better career win rate than Will Perdue at 62.0%, which is No. 98 among players with 500+ games.",
+    "Nikola Jokic moved past Dwight Howard (Hall of Famer) into No. 118 in career wins minus losses (+183).",
+    "The Sacramento Kings are 4–24, the worst start through 28 games in their 79 seasons.",
+    "At 5–26, the Milwaukee Bucks are off to the worst 31-game start in franchise history (59 seasons).",
+    "The LA Clippers are 5–23 through 28 games. You have to go back to 1998-99 (3–25) to find a start this rough.",
+    "The Minnesota Timberwolves look like a different team with Cody Williams, 14–0 with him and 6–10 without (14 played, 16 missed)."
+   ],
+   "cutoff": "2026-12-21",
+   "date": "2026-12-22",
+   "games": 10,
+   "games_date": "2026-12-21",
+   "headline": "Last night in Team Success · Dec. 21 games",
+   "img": "stories/img/2026-12-22.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+     "key": "wins-mark:harrison-barnes:600",
+     "parts": [
+      [
+       "Add "
+      ],
+      [
+       "Harrison Barnes",
+       "player/harrison-barnes.html",
+       1
+      ],
+      [
+       " to the "
+      ],
+      [
+       "600",
+       "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+       0
+      ],
+      [
+       "-win club. He ranks "
+      ],
+      [
+       "No. 122",
+       "lists/career-wins.html?hl=harrison-barnes#p-harrison-barnes",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "203084",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#5",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?hl=luke-kennard#p-luke-kennard",
+     "key": "wins-mark:luke-kennard:300",
+     "parts": [
+      [
+       "Another milestone for "
+      ],
+      [
+       "Luke Kennard",
+       "player/luke-kennard.html",
+       1
+      ],
+      [
+       ", who now has "
+      ],
+      [
+       "300",
+       "lists/career-wins.html?hl=luke-kennard#p-luke-kennard",
+       0
+      ],
+      [
+       " career wins, which ranks "
+      ],
+      [
+       "No. 861",
+       "lists/career-wins.html?hl=luke-kennard#p-luke-kennard",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "1628379",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#7",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+     "key": "pct-pass:donovan-mitchell:kevin-johnson",
+     "parts": [
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 51",
+       "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+       0
+      ],
+      [
+       " in career win % (64.3%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Kevin Johnson",
+       "player/kevin-johnson.html",
+       0
+      ],
+      [
+       " (3-time All-Star)."
+      ]
+     ],
+     "passed": [
+      "kevin-johnson"
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=james-harden#p-james-harden",
+     "key": "pct-pass:james-harden:stephen-curry",
+     "parts": [
+      [
+       "Last night moved "
+      ],
+      [
+       "James Harden",
+       "player/james-harden.html",
+       1
+      ],
+      [
+       " past "
+      ],
+      [
+       "Stephen Curry",
+       "player/stephen-curry.html",
+       0
+      ],
+      [
+       " (12-time All-Star) and "
+      ],
+      [
+       "Devean George",
+       "player/devean-george.html",
+       0
+      ],
+      [
+       " in career win %. He's at 64.0%, "
+      ],
+      [
+       "No. 57",
+       "lists/career-wins.html?sort=pct&cg=500&hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "devean-george",
+      "stephen-curry"
+     ],
+     "pid": "201935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#6",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+     "key": "pct-pass:jamal-murray:will-perdue",
+     "parts": [
+      [
+       "Jamal Murray",
+       "player/jamal-murray.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Will Perdue",
+       "player/will-perdue.html",
+       0
+      ],
+      [
+       " at 62.0%, which is "
+      ],
+      [
+       "No. 98",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "will-perdue"
+     ],
+     "pid": "1627750",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+     "key": "wl-pass:nikola-jokic:dwight-howard",
+     "parts": [
+      [
+       "Nikola Jokic",
+       "player/nikola-jokic.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Dwight Howard",
+       "player/dwight-howard.html",
+       0
+      ],
+      [
+       " (Hall of Famer) into "
+      ],
+      [
+       "No. 118",
+       "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+       0
+      ],
+      [
+       " in career wins minus losses (+183)."
+      ]
+     ],
+     "passed": [
+      "dwight-howard"
+     ],
+     "pid": "203999",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#1",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:28",
+     "parts": [
+      [
+       "The Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are 4–24, the worst start through 28 games in their 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:31",
+     "parts": [
+      [
+       "At 5–26, "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are off to the worst 31-game start in franchise history (59 seasons)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:28",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are 5–23 through 28 games. You have to go back to "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–25) to find a start this rough."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves look like a different team with "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       ", 14–0 with him and "
+      ],
+      [
+       "6–10",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without (14 played, 16 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "harrison-barnes",
+    "luke-kennard",
+    "donovan-mitchell",
+    "james-harden",
+    "jamal-murray",
+    "nikola-jokic",
+    "cody-williams"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Add Klay Thompson to the 600-win club. He ranks No. 121 all-time.",
     "James Harden's teams are now +348 with him playing, which moves him past Dennis Johnson (Hall of Famer) to No. 26 all-time.",
     "Stephen Curry climbed past Paul Silas on the wins-minus-losses list. He's No. 40 at +303.",

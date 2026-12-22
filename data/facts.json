@@ -1,79 +1,111 @@
 {
- "against": "2026-12-21|2026-12-20",
- "cutoff": "2026-12-20",
+ "against": "2026-12-22|2026-12-21",
+ "cutoff": "2026-12-21",
  "date": "2026-12-22",
  "facts": [
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:31|Team=The San Antonio Spurs/n=31/rec=25–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 25–6",
    "parts": [
     [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " has played 14 games for the Minnesota Timberwolves this season, and they've won all of them (14–0)."
+     " are 25–6 through 31 games. You have to go back to "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 25–6) to find a start this good."
     ]
    ],
-   "pid": "1642262",
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#3",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "It's 0–17 for the Milwaukee Bucks in the games "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " has played this season."
+    ]
+   ],
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-perfect-with#3",
+   "tpl": "split-winless-with#7",
    "type": "split"
   },
   {
-   "href": "player/jaylen-brown.html?vs=CHA#vs-CHA",
-   "key": "matchup:jaylen-brown:CHA|Opp=The Charlotte Hornets/P=Jaylen Brown/a=a/opp=the Charlotte Hornets/pct=75.0%/rec=18–6/tries=only 18 times in 24 tries/won=18 of 24",
+   "href": "player/kawhi-leonard.html?vs=WAS#vs-WAS",
+   "key": "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
    "parts": [
     [
-     "Jaylen Brown",
-     "player/jaylen-brown.html",
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
      1
     ],
     [
-     " has owned the Charlotte Hornets, going "
+     " takes on the Washington Wizards tonight, a matchup his teams have won "
     ],
     [
-     "18–6",
-     "player/jaylen-brown.html?vs=CHA#vs-CHA",
+     "18 of 20",
+     "player/kawhi-leonard.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " in his career. They meet again tonight."
+     " times."
     ]
    ],
-   "pid": "1627759",
+   "pid": "202695",
    "team": null,
-   "tpl": "tonight-good#2",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
-   "href": "player/trey-lyles.html?vs=PHX#vs-PHX",
-   "key": "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=74.2%/rec=23–8/tries=only 23 times in 31 tries/won=23 of 31",
+   "href": "player/jakob-poeltl.html?vs=WAS#vs-WAS",
+   "key": "matchup:jakob-poeltl:WAS|Opp=The Washington Wizards/P=Jakob Poeltl/a=a/opp=the Washington Wizards/pct=70.4%/rec=19–8/tries=only 19 times in 27 tries/won=19 of 27",
    "parts": [
     [
-     "The Phoenix Suns have been a good matchup for "
+     "Tonight "
     ],
     [
-     "Trey Lyles",
-     "player/trey-lyles.html",
+     "Jakob Poeltl",
+     "player/jakob-poeltl.html",
      1
     ],
     [
-     ". His teams are "
+     " sees the Washington Wizards again. His teams have won 70.4% of those games ("
     ],
     [
-     "23–8",
-     "player/trey-lyles.html?vs=PHX#vs-PHX",
+     "19–8",
+     "player/jakob-poeltl.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against them, and they play tonight."
+     ")."
     ]
    ],
-   "pid": "1626168",
+   "pid": "1627751",
    "team": null,
-   "tpl": "tonight-good#7",
+   "tpl": "tonight-good#5",
    "type": "matchup"
   },
   {
@@ -125,35 +157,6 @@
    ],
    "tpl": "archive-title#7",
    "type": "onthisday"
-  },
-  {
-   "href": "player/jrue-holiday.html?vs=BKN#vs-BKN",
-   "key": "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=72.7%/rec=32–12/tries=only 32 times in 44 tries/won=32 of 44",
-   "parts": [
-    [
-     "Good sign for "
-    ],
-    [
-     "Jrue Holiday",
-     "player/jrue-holiday.html",
-     1
-    ],
-    [
-     " tonight. His teams are "
-    ],
-    [
-     "32–12",
-     "player/jrue-holiday.html?vs=BKN#vs-BKN",
-     0
-    ],
-    [
-     " against the Brooklyn Nets."
-    ]
-   ],
-   "pid": "201950",
-   "team": null,
-   "tpl": "tonight-good#3",
-   "type": "matchup"
   }
  ],
  "history": {
@@ -449,12 +452,12 @@
    "onthisday:2010:CLE|AP=A/ap=a/final=61–21/pace=61/rec=21–8/season=2009-10/team=Cleveland Cavaliers"
   ],
   "2026-12-22": [
-   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
-   "matchup:jaylen-brown:CHA|Opp=The Charlotte Hornets/P=Jaylen Brown/a=a/opp=the Charlotte Hornets/pct=75.0%/rec=18–6/tries=only 18 times in 24 tries/won=18 of 24",
-   "matchup:trey-lyles:PHX|Opp=The Phoenix Suns/P=Trey Lyles/a=a/opp=the Phoenix Suns/pct=74.2%/rec=23–8/tries=only 23 times in 31 tries/won=23 of 31",
+   "start:best:SAS:31|Team=The San Antonio Spurs/n=31/rec=25–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 25–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
+   "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
+   "matchup:jakob-poeltl:WAS|Opp=The Washington Wizards/P=Jakob Poeltl/a=a/opp=the Washington Wizards/pct=70.4%/rec=19–8/tries=only 19 times in 27 tries/won=19 of 27",
    "streak:drought:collin-sexton|P=Collin Sexton/n=8 seasons/span=2018-19 to 2025-26/tag=No. 2 among active players",
-   "onthisday:2014:SAS|AP=A/ap=a/final=62–20/pace=62/rec=21–6/season=2013-14/team=San Antonio Spurs",
-   "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=72.7%/rec=32–12/tries=only 32 times in 44 tries/won=32 of 44"
+   "onthisday:2014:SAS|AP=A/ap=a/final=62–20/pace=62/rec=21–6/season=2013-14/team=San Antonio Spurs"
   ]
  }
 }
