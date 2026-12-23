@@ -87,8 +87,9 @@ jobs:
         run: |
           f="$RUNNER_TEMP/stale.json"
           title=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["title"])' "$f")
+          # the mention is what makes GitHub email him: nobody watches this repo
           # the POST payload is built as JSON by Python, never by pasting text into a shell command
-          python -c 'import json,sys;d=json.load(open(sys.argv[1]));json.dump({"title":d["title"],"body":d["body"],"labels":["stale-data"]},open(sys.argv[2],"w"))' "$f" "$RUNNER_TEMP/issue.json"
+          python -c 'import json,os,sys;d=json.load(open(sys.argv[1]));json.dump({"title":d["title"],"body":"@"+os.environ["GITHUB_REPOSITORY_OWNER"]+" "+d["body"],"labels":["stale-data"]},open(sys.argv[2],"w"))' "$f" "$RUNNER_TEMP/issue.json"
 
           if [ "$DRY" = "yes" ]; then
             open=""
