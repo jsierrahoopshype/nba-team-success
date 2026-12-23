@@ -2,6 +2,144 @@
  "stories": [
   {
    "body": [
+    "When Tre Mann sits, the Washington Wizards are 9–7. When he plays, 2–12 (14 played, 16 missed).",
+    "The Washington Wizards have been a good matchup for Donovan Mitchell. His teams are 21–3 against them, and they play tonight.",
+    "Evan Mobley takes on the Washington Wizards tonight, a matchup his teams have won 13 of 15 times.",
+    "The 2016-17 San Antonio Spurs were 24–6 on this date. They finished 61–21, a 61-win pace over 82 games."
+   ],
+   "cutoff": "2026-12-22",
+   "date": "2026-12-23",
+   "games": 3,
+   "games_date": "2026-12-22",
+   "headline": "Last night in Team Success · Dec. 22 games",
+   "img": "stories/img/2026-12-23.png",
+   "items": [
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+     "key": "ww:tre-mann",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Tre Mann",
+       "player/tre-mann.html",
+       1
+      ],
+      [
+       " sits, the Washington Wizards are "
+      ],
+      [
+       "9–7",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+       0
+      ],
+      [
+       ". When he plays, 2–12 (14 played, 16 missed)."
+      ]
+     ],
+     "pid": "1630544",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#6",
+     "type": "ww"
+    },
+    {
+     "href": "player/donovan-mitchell.html?vs=WAS#vs-WAS",
+     "key": "tonight:donovan-mitchell:WAS",
+     "parts": [
+      [
+       "The Washington Wizards have been a good matchup for "
+      ],
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       ". His teams are "
+      ],
+      [
+       "21–3",
+       "player/donovan-mitchell.html?vs=WAS#vs-WAS",
+       0
+      ],
+      [
+       " against them, and they play tonight."
+      ]
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#7",
+     "type": "tonight"
+    },
+    {
+     "href": "player/evan-mobley.html?vs=WAS#vs-WAS",
+     "key": "tonight:evan-mobley:WAS",
+     "parts": [
+      [
+       "Evan Mobley",
+       "player/evan-mobley.html",
+       1
+      ],
+      [
+       " takes on the Washington Wizards tonight, a matchup his teams have won "
+      ],
+      [
+       "13 of 15",
+       "player/evan-mobley.html?vs=WAS#vs-WAS",
+       0
+      ],
+      [
+       " times."
+      ]
+     ],
+     "pid": "1630596",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#4",
+     "type": "tonight"
+    },
+    {
+     "archive": 1,
+     "href": "seasons/2016-17.html#t-SAS",
+     "key": "archive:2017:SAS",
+     "parts": [
+      [
+       "The 2016-17 "
+      ],
+      [
+       "San Antonio Spurs",
+       "seasons/2016-17.html#t-SAS",
+       1
+      ],
+      [
+       " were 24–6 on this date. They finished 61–21, a 61-win pace over 82 games."
+      ]
+     ],
+     "pid": null,
+     "scope": "2016-17",
+     "team": [
+      "SAS",
+      2017
+     ],
+     "tpl": "archive-pace#1",
+     "type": "archive"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "tre-mann",
+    "donovan-mitchell",
+    "evan-mobley"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Add Harrison Barnes to the 600-win club. He ranks No. 122 all-time.",
     "Another milestone for Luke Kennard, who now has 300 career wins, which ranks No. 861 all-time.",
     "Donovan Mitchell climbed to No. 51 in career win % (64.3%) among players with 500+ games, ahead of Kevin Johnson (3-time All-Star).",

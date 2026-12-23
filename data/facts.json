@@ -1,36 +1,73 @@
 {
- "against": "2026-12-22|2026-12-21",
- "cutoff": "2026-12-21",
+ "against": "2026-12-23|2026-12-22",
+ "cutoff": "2026-12-22",
  "date": "2026-12-23",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:28|Team=The Sacramento Kings/k=79/n=28/rec=4–24/team=the Sacramento Kings",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "The Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " keep rolling at 17–11, their best mark after 28 games since "
-    ],
-    [
-     "the 2014-15 Atlanta Hawks",
-     "seasons/2014-15.html#t-ATL",
-     0
-    ],
-    [
-     " (21–7)."
+     " are 4–24 through 28 games, a franchise low in 79 seasons."
     ]
    ],
    "pid": null,
    "team": [
-    "ATL",
+    "SAC",
     2027
    ],
-   "tpl": "start-fr-since-best#7",
+   "tpl": "start-fr-ever-worst#3",
    "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:31|Team=The Milwaukee Bucks/k=59/n=31/rec=5–26/team=the Milwaukee Bucks",
+   "parts": [
+    [
+     "This is the worst start "
+    ],
+    [
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
+     1
+    ],
+    [
+     " have ever had. They're 5–26 through 31 games, the low point in 59 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#4",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "It's 14–0 for the Minnesota Timberwolves in the games "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " has played this season, still perfect."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#7",
+   "type": "split"
   },
   {
    "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
@@ -49,6 +86,61 @@
    "team": null,
    "tpl": "split-winless-with#3",
    "type": "split"
+  },
+  {
+   "href": "player/james-harden.html?vs=WAS#vs-WAS",
+   "key": "matchup:james-harden:WAS|Opp=The Washington Wizards/P=James Harden/a=a/opp=the Washington Wizards/pct=77.1%/rec=27–8/tries=only 27 times in 35 tries/won=27 of 35",
+   "parts": [
+    [
+     "James Harden",
+     "player/james-harden.html",
+     1
+    ],
+    [
+     " takes on the Washington Wizards tonight, a matchup his teams have won "
+    ],
+    [
+     "27 of 35",
+     "player/james-harden.html?vs=WAS#vs-WAS",
+     0
+    ],
+    [
+     " times."
+    ]
+   ],
+   "pid": "201935",
+   "team": null,
+   "tpl": "tonight-good#4",
+   "type": "matchup"
+  },
+  {
+   "href": "player/kevin-durant.html?vs=PHI#vs-PHI",
+   "key": "matchup:kevin-durant:PHI|Opp=The Philadelphia 76ers/P=Kevin Durant/a=a/opp=the Philadelphia 76ers/pct=76.7%/rec=23–7/tries=only 23 times in 30 tries/won=23 of 30",
+   "parts": [
+    [
+     "Good sign for "
+    ],
+    [
+     "Kevin Durant",
+     "player/kevin-durant.html",
+     1
+    ],
+    [
+     " tonight. His teams are "
+    ],
+    [
+     "23–7",
+     "player/kevin-durant.html?vs=PHI#vs-PHI",
+     0
+    ],
+    [
+     " against the Philadelphia 76ers."
+    ]
+   ],
+   "pid": "201142",
+   "team": null,
+   "tpl": "tonight-good#3",
+   "type": "matchup"
   },
   {
    "href": "player/miles-bridges.html#cap-seasons",
@@ -78,64 +170,6 @@
    "team": null,
    "tpl": "career-drought#2",
    "type": "streak"
-  },
-  {
-   "href": "seasons/2016-17.html#t-SAS",
-   "key": "onthisday:2017:SAS|AP=A/ap=a/final=61–21/pace=61/rec=24–6/season=2016-17/team=San Antonio Spurs",
-   "parts": [
-    [
-     "The 2016-17 "
-    ],
-    [
-     "San Antonio Spurs",
-     "seasons/2016-17.html#t-SAS",
-     1
-    ],
-    [
-     " were 24–6 on this date. They finished 61–21, a 61-win pace over 82 games."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2017
-   ],
-   "tpl": "archive-pace#1",
-   "type": "onthisday"
-  },
-  {
-   "href": "lists/career-wins.html?hl=giannis-antetokounmpo#p-giannis-antetokounmpo",
-   "key": "pass:career-wins:giannis-antetokounmpo:udonis-haslem|P=Giannis Antetokounmpo/names=Udonis Haslem/rank=No. 198/val=528",
-   "parts": [
-    [
-     "Giannis Antetokounmpo",
-     "player/giannis-antetokounmpo.html",
-     1
-    ],
-    [
-     " passed "
-    ],
-    [
-     "Udonis Haslem",
-     "player/udonis-haslem.html",
-     0
-    ],
-    [
-     " and is now "
-    ],
-    [
-     "No. 198",
-     "lists/career-wins.html?hl=giannis-antetokounmpo#p-giannis-antetokounmpo",
-     0
-    ],
-    [
-     " in career wins (528)."
-    ]
-   ],
-   "pid": "203507",
-   "team": null,
-   "tpl": "wins-pass#0",
-   "type": "pass"
   },
   {
    "href": "seasons/2024-25.html#t-CLE",
@@ -463,11 +497,13 @@
    "onthisday:2014:SAS|AP=A/ap=a/final=62–20/pace=62/rec=21–6/season=2013-14/team=San Antonio Spurs"
   ],
   "2026-12-23": [
-   "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "start:worst:SAC:28|Team=The Sacramento Kings/k=79/n=28/rec=4–24/team=the Sacramento Kings",
+   "start:worst:MIL:31|Team=The Milwaukee Bucks/k=59/n=31/rec=5–26/team=the Milwaukee Bucks",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
    "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "matchup:james-harden:WAS|Opp=The Washington Wizards/P=James Harden/a=a/opp=the Washington Wizards/pct=77.1%/rec=27–8/tries=only 27 times in 35 tries/won=27 of 35",
+   "matchup:kevin-durant:PHI|Opp=The Philadelphia 76ers/P=Kevin Durant/a=a/opp=the Philadelphia 76ers/pct=76.7%/rec=23–7/tries=only 23 times in 30 tries/won=23 of 30",
    "streak:drought:miles-bridges|P=Miles Bridges/n=7 seasons/span=2018-19 to 2025-26/tag=No. 3 among active players",
-   "onthisday:2017:SAS|AP=A/ap=a/final=61–21/pace=61/rec=24–6/season=2016-17/team=San Antonio Spurs",
-   "pass:career-wins:giannis-antetokounmpo:udonis-haslem|P=Giannis Antetokounmpo/names=Udonis Haslem/rank=No. 198/val=528",
    "onthisday:2025:CLE|AP=A/ap=a/final=64–18/pace=64/rec=26–4/season=2024-25/team=Cleveland Cavaliers"
   ]
  }
