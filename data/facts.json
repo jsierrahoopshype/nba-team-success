@@ -1,199 +1,239 @@
 {
  "against": "2026-12-23|2026-12-22",
  "cutoff": "2026-12-22",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:28|Team=The Sacramento Kings/k=79/n=28/rec=4–24/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:28|Team=The LA Clippers/n=28/rec=5–23/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–25",
    "parts": [
     [
-     "The Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " are 4–24 through 28 games, a franchise low in 79 seasons."
+     " haven't started this badly since "
+    ],
+    [
+     "the 1998-99 Los Angeles Clippers",
+     "seasons/1998-99.html#t-LAC",
+     0
+    ],
+    [
+     ", when they were 3–25 through 28 games. This year they're 5–23."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-ever-worst#3",
+   "tpl": "start-fr-since-worst#1",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:31|Team=The Milwaukee Bucks/k=59/n=31/rec=5–26/team=the Milwaukee Bucks",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
    "parts": [
     [
-     "This is the worst start "
+     "It's been a while since "
     ],
     [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "the Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " have ever had. They're 5–26 through 31 games, the low point in 59 seasons."
+     " looked this good. They're 17–11 through 28 games, their best start since "
+    ],
+    [
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
+     0
+    ],
+    [
+     " (21–7)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "ATL",
     2027
    ],
-   "tpl": "start-fr-ever-worst#4",
+   "tpl": "start-fr-since-best#6",
    "type": "start"
   },
   {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "It's 14–0 for the Minnesota Timberwolves in the games "
+     "No wins yet for the Milwaukee Bucks with "
     ],
     [
-     "Cody Williams",
-     "player/cody-williams.html",
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " has played this season, still perfect."
+     " playing. They're 0–17 with him."
     ]
    ],
-   "pid": "1642262",
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-perfect-with#7",
+   "tpl": "split-winless-with#2",
    "type": "split"
   },
   {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "href": "player/kris-dunn.html?vs=LAL#vs-LAL",
+   "key": "matchup:kris-dunn:LAL|Opp=The Los Angeles Lakers/P=Kris Dunn/a=a/opp=the Los Angeles Lakers/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
    "parts": [
     [
-     "Alex Karaban",
-     "player/alex-karaban.html",
+     "Kris Dunn",
+     "player/kris-dunn.html",
      1
     ],
     [
-     " has played 10 games for the Sacramento Kings this season, and they've lost all of them (0–10)."
+     "'s teams have struggled against the Los Angeles Lakers, going "
+    ],
+    [
+     "6–18",
+     "player/kris-dunn.html?vs=LAL#vs-LAL",
+     0
+    ],
+    [
+     ". They play tonight."
     ]
    ],
-   "pid": "1642284",
+   "pid": "1627739",
    "team": null,
-   "tpl": "split-winless-with#3",
-   "type": "split"
+   "tpl": "tonight-bad#7",
+   "type": "matchup"
   },
   {
-   "href": "player/james-harden.html?vs=WAS#vs-WAS",
-   "key": "matchup:james-harden:WAS|Opp=The Washington Wizards/P=James Harden/a=a/opp=the Washington Wizards/pct=77.1%/rec=27–8/tries=only 27 times in 35 tries/won=27 of 35",
+   "href": "player/kawhi-leonard.html?vs=MEM#vs-MEM",
+   "key": "matchup:kawhi-leonard:MEM|Opp=The Memphis Grizzlies/P=Kawhi Leonard/a=a/opp=the Memphis Grizzlies/pct=72.7%/rec=24–9/tries=only 24 times in 33 tries/won=24 of 33",
    "parts": [
+    [
+     "The Memphis Grizzlies have been a good matchup for "
+    ],
+    [
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
+     1
+    ],
+    [
+     ". His teams are "
+    ],
+    [
+     "24–9",
+     "player/kawhi-leonard.html?vs=MEM#vs-MEM",
+     0
+    ],
+    [
+     " against them, and they play tonight."
+    ]
+   ],
+   "pid": "202695",
+   "team": null,
+   "tpl": "tonight-good#7",
+   "type": "matchup"
+  },
+  {
+   "href": "player/james-harden.html#cap-seasons",
+   "key": "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "parts": [
+    [
+     "Going back "
+    ],
+    [
+     "10 seasons",
+     "player/james-harden.html#cap-seasons",
+     0
+    ],
+    [
+     " (2016-17 to 2025-26), "
+    ],
     [
      "James Harden",
      "player/james-harden.html",
      1
     ],
     [
-     " takes on the Washington Wizards tonight, a matchup his teams have won "
-    ],
-    [
-     "27 of 35",
-     "player/james-harden.html?vs=WAS#vs-WAS",
-     0
-    ],
-    [
-     " times."
+     "'s teams have finished above .500 every time. That's No. 2 among active players."
     ]
    ],
    "pid": "201935",
    "team": null,
-   "tpl": "tonight-good#4",
-   "type": "matchup"
-  },
-  {
-   "href": "player/kevin-durant.html?vs=PHI#vs-PHI",
-   "key": "matchup:kevin-durant:PHI|Opp=The Philadelphia 76ers/P=Kevin Durant/a=a/opp=the Philadelphia 76ers/pct=76.7%/rec=23–7/tries=only 23 times in 30 tries/won=23 of 30",
-   "parts": [
-    [
-     "Good sign for "
-    ],
-    [
-     "Kevin Durant",
-     "player/kevin-durant.html",
-     1
-    ],
-    [
-     " tonight. His teams are "
-    ],
-    [
-     "23–7",
-     "player/kevin-durant.html?vs=PHI#vs-PHI",
-     0
-    ],
-    [
-     " against the Philadelphia 76ers."
-    ]
-   ],
-   "pid": "201142",
-   "team": null,
-   "tpl": "tonight-good#3",
-   "type": "matchup"
-  },
-  {
-   "href": "player/miles-bridges.html#cap-seasons",
-   "key": "streak:drought:miles-bridges|P=Miles Bridges/n=7 seasons/span=2018-19 to 2025-26/tag=No. 3 among active players",
-   "parts": [
-    [
-     "It's been "
-    ],
-    [
-     "7 seasons",
-     "player/miles-bridges.html#cap-seasons",
-     0
-    ],
-    [
-     " since "
-    ],
-    [
-     "Miles Bridges",
-     "player/miles-bridges.html",
-     1
-    ],
-    [
-     " played for a playoff team (2018-19 to 2025-26). That's No. 3 among active players."
-    ]
-   ],
-   "pid": "1628970",
-   "team": null,
-   "tpl": "career-drought#2",
+   "tpl": "career-winning#6",
    "type": "streak"
   },
   {
-   "href": "seasons/2024-25.html#t-CLE",
-   "key": "onthisday:2025:CLE|AP=A/ap=a/final=64–18/pace=64/rec=26–4/season=2024-25/team=Cleveland Cavaliers",
+   "href": "player/lamelo-ball.html#cap-seasons",
+   "key": "streak:drought:lamelo-ball|P=LaMelo Ball/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
    "parts": [
     [
-     "This date in 2024-25 found the "
+     "No playoffs for "
     ],
     [
-     "Cleveland Cavaliers",
-     "seasons/2024-25.html#t-CLE",
+     "LaMelo Ball",
+     "player/lamelo-ball.html",
      1
     ],
     [
-     " at 26–4. They finished 64–18, good for a 64-win pace."
+     " in his last "
+    ],
+    [
+     "6 seasons",
+     "player/lamelo-ball.html#cap-seasons",
+     0
+    ],
+    [
+     " (2020-21 to 2025-26), No. 4 among active players."
     ]
    ],
-   "pid": null,
-   "team": [
-    "CLE",
-    2025
+   "pid": "1630163",
+   "team": null,
+   "tpl": "career-drought#4",
+   "type": "streak"
+  },
+  {
+   "href": "player/shai-gilgeous-alexander.html#mates",
+   "key": "mates:together:shai-gilgeous-alexander:cason-wallace|P=Shai Gilgeous-Alexander/Q=Cason Wallace/n=211/rec=167–44 (79.1%)/tag=the best record among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 211 games side by side, "
+    ],
+    [
+     "Shai Gilgeous-Alexander",
+     "player/shai-gilgeous-alexander.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Cason Wallace",
+     "player/cason-wallace.html",
+     1
+    ],
+    [
+     " are "
+    ],
+    [
+     "167–44 (79.1%)",
+     "player/shai-gilgeous-alexander.html#mates",
+     0
+    ],
+    [
+     ". That's the best record among current teammates with 200+ games."
+    ]
    ],
-   "tpl": "archive-pace#2",
-   "type": "onthisday"
+   "pid": "1628983",
+   "team": null,
+   "tpl": "mates-together#2",
+   "type": "mates"
   }
  ],
  "history": {
@@ -505,6 +545,16 @@
    "matchup:kevin-durant:PHI|Opp=The Philadelphia 76ers/P=Kevin Durant/a=a/opp=the Philadelphia 76ers/pct=76.7%/rec=23–7/tries=only 23 times in 30 tries/won=23 of 30",
    "streak:drought:miles-bridges|P=Miles Bridges/n=7 seasons/span=2018-19 to 2025-26/tag=No. 3 among active players",
    "onthisday:2025:CLE|AP=A/ap=a/final=64–18/pace=64/rec=26–4/season=2024-25/team=Cleveland Cavaliers"
+  ],
+  "2026-12-24": [
+   "start:worst:LAC:28|Team=The LA Clippers/n=28/rec=5–23/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–25",
+   "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
+   "matchup:kris-dunn:LAL|Opp=The Los Angeles Lakers/P=Kris Dunn/a=a/opp=the Los Angeles Lakers/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
+   "matchup:kawhi-leonard:MEM|Opp=The Memphis Grizzlies/P=Kawhi Leonard/a=a/opp=the Memphis Grizzlies/pct=72.7%/rec=24–9/tries=only 24 times in 33 tries/won=24 of 33",
+   "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "streak:drought:lamelo-ball|P=LaMelo Ball/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
+   "mates:together:shai-gilgeous-alexander:cason-wallace|P=Shai Gilgeous-Alexander/Q=Cason Wallace/n=211/rec=167–44 (79.1%)/tag=the best record among current teammates with 200+ games"
   ]
  }
 }
