@@ -2,6 +2,373 @@
  "stories": [
   {
    "body": [
+    "James Harden's teams have now won 800 games with him on the floor, No. 20 all-time.",
+    "Steven Adams reached 500 career wins, which puts him No. 235 all-time.",
+    "Kevin Durant climbed past Reggie Miller (Hall of Famer) on the career wins list. He's now No. 25 with 768.",
+    "Draymond Green climbed to No. 45 in career win % (64.7%) among players with 500+ games, ahead of Georges Niang.",
+    "Donovan Mitchell's 64.3% career win rate now tops Wilt Chamberlain (Hall of Famer). He's No. 50 among players with 500+ games.",
+    "With a 64.1% career win rate, Derrick White is now ahead of Sam Perkins, No. 54 among players with 500+ games.",
+    "Through 29 games, the Sacramento Kings are 4–25, worse than any start in their 79 seasons.",
+    "The Milwaukee Bucks have never been here before. They're 5–27 through 32 games, their worst start in 59 seasons.",
+    "The LA Clippers haven't started this badly since 1998-99, when they were 3–26 through 29 games. This year they're 6–23.",
+    "The Minnesota Timberwolves look like a different team with Cody Williams, 14–0 with him and 7–10 without (14 played, 17 missed)."
+   ],
+   "cutoff": "2026-12-23",
+   "date": "2026-12-24",
+   "games": 15,
+   "games_date": "2026-12-23",
+   "headline": "Last night in Team Success · Dec. 23 games",
+   "img": "stories/img/2026-12-24.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=james-harden#p-james-harden",
+     "key": "wins-mark:james-harden:800",
+     "parts": [
+      [
+       "James Harden",
+       "player/james-harden.html",
+       1
+      ],
+      [
+       "'s teams have now won "
+      ],
+      [
+       "800",
+       "lists/career-wins.html?hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " games with him on the floor, "
+      ],
+      [
+       "No. 20",
+       "lists/career-wins.html?hl=james-harden#p-james-harden",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "201935",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#6",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?hl=steven-adams#p-steven-adams",
+     "key": "wins-mark:steven-adams:500",
+     "parts": [
+      [
+       "Steven Adams",
+       "player/steven-adams.html",
+       1
+      ],
+      [
+       " reached "
+      ],
+      [
+       "500",
+       "lists/career-wins.html?hl=steven-adams#p-steven-adams",
+       0
+      ],
+      [
+       " career wins, which puts him "
+      ],
+      [
+       "No. 235",
+       "lists/career-wins.html?hl=steven-adams#p-steven-adams",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "203500",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#0",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+     "key": "wins-pass:kevin-durant:reggie-miller",
+     "parts": [
+      [
+       "Kevin Durant",
+       "player/kevin-durant.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Reggie Miller",
+       "player/reggie-miller.html",
+       0
+      ],
+      [
+       " (Hall of Famer) on the career wins list. He's now "
+      ],
+      [
+       "No. 25",
+       "lists/career-wins.html?hl=kevin-durant#p-kevin-durant",
+       0
+      ],
+      [
+       " with 768."
+      ]
+     ],
+     "passed": [
+      "reggie-miller"
+     ],
+     "pid": "201142",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#2",
+     "type": "wins-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=draymond-green#p-draymond-green",
+     "key": "pct-pass:draymond-green:georges-niang",
+     "parts": [
+      [
+       "Draymond Green",
+       "player/draymond-green.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 45",
+       "lists/career-wins.html?sort=pct&cg=500&hl=draymond-green#p-draymond-green",
+       0
+      ],
+      [
+       " in career win % (64.7%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Georges Niang",
+       "player/georges-niang.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "georges-niang"
+     ],
+     "pid": "203110",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+     "key": "pct-pass:donovan-mitchell:wilt-chamberlain",
+     "parts": [
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       "'s 64.3% career win rate now tops "
+      ],
+      [
+       "Wilt Chamberlain",
+       "player/wilt-chamberlain.html",
+       0
+      ],
+      [
+       " (Hall of Famer). He's "
+      ],
+      [
+       "No. 50",
+       "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "wilt-chamberlain"
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#0",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:sam-perkins",
+     "parts": [
+      [
+       "With a 64.1% career win rate, "
+      ],
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Sam Perkins",
+       "player/sam-perkins.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "No. 54",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "sam-perkins"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#3",
+     "type": "pct-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:29",
+     "parts": [
+      [
+       "Through 29 games, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are 4–25, worse than any start in their 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#5",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:32",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have never been here before. They're 5–27 through 32 games, their worst start in 59 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#6",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:29",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " haven't started this badly since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       ", when they were 3–26 through 29 games. This year they're 6–23."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves look like a different team with "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       ", 14–0 with him and "
+      ],
+      [
+       "7–10",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without (14 played, 17 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "james-harden",
+    "steven-adams",
+    "kevin-durant",
+    "draymond-green",
+    "donovan-mitchell",
+    "derrick-white",
+    "cody-williams"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "When Tre Mann sits, the Washington Wizards are 9–7. When he plays, 2–12 (14 played, 16 missed).",
     "The Washington Wizards have been a good matchup for Donovan Mitchell. His teams are 21–3 against them, and they play tonight.",
     "Evan Mobley takes on the Washington Wizards tonight, a matchup his teams have won 13 of 15 times.",

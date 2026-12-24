@@ -1,40 +1,11 @@
 {
- "against": "2026-12-23|2026-12-22",
- "cutoff": "2026-12-22",
+ "against": "2026-12-24|2026-12-23",
+ "cutoff": "2026-12-23",
  "date": "2026-12-24",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:28|Team=The LA Clippers/n=28/rec=5–23/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–25",
-   "parts": [
-    [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
-     1
-    ],
-    [
-     " haven't started this badly since "
-    ],
-    [
-     "the 1998-99 Los Angeles Clippers",
-     "seasons/1998-99.html#t-LAC",
-     0
-    ],
-    [
-     ", when they were 3–25 through 28 games. This year they're 5–23."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAC",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#1",
-   "type": "start"
-  },
-  {
    "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
+   "key": "start:best:ATL:29|Team=The Atlanta Hawks/n=29/rec=18–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–8",
    "parts": [
     [
      "It's been a while since "
@@ -45,7 +16,7 @@
      1
     ],
     [
-     " looked this good. They're 17–11 through 28 games, their best start since "
+     " looked this good. They're 18–11 through 29 games, their best start since "
     ],
     [
      "the 2014-15 Atlanta Hawks",
@@ -53,7 +24,7 @@
      0
     ],
     [
-     " (21–7)."
+     " (21–8)."
     ]
    ],
    "pid": null,
@@ -65,8 +36,37 @@
    "type": "start"
   },
   {
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:32|Team=The San Antonio Spurs/n=32/rec=26–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 26–6",
+   "parts": [
+    [
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
+     1
+    ],
+    [
+     " are 26–6 through 32 games. You have to go back to "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 26–6) to find a start this good."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#3",
+   "type": "start"
+  },
+  {
    "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
    "parts": [
     [
      "No wins yet for the Milwaukee Bucks with "
@@ -77,97 +77,13 @@
      1
     ],
     [
-     " playing. They're 0–17 with him."
+     " playing. They're 0–18 with him."
     ]
    ],
    "pid": "1630579",
    "team": null,
    "tpl": "split-winless-with#2",
    "type": "split"
-  },
-  {
-   "href": "player/kris-dunn.html?vs=LAL#vs-LAL",
-   "key": "matchup:kris-dunn:LAL|Opp=The Los Angeles Lakers/P=Kris Dunn/a=a/opp=the Los Angeles Lakers/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
-   "parts": [
-    [
-     "Kris Dunn",
-     "player/kris-dunn.html",
-     1
-    ],
-    [
-     "'s teams have struggled against the Los Angeles Lakers, going "
-    ],
-    [
-     "6–18",
-     "player/kris-dunn.html?vs=LAL#vs-LAL",
-     0
-    ],
-    [
-     ". They play tonight."
-    ]
-   ],
-   "pid": "1627739",
-   "team": null,
-   "tpl": "tonight-bad#7",
-   "type": "matchup"
-  },
-  {
-   "href": "player/kawhi-leonard.html?vs=MEM#vs-MEM",
-   "key": "matchup:kawhi-leonard:MEM|Opp=The Memphis Grizzlies/P=Kawhi Leonard/a=a/opp=the Memphis Grizzlies/pct=72.7%/rec=24–9/tries=only 24 times in 33 tries/won=24 of 33",
-   "parts": [
-    [
-     "The Memphis Grizzlies have been a good matchup for "
-    ],
-    [
-     "Kawhi Leonard",
-     "player/kawhi-leonard.html",
-     1
-    ],
-    [
-     ". His teams are "
-    ],
-    [
-     "24–9",
-     "player/kawhi-leonard.html?vs=MEM#vs-MEM",
-     0
-    ],
-    [
-     " against them, and they play tonight."
-    ]
-   ],
-   "pid": "202695",
-   "team": null,
-   "tpl": "tonight-good#7",
-   "type": "matchup"
-  },
-  {
-   "href": "player/james-harden.html#cap-seasons",
-   "key": "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
-   "parts": [
-    [
-     "Going back "
-    ],
-    [
-     "10 seasons",
-     "player/james-harden.html#cap-seasons",
-     0
-    ],
-    [
-     " (2016-17 to 2025-26), "
-    ],
-    [
-     "James Harden",
-     "player/james-harden.html",
-     1
-    ],
-    [
-     "'s teams have finished above .500 every time. That's No. 2 among active players."
-    ]
-   ],
-   "pid": "201935",
-   "team": null,
-   "tpl": "career-winning#6",
-   "type": "streak"
   },
   {
    "href": "player/lamelo-ball.html#cap-seasons",
@@ -197,6 +113,43 @@
    "team": null,
    "tpl": "career-drought#4",
    "type": "streak"
+  },
+  {
+   "href": "lists/teammate-swings.html#as-gary-payton-ii--stephen-curry",
+   "key": "mates:drop:gary-payton-ii:stephen-curry|P=Gary Payton II/Q=Stephen Curry/gap=23.3/o=26–40/op=39.4%/t=136–81/tag=the No. 9 drop for an active player/tp=62.7%",
+   "parts": [
+    [
+     "Few drops are as steep as this one. "
+    ],
+    [
+     "Gary Payton II",
+     "player/gary-payton-ii.html",
+     1
+    ],
+    [
+     "'s teams are 136–81 with "
+    ],
+    [
+     "Stephen Curry",
+     "player/stephen-curry.html",
+     0
+    ],
+    [
+     " and 26–40 without him, "
+    ],
+    [
+     "the No. 9 drop for an active player",
+     "lists/teammate-swings.html#as-gary-payton-ii--stephen-curry",
+     0
+    ],
+    [
+     "."
+    ]
+   ],
+   "pid": "1627780",
+   "team": null,
+   "tpl": "mates-drop#5",
+   "type": "mates"
   },
   {
    "href": "player/shai-gilgeous-alexander.html#mates",
@@ -234,6 +187,30 @@
    "team": null,
    "tpl": "mates-together#2",
    "type": "mates"
+  },
+  {
+   "href": "seasons/2019-20.html#t-MIL",
+   "key": "onthisday:2020:MIL|AP=A/ap=a/final=56–17/pace=63/rec=27–4/season=2019-20/team=Milwaukee Bucks",
+   "parts": [
+    [
+     "A 63-win pace team, the 2019-20 "
+    ],
+    [
+     "Milwaukee Bucks",
+     "seasons/2019-20.html#t-MIL",
+     1
+    ],
+    [
+     " were 27–4 on this date and finished 56–17."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2020
+   ],
+   "tpl": "archive-pace#7",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -547,14 +524,13 @@
    "onthisday:2025:CLE|AP=A/ap=a/final=64–18/pace=64/rec=26–4/season=2024-25/team=Cleveland Cavaliers"
   ],
   "2026-12-24": [
-   "start:worst:LAC:28|Team=The LA Clippers/n=28/rec=5–23/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–25",
-   "start:best:ATL:28|Team=The Atlanta Hawks/n=28/rec=17–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–7",
-   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=17/rec=0–17/tm=the Milwaukee Bucks",
-   "matchup:kris-dunn:LAL|Opp=The Los Angeles Lakers/P=Kris Dunn/a=a/opp=the Los Angeles Lakers/pct=25.0%/rec=6–18/tries=only 6 times in 24 tries/won=6 of 24",
-   "matchup:kawhi-leonard:MEM|Opp=The Memphis Grizzlies/P=Kawhi Leonard/a=a/opp=the Memphis Grizzlies/pct=72.7%/rec=24–9/tries=only 24 times in 33 tries/won=24 of 33",
-   "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "start:best:ATL:29|Team=The Atlanta Hawks/n=29/rec=18–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–8",
+   "start:best:SAS:32|Team=The San Antonio Spurs/n=32/rec=26–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 26–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
    "streak:drought:lamelo-ball|P=LaMelo Ball/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
-   "mates:together:shai-gilgeous-alexander:cason-wallace|P=Shai Gilgeous-Alexander/Q=Cason Wallace/n=211/rec=167–44 (79.1%)/tag=the best record among current teammates with 200+ games"
+   "mates:drop:gary-payton-ii:stephen-curry|P=Gary Payton II/Q=Stephen Curry/gap=23.3/o=26–40/op=39.4%/t=136–81/tag=the No. 9 drop for an active player/tp=62.7%",
+   "mates:together:shai-gilgeous-alexander:cason-wallace|P=Shai Gilgeous-Alexander/Q=Cason Wallace/n=211/rec=167–44 (79.1%)/tag=the best record among current teammates with 200+ games",
+   "onthisday:2020:MIL|AP=A/ap=a/final=56–17/pace=63/rec=27–4/season=2019-20/team=Milwaukee Bucks"
   ]
  }
 }
