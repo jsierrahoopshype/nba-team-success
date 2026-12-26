@@ -4,10 +4,10 @@
    "1946-47",
    "2025-26"
   ],
-  "current_games": 205,
+  "current_games": 452,
   "current_season": "2026-27",
   "current_source": "Ramiro lineups (nba-boxscores has no 2026-27 data yet)",
-  "current_through": "2026-11-16",
+  "current_through": "2026-12-23",
   "minutes_never": [
    1947,
    1948,
@@ -507,7 +507,7 @@
   },
   "max_rank_le_size": true,
   "mismatches": [],
-  "tied_rows": 365
+  "tied_rows": 367
  },
  "shortened": [
   {

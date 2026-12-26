@@ -3386,7 +3386,7 @@ def how_page(s):
 <p><strong>Last night in Team Success</strong> lists 4 to 10 noteworthy items from the last game date's games: career wins and W {MINUS} L milestones, a move into the top 25 in career win % (500+ games), passes of notable players (top 100 on that board or a 2+ time All-Star, by players in that board's top 250), franchise-best or worst starts and streaks, with and without splits with 10+ games played and 8+ missed, and notable records against tonight's opponent (15+ games). A night with nothing noteworthy says "Quiet night" and shows three items labeled "From the archive"; when no new games have arrived, the list says which games it covers. The comparison of the day pairs two players from the same era with 300+ games each, at least one of them an All-Star, from a pool of 120 pairs that rotates daily (no pair repeats within 120 days).</p>
 <h2>What is missing or corrected</h2>
 <ul>
-<li>One 1953-54 Milwaukee Hawks vs Baltimore Bullets game is missing from the box scores, and eight games from 1946-47 to 1953-54 have results that disagree with the official standings. Team records use the standings; with/without uses the games we have.</li>
+<li>One 1953-54 Milwaukee Hawks vs Baltimore Bullets game is missing from the box scores. Team records use the standings; with/without uses the games we have.</li>
 <li>Eight tiebreaker games from 1948 to 1957 and the cancelled April 2013 Celtics-Pacers game are left out of the regular season.</li>
 <li>Ten neutral-site games (2024-25 and 2025-26) have the missing team and score filled in from the box score.</li>
 <li>2025-26 conference and division finishes are worked out from the records.</li>

@@ -18,7 +18,7 @@ Read-only checks on the sources, run before building the pages. Every number bel
 
 - 1723 team-seasons, 1946-47 to 2025-26.
 - **Team ABR is the current franchise code** for old seasons: `SAC 1956` is the Rochester Royals, `GSW 1947` the Philadelphia Warriors, `OKC 1975` the Seattle SuperSonics. The `Team` column is today's name, so the pages never show it; they use the era name from `data/franchise_map.json` instead.
-- **W-L% is mixed**: 1459 rows written like `439`, 264 like `0.439`. We never read it; win % is always Win / (Win + Losses).
+- **W-L% is mixed**: 1460 rows written like `439`, 263 like `0.439`. We never read it; win % is always Win / (Win + Losses).
 - **Trailing columns are shifted**: the ATL 2024 row ends `Champion, 100000` although the Hawks lost in the play-in (`Playoffs` = `Play-In`). Those last two columns are a pasted lookup table (round name, tier points), not that team's result. We ignore them and use the `Playoffs` column plus the playoff games themselves.
 - **RNK is the owner's season ranking**: champion first, then runner-up, then by playoff round reached, then by win % (play-in teams rank above non-playoff teams; ties share a rank). `RNK PTS` holds the tier points behind it (100,000 champion, 10,000 finalist, 1,000 conference finalist, 100 semis, 10 first round, 1 play-in, plus win %). Sample, 1974-75:
 
@@ -74,12 +74,6 @@ Game results that disagree with the official records (team pages show the offici
 |---|---|---|
 | Milwaukee Hawks 1953-54 | 21-51 | 20-51 |
 | Baltimore Bullets 1953-54 | 16-56 | 16-55 |
-| Baltimore Bullets 1952-53 | 15-55 | 16-54 |
-| Minneapolis Lakers 1952-53 | 49-21 | 48-22 |
-| Philadelphia Warriors 1950-51 | 39-27 | 40-26 |
-| Washington Capitols 1950-51 | 11-24 | 10-25 |
-| Boston Celtics 1946-47 | 23-37 | 22-38 |
-| Philadelphia Warriors 1946-47 | 34-26 | 35-25 |
 
 Also fixed: 10 neutral-site games in 2024-25 and 2025-26 (NBA Cup semifinals, Mexico City, Paris, London, Berlin) have `home: null` and `homeScore: null`, with both teams flagged as visitors. We fill in the other team from the box score and its score from its players' points:
 

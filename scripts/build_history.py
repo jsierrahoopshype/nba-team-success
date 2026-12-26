@@ -19,6 +19,9 @@ Run: python scripts/build_history.py            (about 3-5 minutes)
      python scripts/build_history.py --awards-only
         re-reads only awards.json (and the hh-teammates weights) into the committed
         data/players.json, step0.json and meta.json; needs only _src/nba-player-data and hh-teammates.
+     python scripts/build_history.py --standings-only
+        re-reads only data/team_standings.csv (after scripts/fix_standings.py) into the committed
+        data/team_seasons.json and step0.json; no sources needed.
 """
 import csv
 import datetime as dt
@@ -33,6 +36,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (DATA, ERAS, FIRST_SEASON, LAST_COMPLETE, RAMIRO_FIRST, SRC,  # noqa: E402
                     NAME_ALIASES, STANDINGS_CODE_FIX, base_name, dump_json, era_lookup, norm_name,
                     slugify)
+import fix_standings  # noqa: E402
 import titles  # noqa: E402
 
 BOX = os.path.join(SRC, "nba-boxscores", "data")
@@ -85,6 +89,7 @@ def ordinal(n):
 
 
 def load_standings():
+    fix_standings.apply()            # data/standings_corrections.json, in case the sheet was pasted again
     path = os.path.join(DATA, "team_standings.csv")
     with open(path, encoding="utf-8-sig") as fh:
         rows = list(csv.reader(fh))
@@ -1132,5 +1137,53 @@ def awards_only():
         log(f"  {sy} names with no player match: {', '.join(names) or 'none'}")
 
 
+def standings_only():
+    """Re-read team_standings.csv into the committed data; games, players and series stay untouched."""
+    from common import load_json
+    step0.update(load_json(os.path.join(DATA, "step0.json")))
+    path = os.path.join(DATA, "team_seasons.json")
+    ts = load_json(path)
+    standings = load_standings()
+    want = {f"{f}-{sy}" for f, sy in standings if sy <= LAST_COMPLETE}
+    if want != set(ts):              # a new season needs its games too
+        sys.exit(f"team-seasons differ, run the full build: {sorted(want ^ set(ts))[:10]}")
+    by_s = defaultdict(list)
+    for (f, sy), r in standings.items():
+        if sy > LAST_COMPLETE:
+            continue
+        rec = ts[f"{f}-{sy}"]
+        rec.update({k: v for k, v in r.items() if k != "rnkPts"})
+        rec["pct"] = round(r["w"] / (r["w"] + r["l"]), 4)
+        lost = [s for s in rec["series"] if not s["won"]]
+        rec["elim"] = lost[-1] if lost and r["po"] != "Champion" else None
+        by_s[sy].append(rec)
+    wl = []
+    for sy, recs in by_s.items():
+        ps = [r["w"] / (r["w"] + r["l"]) for r in recs]
+        for r, p in zip(recs, ps):   # ties all count, as in build()
+            r["worst"] = abs(p - min(ps)) < 1e-9
+            r["best"] = abs(p - max(ps)) < 1e-9
+        box = defaultdict(lambda: [0, 0])
+        for g in load_json(os.path.join(DATA, "gamelog", f"{sy}.json"))["games"]:
+            if g[0][2] == "2":
+                home_won = g[6] > g[7]
+                box[g[2]][0 if home_won else 1] += 1
+                box[g[3]][1 if home_won else 0] += 1
+        for r in recs:
+            if box[r["f"]] != [r["w"], r["l"]]:
+                wl.append({"team": f"{r['f']} {sy}", "name": r["name"], "standings": f"{r['w']}-{r['l']}",
+                           "boxscores": "{}-{}".format(*box[r["f"]])})
+    step0["wl_mismatch"] = wl
+    dump_json(path, ts)
+    dump_json(os.path.join(DATA, "step0.json"), step0, compact=False)
+    log("standings re-read;", len(wl), "team-seasons differ from the box scores:",
+        ", ".join(f"{x['team']} {x['standings']} vs {x['boxscores']}" for x in wl) or "none")
+
+
 if __name__ == "__main__":
-    awards_only() if "--awards-only" in sys.argv else build()
+    if "--awards-only" in sys.argv:
+        awards_only()
+    elif "--standings-only" in sys.argv:
+        standings_only()
+    else:
+        build()
