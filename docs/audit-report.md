@@ -82,7 +82,7 @@ No free, allowed source has historical signing, waiver or trade dates, so neithe
 
 ### 6. RNK ordering
 
-- **Rows affected:** 0 team-seasons where the CSV's RNK differs from champion, runner-up, then playoff round, then win % (ties share a rank). 365 rows share a rank with another team.
+- **Rows affected:** 0 team-seasons where the CSV's RNK differs from champion, runner-up, then playoff round, then win % (ties share a rank). 367 rows share a rank with another team.
 - **Cause:** RNK comes from the owner's sheet (RNK PTS = round points + win %).
 - **Fix:** We display the CSV's RNK unchanged (same source on player pages and season boards); the audit re-derives it every run. League size per season goes next to every rank: 1946-47 11, 1949-50 17, 1950-51 11, 1954-55 8, 1961-62 9, 1966-67 10, 1967-68 12, 1976-77 22, 1988-89 25, 1989-90 27, 1995-96 29, 2004-05 30, 30 since 2004-05.
 
@@ -133,7 +133,7 @@ No free, allowed source has historical signing, waiver or trade dates, so neithe
 ## Coverage, and the Nov. 16 question
 
 - Career numbers: completed seasons, 1946-47 to 2025-26 (box scores + standings).
-- Current season: 2026-27, 205 games through 2026-11-16, from Ramiro lineups (nba-boxscores has no 2026-27 data yet). Shown in its own block and on the daily boards, never added to career totals.
+- Current season: 2026-27, 452 games through 2026-12-23, from Ramiro lineups (nba-boxscores has no 2026-27 data yet). Shown in its own block and on the daily boards, never added to career totals.
 - Why the board said Nov. 16 while Jordan's page said 2025-26: both were right, they describe different scopes. Jordan's page states the career scope (completed seasons only; 2026-27 is not in any career total until it ends). The board is the current season, and its date is the last game in Ramiro's 2026-27 files at the last nightly run (games of a US evening land in those files the following day). The copy now names both scopes on every page: "Career: 1946-47 to 2025-26 regular seasons. 2026-27: games through <date>, shown separately."
 - On/off, starts and close games: 1996-97 on. Minutes not kept in 1946-47, 1947-48, 1948-49, 1949-50, 1950-51.
 - Ramiro gaps: 2024-25 regular 1230/1230, playoffs 83/84

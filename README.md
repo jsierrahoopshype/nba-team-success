@@ -17,6 +17,7 @@ python -m pytest tests/ -q             # sanity checks on the committed data
 | File | What it is |
 |---|---|
 | `data/team_standings.csv` | the owner's standings file (records, finish, RNK, playoff finish) |
+| `data/standings_corrections.json` | cells of the standings file that were wrong; `scripts/fix_standings.py` writes them into the CSV before every rebuild |
 | `data/franchise_map.json` | (era code, season) -> current franchise + the team's real name that season |
 | `data/player_ids.json` | NBA personId -> stable slug (Career Map style) + display name + headshot file |
 | `data/team_seasons.json` | one row per franchise-season: record, finish, RNK, playoff series |
@@ -69,7 +70,10 @@ GitHub's cron does not fire reliably here, so every watch-and-update run also ru
 
 Add the season to `data/team_standings.csv`, bump `LAST_COMPLETE` and `CURRENT_SEASON` in
 `scripts/common.py`, run `bash scripts/fetch_sources.sh`, `python scripts/build_history.py`,
-`python scripts/build_site.py`, and the tests.
+`python scripts/build_site.py`, and the tests. Pasting a fresh copy of the sheet is safe:
+`build_history.py` first runs `scripts/fix_standings.py`, which writes `data/standings_corrections.json` back in.
+To fix a record by hand, add it to that file, then `python scripts/build_history.py --standings-only`,
+`python scripts/step0_report.py`, `python scripts/build_site.py` and the tests.
 
 No keys or tokens are needed anywhere.
 

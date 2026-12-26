@@ -1,0 +1,140 @@
+{
+ "_about": [
+  "Corrections to data/team_standings.csv, the owner's sheet. scripts/fix_standings.py writes these cells into the CSV;",
+  "scripts/build_history.py runs it before every rebuild, so pasting a fresh copy of the sheet cannot bring the wrong records back.",
+  "Records: official NBA records, equal to the box-score games (data/gamelog). Keys are team code + season (ending year);",
+  "columns and number formats are the sheet's own (367 = .367; 'Postition' is the sheet's spelling).",
+  "Home/away: the home side of each game in the box scores. In 1950-51 and 1952-53 other teams' rows in the sheet count",
+  "neutral-site games differently, so their splits do not match the box scores; those rows are not touched.",
+  "The *-1947 and *-1951 rows with one or two cells are teams whose own record is unchanged, only their place."
+ ],
+ "rows": {
+  "BOS-1947": {
+   "Win": "22",
+   "Losses": "38",
+   "W-L%": "367",
+   "Postition": "8th",
+   "Conf W": "11",
+   "Conf L": "19",
+   "Conf W-L%": "367",
+   "Div W": "11",
+   "Div L": "19",
+   "Div W-L%": "367",
+   "Home W": "14",
+   "Home L": "15",
+   "Home W-L%": "483",
+   "Away W": "8",
+   "Away L": "23",
+   "Away W-L%": "258",
+   "RNK PTS": "0.37"
+  },
+  "GSW-1947": {
+   "Win": "35",
+   "Losses": "25",
+   "W-L%": "583",
+   "Postition": "4th",
+   "Conf W": "19",
+   "Conf L": "11",
+   "Conf W-L%": "633",
+   "Div W": "19",
+   "Div L": "11",
+   "Div W-L%": "633",
+   "Home W": "25",
+   "Home L": "7",
+   "Home W-L%": "781",
+   "Away W": "10",
+   "Away L": "18",
+   "Away W-L%": "357",
+   "RNK PTS": "100,000.58"
+  },
+  "TOH-1947": {
+   "Postition": "9th",
+   "RNK": "8"
+  },
+  "DTF-1947": {
+   "Postition": "10th"
+  },
+  "PIT-1947": {
+   "Postition": "11th"
+  },
+  "GSW-1951": {
+   "Win": "40",
+   "Losses": "26",
+   "W-L%": "606",
+   "Postition": "2nd",
+   "Conf W": "22",
+   "Conf L": "14",
+   "Conf W-L%": "611",
+   "Div W": "22",
+   "Div L": "14",
+   "Div W-L%": "611",
+   "Home W": "29",
+   "Home L": "5",
+   "Home W-L%": "853",
+   "Away W": "11",
+   "Away L": "21",
+   "Away W-L%": "344",
+   "RNK PTS": "100.61"
+  },
+  "SAC-1951": {
+   "Postition": "3rd"
+  },
+  "WSC-1951": {
+   "Win": "10",
+   "Losses": "25",
+   "W-L%": "286",
+   "Postition": "11th",
+   "Conf W": "6",
+   "Conf L": "12",
+   "Conf W-L%": "333",
+   "Div W": "6",
+   "Div L": "12",
+   "Div W-L%": "333",
+   "Home W": "7",
+   "Home L": "12",
+   "Home W-L%": "368",
+   "Away W": "3",
+   "Away L": "13",
+   "Away W-L%": "188",
+   "RNK PTS": "0.29"
+  },
+  "LAL-1953": {
+   "Win": "48",
+   "Losses": "22",
+   "W-L%": "686",
+   "Postition": "1st",
+   "Conf W": "26",
+   "Conf L": "14",
+   "Conf W-L%": "0.65",
+   "Div W": "26",
+   "Div L": "14",
+   "Div W-L%": "0.65",
+   "Home W": "32",
+   "Home L": "3",
+   "Home W-L%": "914",
+   "Away W": "16",
+   "Away L": "19",
+   "Away W-L%": "457",
+   "RNK PTS": "100,000.69"
+  },
+  "BAL-1953": {
+   "Win": "16",
+   "Losses": "54",
+   "W-L%": "229",
+   "Postition": "9th",
+   "Conf W": "10",
+   "Conf L": "30",
+   "Conf W-L%": "0.25",
+   "Div W": "10",
+   "Div L": "30",
+   "Div W-L%": "0.25",
+   "Home W": "13",
+   "Home L": "20",
+   "Home W-L%": "394",
+   "Away W": "3",
+   "Away L": "34",
+   "Away W-L%": "81",
+   "RNK PTS": "100.23"
+  }
+ }
+}

@@ -3477,8 +3477,8 @@
   ],
   "rows": 1723,
   "wl_pct_formats": {
-   "0.xxx": 264,
-   "xxx": 1459
+   "0.xxx": 263,
+   "xxx": 1460
   }
  },
  "teamseason_only_in_games": [],
@@ -3497,42 +3497,6 @@
    "name": "Baltimore Bullets",
    "standings": "16-56",
    "team": "BAL 1954"
-  },
-  {
-   "boxscores": "16-54",
-   "name": "Baltimore Bullets",
-   "standings": "15-55",
-   "team": "BAL 1953"
-  },
-  {
-   "boxscores": "48-22",
-   "name": "Minneapolis Lakers",
-   "standings": "49-21",
-   "team": "LAL 1953"
-  },
-  {
-   "boxscores": "40-26",
-   "name": "Philadelphia Warriors",
-   "standings": "39-27",
-   "team": "GSW 1951"
-  },
-  {
-   "boxscores": "10-25",
-   "name": "Washington Capitols",
-   "standings": "11-24",
-   "team": "WSC 1951"
-  },
-  {
-   "boxscores": "22-38",
-   "name": "Boston Celtics",
-   "standings": "23-37",
-   "team": "BOS 1947"
-  },
-  {
-   "boxscores": "35-25",
-   "name": "Philadelphia Warriors",
-   "standings": "34-26",
-   "team": "GSW 1947"
   }
  ],
  "zero_rows_still_excluded": {
