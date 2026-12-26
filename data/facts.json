@@ -1,159 +1,167 @@
 {
  "against": "2026-12-24|2026-12-23",
  "cutoff": "2026-12-23",
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "facts": [
   {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:29|Team=The Atlanta Hawks/n=29/rec=18–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–8",
    "parts": [
     [
-     "The Sacramento Kings haven't won with "
-    ],
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " in the lineup this season, 0–10 in his 10 games."
+     " are 18–11, their best start through 29 games since "
+    ],
+    [
+     "the 2014-15 Atlanta Hawks",
+     "seasons/2014-15.html#t-ATL",
+     0
+    ],
+    [
+     " (21–8)."
     ]
    ],
-   "pid": "1642284",
+   "pid": null,
+   "team": [
+    "ATL",
+    2027
+   ],
+   "tpl": "start-fr-since-best#0",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:32|Team=The San Antonio Spurs/n=32/rec=26–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 26–6",
+   "parts": [
+    [
+     "It's been a while since "
+    ],
+    [
+     "the San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
+     1
+    ],
+    [
+     " looked this good. They're 26–6 through 32 games, their best start since "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 26–6)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#6",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "The Milwaukee Bucks are still looking for a win with "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " on the floor (0–18)."
+    ]
+   ],
+   "pid": "1630579",
    "team": null,
-   "tpl": "split-winless-with#1",
+   "tpl": "split-winless-with#4",
    "type": "split"
   },
   {
-   "href": "player/nick-richards.html#cap-seasons",
-   "key": "streak:drought:nick-richards|P=Nick Richards/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
+   "href": "player/demar-derozan.html?vs=GSW#vs-GSW",
+   "key": "matchup:demar-derozan:GSW|Opp=The Golden State Warriors/P=DeMar DeRozan/a=a/opp=the Golden State Warriors/pct=30.6%/rec=11–25/tries=only 11 times in 36 tries/won=11 of 36",
    "parts": [
     [
-     "Nick Richards",
-     "player/nick-richards.html",
+     "DeMar DeRozan",
+     "player/demar-derozan.html",
      1
     ],
     [
-     "' playoff drought is up to "
+     " faces the Golden State Warriors tonight. His teams are "
+    ],
+    [
+     "11–25",
+     "player/demar-derozan.html?vs=GSW#vs-GSW",
+     0
+    ],
+    [
+     " against them, a 30.6% win rate."
+    ]
+   ],
+   "pid": "201942",
+   "team": null,
+   "tpl": "tonight-bad#0",
+   "type": "matchup"
+  },
+  {
+   "href": "player/tre-jones.html#cap-seasons",
+   "key": "streak:drought:tre-jones|P=Tre Jones/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
+   "parts": [
+    [
+     "It's been "
     ],
     [
      "6 seasons",
-     "player/nick-richards.html#cap-seasons",
+     "player/tre-jones.html#cap-seasons",
      0
     ],
     [
-     " (2020-21 to 2025-26), No. 4 among active players."
+     " since "
+    ],
+    [
+     "Tre Jones",
+     "player/tre-jones.html",
+     1
+    ],
+    [
+     " played for a playoff team (2020-21 to 2025-26). That's No. 4 among active players."
     ]
    ],
-   "pid": "1630208",
+   "pid": "1630200",
    "team": null,
-   "tpl": "career-drought#1",
+   "tpl": "career-drought#2",
    "type": "streak"
   },
   {
-   "href": "player/jayson-tatum.html#mates",
-   "key": "mates:together:jayson-tatum:derrick-white|P=Jayson Tatum/Q=Derrick White/n=274/rec=207–67 (75.5%)/tag=No. 2 among current teammates with 200+ games",
+   "href": "seasons/1947-48.html#t-BAL",
+   "key": "onthisday:1948:BAL|AP=A/ap=a/final=28–20/pace=48/rec=11–7/season=1947-48/team=Baltimore Bullets",
    "parts": [
     [
-     "Jayson Tatum",
-     "player/jayson-tatum.html",
+     "Remember the 1947-48 "
+    ],
+    [
+     "Baltimore Bullets",
+     "seasons/1947-48.html#t-BAL",
      1
     ],
     [
-     " and "
-    ],
-    [
-     "Derrick White",
-     "player/derrick-white.html",
-     1
-    ],
-    [
-     " have played 274 games together and gone "
-    ],
-    [
-     "207–67 (75.5%)",
-     "player/jayson-tatum.html#mates",
-     0
-    ],
-    [
-     ", No. 2 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628369",
-   "team": null,
-   "tpl": "mates-together#0",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/2024-25.html#t-OKC",
-   "key": "onthisday:2025:OKC|AP=A/ap=a/final=68–14/pace=68/rec=23–5/season=2024-25/team=Oklahoma City Thunder",
-   "parts": [
-    [
-     "A title team on this date in 2024-25, the "
-    ],
-    [
-     "Oklahoma City Thunder",
-     "seasons/2024-25.html#t-OKC",
-     1
-    ],
-    [
-     " were 23–5 and finished 68–14."
+     "? On this date they were 11–7, on the way to a 28–20 finish and a title."
     ]
    ],
    "pid": null,
    "team": [
-    "OKC",
-    2025
+    "BAL",
+    1948
    ],
-   "tpl": "archive-title#7",
-   "type": "onthisday"
-  },
-  {
-   "href": "seasons/1950-51.html#t-SAC",
-   "key": "onthisday:1951:SAC|AP=A/ap=a/final=41–27/pace=49/rec=15–10/season=1950-51/team=Rochester Royals",
-   "parts": [
-    [
-     "On this date in 1950-51, the "
-    ],
-    [
-     "Rochester Royals",
-     "seasons/1950-51.html#t-SAC",
-     1
-    ],
-    [
-     " were 15–10. They finished 41–27 and won the title."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    1951
-   ],
-   "tpl": "archive-title#0",
-   "type": "onthisday"
-  },
-  {
-   "href": "seasons/1972-73.html#t-BOS",
-   "key": "onthisday:1973:BOS|AP=A/ap=a/final=68–14/pace=68/rec=27–5/season=1972-73/team=Boston Celtics",
-   "parts": [
-    [
-     "This date in 1972-73 found the "
-    ],
-    [
-     "Boston Celtics",
-     "seasons/1972-73.html#t-BOS",
-     1
-    ],
-    [
-     " at 27–5. They finished 68–14, good for a 68-win pace."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "BOS",
-    1973
-   ],
-   "tpl": "archive-pace#2",
+   "tpl": "archive-title#3",
    "type": "onthisday"
   }
  ],
@@ -483,6 +491,14 @@
    "onthisday:2025:OKC|AP=A/ap=a/final=68–14/pace=68/rec=23–5/season=2024-25/team=Oklahoma City Thunder",
    "onthisday:1951:SAC|AP=A/ap=a/final=41–27/pace=49/rec=15–10/season=1950-51/team=Rochester Royals",
    "onthisday:1973:BOS|AP=A/ap=a/final=68–14/pace=68/rec=27–5/season=1972-73/team=Boston Celtics"
+  ],
+  "2026-12-26": [
+   "start:best:ATL:29|Team=The Atlanta Hawks/n=29/rec=18–11/team=the Atlanta Hawks/then=the 2014-15 Atlanta Hawks/then_rec=21–8",
+   "start:best:SAS:32|Team=The San Antonio Spurs/n=32/rec=26–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 26–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
+   "matchup:demar-derozan:GSW|Opp=The Golden State Warriors/P=DeMar DeRozan/a=a/opp=the Golden State Warriors/pct=30.6%/rec=11–25/tries=only 11 times in 36 tries/won=11 of 36",
+   "streak:drought:tre-jones|P=Tre Jones/n=6 seasons/span=2020-21 to 2025-26/tag=No. 4 among active players",
+   "onthisday:1948:BAL|AP=A/ap=a/final=28–20/pace=48/rec=11–7/season=1947-48/team=Baltimore Bullets"
   ]
  }
 }
