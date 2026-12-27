@@ -1,8 +1,74 @@
 {
- "against": "2026-12-24|2026-12-23",
- "cutoff": "2026-12-23",
+ "against": "2026-12-27|2026-12-26",
+ "cutoff": "2026-12-26",
  "date": "2026-12-27",
  "facts": [
+  {
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:29|Team=The Sacramento Kings/k=79/n=29/rec=4–25/team=the Sacramento Kings",
+   "parts": [
+    [
+     "The Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
+     1
+    ],
+    [
+     " are 4–25 through 29 games, a franchise low in 79 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#3",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:32|Team=The Milwaukee Bucks/k=59/n=32/rec=5–27/team=the Milwaukee Bucks",
+   "parts": [
+    [
+     "This is the worst start "
+    ],
+    [
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
+     1
+    ],
+    [
+     " have ever had. They're 5–27 through 32 games, the low point in 59 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#4",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
+   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
+   "parts": [
+    [
+     "It's 14–0 for the Minnesota Timberwolves in the games "
+    ],
+    [
+     "Cody Williams",
+     "player/cody-williams.html",
+     1
+    ],
+    [
+     " has played this season, still perfect."
+    ]
+   ],
+   "pid": "1642262",
+   "team": null,
+   "tpl": "split-perfect-with#7",
+   "type": "split"
+  },
   {
    "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
    "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
@@ -25,59 +91,91 @@
    "type": "split"
   },
   {
-   "href": "player/kawhi-leonard.html?vs=ORL#vs-ORL",
-   "key": "matchup:kawhi-leonard:ORL|Opp=The Orlando Magic/P=Kawhi Leonard/a=a/opp=the Orlando Magic/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "href": "player/karl-anthony-towns.html?vs=BKN#vs-BKN",
+   "key": "matchup:karl-anthony-towns:BKN|Opp=The Brooklyn Nets/P=Karl-Anthony Towns/a=an/opp=the Brooklyn Nets/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
    "parts": [
     [
-     "Kawhi Leonard",
-     "player/kawhi-leonard.html",
+     "History favors "
+    ],
+    [
+     "Karl-Anthony Towns",
+     "player/karl-anthony-towns.html",
      1
     ],
     [
-     " has owned the Orlando Magic, going "
+     " tonight against the Brooklyn Nets, with his teams at "
     ],
     [
-     "17–5",
-     "player/kawhi-leonard.html?vs=ORL#vs-ORL",
+     "18–3",
+     "player/karl-anthony-towns.html?vs=BKN#vs-BKN",
      0
     ],
     [
-     " in his career. They meet again tonight."
+     " in the regular season."
     ]
    ],
-   "pid": "202695",
+   "pid": "1626157",
    "team": null,
-   "tpl": "tonight-good#2",
+   "tpl": "tonight-good#6",
    "type": "matchup"
   },
   {
-   "href": "player/jakob-poeltl.html?vs=ORL#vs-ORL",
-   "key": "matchup:jakob-poeltl:ORL|Opp=The Orlando Magic/P=Jakob Poeltl/a=a/opp=the Orlando Magic/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
+   "href": "player/jalen-brunson.html?vs=BKN#vs-BKN",
+   "key": "matchup:jalen-brunson:BKN|Opp=The Brooklyn Nets/P=Jalen Brunson/a=an/opp=the Brooklyn Nets/pct=81.8%/rec=18–4/tries=only 18 times in 22 tries/won=18 of 22",
    "parts": [
     [
-     "Good sign for "
+     "Tonight "
     ],
     [
-     "Jakob Poeltl",
-     "player/jakob-poeltl.html",
+     "Jalen Brunson",
+     "player/jalen-brunson.html",
      1
     ],
     [
-     " tonight. His teams are "
+     " sees the Brooklyn Nets again. His teams have won 81.8% of those games ("
     ],
     [
-     "16–6",
-     "player/jakob-poeltl.html?vs=ORL#vs-ORL",
+     "18–4",
+     "player/jalen-brunson.html?vs=BKN#vs-BKN",
      0
     ],
     [
-     " against the Orlando Magic."
+     ")."
     ]
    ],
-   "pid": "1627751",
+   "pid": "1628973",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-good#5",
    "type": "matchup"
+  },
+  {
+   "href": "player/james-harden.html#cap-seasons",
+   "key": "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "parts": [
+    [
+     "Going back "
+    ],
+    [
+     "10 seasons",
+     "player/james-harden.html#cap-seasons",
+     0
+    ],
+    [
+     " (2016-17 to 2025-26), "
+    ],
+    [
+     "James Harden",
+     "player/james-harden.html",
+     1
+    ],
+    [
+     "'s teams have finished above .500 every time. That's No. 2 among active players."
+    ]
+   ],
+   "pid": "201935",
+   "team": null,
+   "tpl": "career-winning#6",
+   "type": "streak"
   },
   {
    "href": "player/anfernee-simons.html#cap-seasons",
@@ -104,64 +202,6 @@
    "team": null,
    "tpl": "career-drought#6",
    "type": "streak"
-  },
-  {
-   "href": "player/shai-gilgeous-alexander.html#mates",
-   "key": "mates:together:shai-gilgeous-alexander:jaylin-williams|P=Shai Gilgeous-Alexander/Q=Jaylin Williams/n=206/rec=154–52 (74.8%)/tag=No. 4 among current teammates with 200+ games",
-   "parts": [
-    [
-     "Shai Gilgeous-Alexander",
-     "player/shai-gilgeous-alexander.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Jaylin Williams",
-     "player/jaylin-williams.html",
-     1
-    ],
-    [
-     " have played 206 games together and gone "
-    ],
-    [
-     "154–52 (74.8%)",
-     "player/shai-gilgeous-alexander.html#mates",
-     0
-    ],
-    [
-     ", No. 4 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628983",
-   "team": null,
-   "tpl": "mates-together#0",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/1951-52.html#t-LAL",
-   "key": "onthisday:1952:LAL|AP=A/ap=a/final=40–26/pace=50/rec=15–10/season=1951-52/team=Minneapolis Lakers",
-   "parts": [
-    [
-     "Looking back to 1951-52, the "
-    ],
-    [
-     "Minneapolis Lakers",
-     "seasons/1951-52.html#t-LAL",
-     1
-    ],
-    [
-     " were 15–10 on this date. They ended at 40–26 and won the title."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAL",
-    1952
-   ],
-   "tpl": "archive-title#6",
-   "type": "onthisday"
   }
  ],
  "history": {
@@ -500,12 +540,14 @@
    "onthisday:1948:BAL|AP=A/ap=a/final=28–20/pace=48/rec=11–7/season=1947-48/team=Baltimore Bullets"
   ],
   "2026-12-27": [
+   "start:worst:SAC:29|Team=The Sacramento Kings/k=79/n=29/rec=4–25/team=the Sacramento Kings",
+   "start:worst:MIL:32|Team=The Milwaukee Bucks/k=59/n=32/rec=5–27/team=the Milwaukee Bucks",
+   "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
    "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "matchup:kawhi-leonard:ORL|Opp=The Orlando Magic/P=Kawhi Leonard/a=a/opp=the Orlando Magic/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
-   "matchup:jakob-poeltl:ORL|Opp=The Orlando Magic/P=Jakob Poeltl/a=a/opp=the Orlando Magic/pct=72.7%/rec=16–6/tries=only 16 times in 22 tries/won=16 of 22",
-   "streak:drought:anfernee-simons|P=Anfernee Simons/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
-   "mates:together:shai-gilgeous-alexander:jaylin-williams|P=Shai Gilgeous-Alexander/Q=Jaylin Williams/n=206/rec=154–52 (74.8%)/tag=No. 4 among current teammates with 200+ games",
-   "onthisday:1952:LAL|AP=A/ap=a/final=40–26/pace=50/rec=15–10/season=1951-52/team=Minneapolis Lakers"
+   "matchup:karl-anthony-towns:BKN|Opp=The Brooklyn Nets/P=Karl-Anthony Towns/a=an/opp=the Brooklyn Nets/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "matchup:jalen-brunson:BKN|Opp=The Brooklyn Nets/P=Jalen Brunson/a=an/opp=the Brooklyn Nets/pct=81.8%/rec=18–4/tries=only 18 times in 22 tries/won=18 of 22",
+   "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "streak:drought:anfernee-simons|P=Anfernee Simons/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players"
   ]
  }
 }

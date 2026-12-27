@@ -2,6 +2,342 @@
  "stories": [
   {
    "body": [
+    "The LA Clippers are 6–24 through 30 games. You have to go back to 1998-99 (3–27) to find a start this rough.",
+    "Through 30 games, the Atlanta Hawks are 18–12. The last time they started this well was 2015-16 (18–12).",
+    "Without Caleb Wilson, the Chicago Bulls are 12–8. With him, 1–10 (11 played, 20 missed).",
+    "The Brooklyn Nets have gone 10–7 in the 17 games Nolan Traore has missed and 2–12 in the 14 he's played.",
+    "The Washington Wizards are 10–8 without Tre Mann and 2–12 with him (14 played, 18 missed).",
+    "Big gap for the Brooklyn Nets, who are 9–6 with Grant Nelson and 3–13 without him (15 played, 16 missed).",
+    "An odd split for the Chicago Bulls, who are 8–4 without Zach Collins and 5–14 with him (19 played, 12 missed).",
+    "Strange but true, the Indiana Pacers are 6–2 without Jarace Walker and 8–15 with him (23 played, 8 missed).",
+    "History favors Donovan Mitchell tonight against the Washington Wizards, with his teams at 22–3 in the regular season.",
+    "Evan Mobley takes on the Washington Wizards tonight, a matchup his teams have won 14 of 16 times."
+   ],
+   "cutoff": "2026-12-26",
+   "date": "2026-12-27",
+   "games": 8,
+   "games_date": "2026-12-26",
+   "headline": "Last night in Team Success · Dec. 26 games",
+   "img": "stories/img/2026-12-27.png",
+   "items": [
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:30",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are 6–24 through 30 games. You have to go back to "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–27) to find a start this rough."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-ATL",
+     "key": "start:best:ATL:30",
+     "parts": [
+      [
+       "Through 30 games, "
+      ],
+      [
+       "the Atlanta Hawks",
+       "seasons/2026-27.html#t-ATL",
+       1
+      ],
+      [
+       " are 18–12. The last time they started this well was "
+      ],
+      [
+       "2015-16",
+       "seasons/2015-16.html#t-ATL",
+       0
+      ],
+      [
+       " (18–12)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "ATL",
+      2027
+     ],
+     "tpl": "start-fr-since-best#5",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       ", the Chicago Bulls are "
+      ],
+      [
+       "12–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       ". With him, 1–10 (11 played, 20 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+     "key": "ww:nolan-traore",
+     "parts": [
+      [
+       "The Brooklyn Nets have gone "
+      ],
+      [
+       "10–7",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+       0
+      ],
+      [
+       " in the 17 games "
+      ],
+      [
+       "Nolan Traore",
+       "player/nolan-traore.html",
+       1
+      ],
+      [
+       " has missed and 2–12 in the 14 he's played."
+      ]
+     ],
+     "pid": "1642849",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#4",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+     "key": "ww:tre-mann",
+     "parts": [
+      [
+       "The Washington Wizards are "
+      ],
+      [
+       "10–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Tre Mann",
+       "player/tre-mann.html",
+       1
+      ],
+      [
+       " and 2–12 with him (14 played, 18 missed)."
+      ]
+     ],
+     "pid": "1630544",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=grant-nelson#p-grant-nelson",
+     "key": "ww:grant-nelson",
+     "parts": [
+      [
+       "Big gap for the Brooklyn Nets, who are 9–6 with "
+      ],
+      [
+       "Grant Nelson",
+       "player/grant-nelson.html",
+       1
+      ],
+      [
+       " and "
+      ],
+      [
+       "3–13",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=grant-nelson#p-grant-nelson",
+       0
+      ],
+      [
+       " without him (15 played, 16 missed)."
+      ]
+     ],
+     "pid": "1641761",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+     "key": "ww:zach-collins",
+     "parts": [
+      [
+       "An odd split for the Chicago Bulls, who are "
+      ],
+      [
+       "8–4",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Zach Collins",
+       "player/zach-collins.html",
+       1
+      ],
+      [
+       " and 5–14 with him (19 played, 12 missed)."
+      ]
+     ],
+     "pid": "1628380",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#2",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+     "key": "ww:jarace-walker",
+     "parts": [
+      [
+       "Strange but true, the Indiana Pacers are "
+      ],
+      [
+       "6–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Jarace Walker",
+       "player/jarace-walker.html",
+       1
+      ],
+      [
+       " and 8–15 with him (23 played, 8 missed)."
+      ]
+     ],
+     "pid": "1641716",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "player/donovan-mitchell.html?vs=WAS#vs-WAS",
+     "key": "tonight:donovan-mitchell:WAS",
+     "parts": [
+      [
+       "History favors "
+      ],
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       " tonight against the Washington Wizards, with his teams at "
+      ],
+      [
+       "22–3",
+       "player/donovan-mitchell.html?vs=WAS#vs-WAS",
+       0
+      ],
+      [
+       " in the regular season."
+      ]
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#6",
+     "type": "tonight"
+    },
+    {
+     "href": "player/evan-mobley.html?vs=WAS#vs-WAS",
+     "key": "tonight:evan-mobley:WAS",
+     "parts": [
+      [
+       "Evan Mobley",
+       "player/evan-mobley.html",
+       1
+      ],
+      [
+       " takes on the Washington Wizards tonight, a matchup his teams have won "
+      ],
+      [
+       "14 of 16",
+       "player/evan-mobley.html?vs=WAS#vs-WAS",
+       0
+      ],
+      [
+       " times."
+      ]
+     ],
+     "pid": "1630596",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-good#4",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "caleb-wilson",
+    "nolan-traore",
+    "tre-mann",
+    "grant-nelson",
+    "zach-collins",
+    "jarace-walker",
+    "donovan-mitchell",
+    "evan-mobley"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "James Harden's teams have now won 800 games with him on the floor, No. 20 all-time.",
     "Steven Adams reached 500 career wins, which puts him No. 235 all-time.",
     "Kevin Durant climbed past Reggie Miller (Hall of Famer) on the career wins list. He's now No. 25 with 768.",
