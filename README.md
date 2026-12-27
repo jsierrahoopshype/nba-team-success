@@ -42,26 +42,40 @@ filtered in the browser by `assets/boards.js` from `assets/board.json`), `season
 `how-we-count.html`, `sitemap.xml`, `assets/` (CSS, fonts, headshots, share card, search).
 Internal links are relative; canonical, og:url, og:image and the sitemap use hoopsmatic.com.
 
-## Nightly
+## Current season updates
 
-`.github/workflows/nightly.yml` runs at 11:15 UTC: `scripts/update_current.py` downloads only
-the 2026-27 season (Ramiro's Parquet files; nba-boxscores' season folder once it exists) into
-`data/current.json`; `scripts/daily_story.py` writes the day's "Today in Team Success" story
-(`data/stories.json`, `stories/img/<date>.png`; tonight's schedule from cdn.nba.com, no key); if either
-changed, `scripts/build_site.py --current` rebuilds the hub, the stories, the
-two current-season boards, the active players' pages, A-Z, search and the sitemap. It commits
-only when something changed. `data/sitemap_lastmod.json` keeps each page's content hash, so a
-`<lastmod>` date moves only when that page's content changes.
+Two sources, each on its own clock (`scripts/update_current.py` -> `data/current.json`):
+
+- **Records** (games, scores, dates, team records, with and without): HoopsMatic's Stat Streaks box score
+  export (`scripts/boxscore_export.py`; source: Ball Don't Lie; regular season only; rebuilt around 09:27 UTC).
+  It is checked before use: if it cannot be read, or has fewer games than the site, an earlier date, a cut-off
+  file, a tie or an unknown team, it is refused and the log says why. New games then come from
+  aderoa/nba-boxscores if it has the season, then from Ramiro's play-by-play; else the last good data stays.
+- **On-court numbers** (on/off, last 30 days, starts, bench, close games): Ramiro's lineups and possessions.
+  A player his lineups put on the floor also counts as having played.
+
+`through` is the records date and `courtThrough` the on-court date (the last night his files cover in full);
+`courtMissing` lists the games without lineup data. Those count in records only, never as zeros or bench games,
+and the 30-day on/off window ends on `courtThrough`. The pages show both dates only when they differ.
+
+`watch-and-update.yml` checks both sources every 10 minutes and runs `nightly.yml` when either changes;
+`nightly.yml` also has its own schedule (09:43 UTC for the export, then hourly slots) as a fallback. A run
+updates the data, writes the day's "Last night" list (`scripts/daily_story.py`) and fun facts when a new game
+night arrived, rebuilds the site and commits only when something changed. On-court numbers that arrive later
+do not rewrite that day's list. `data/sitemap_lastmod.json` keeps each page's content hash, so a `<lastmod>`
+date moves only when that page's content changes.
 
 ## Late-data warning
 
-`.github/workflows/stale-check.yml` runs `scripts/stale_check.py` every 2 hours. It compares the site's
-"games through" date with the public schedule CSV and opens one GitHub issue labeled `stale-data`
-(GitHub emails the repo owner) when a game night is still missing at 21:00 UTC the day after (22:00
-Madrid); nights with no games never count. The issue says which nights are missing and whose side is
-late: Ramiro's files have not changed (nothing to fix, the site updates within ~10 minutes of his
-files), our pipeline missed his update (links to both workflows' runs), or his files could not be read.
-No repeat comments while it is open; once the games are live it gets one "Caught up" comment and closes.
+`.github/workflows/stale-check.yml` runs `scripts/stale_check.py` every 2 hours and opens one GitHub issue per
+incident (GitHub emails the repo owner), then comments once and closes it when the data is in:
+
+- **Records late** (label `stale-data`): a game night in the public schedule CSV is still missing at 21:00 UTC the
+  day after (22:00 Madrid); nights with no games never count. The issue says whether the box score export is
+  late, our update refused it, or our own update is late (links to both workflows' runs).
+- **On-court numbers late** (labels `stale-data` + `on-court`): records are fine, but Ramiro's lineups for a game
+  night are still missing at 21:00 UTC three days after it.
+
 A failing check (schedule CSV down) only opens an issue after 12+ hours of failed runs in a row. Test
 by hand: Actions > Late-data check > Run workflow with dry_run, pretend_through and pretend_now.
 GitHub's cron does not fire reliably here, so every watch-and-update run also runs it at the end (job `late-check`).
@@ -114,8 +128,7 @@ Every factual sentence is a template filled from data; the rules are in `docs/st
 
 ## Round 4 (Nov 2026)
 
-- Nightly: four slots a day (11:37, 14:37, 18:37, 23:37 UTC). Ramiro's Parquet files land around
-  13:00-13:30 UTC, after the old single 11:15 slot, and GitHub delays or skips scheduled runs. The
+- Nightly (schedule since replaced, see "Current season updates"): the
   first run of a date writes the story and fun facts; a later run rewrites them only when newer
   games arrive; nothing is committed otherwise. `data/current.json` now carries the season's game
   log (`log`), so "last night" passes come from the games, not from the previous run's totals.

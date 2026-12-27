@@ -39,7 +39,8 @@ def test_redirect_is_followed_with_head_only():
     up = read("scripts/update_current.py")
     assert '"sources": sources' in up and "SS.merged(" in up
     cur = json.loads(read("data/current.json"))
-    assert set(cur["sources"]) == set(SS.FILES) and all(v and v["etag"] for v in cur["sources"].values())
+    assert set(SS.FILES) <= set(cur["sources"]) <= set(SS.FILES) | {"export", "exportRefused"}
+    assert all(v and v["etag"] for v in cur["sources"].values())
 
 
 def test_watcher_workflow_guards():
@@ -57,6 +58,7 @@ def test_watcher_workflow_guards():
     # inputs reach the shell only through env and are cut to digits
     assert "PREV: ${{ inputs.failures || '0' }}" in y and "tr -cd '0-9'" in y
     n = read(".github/workflows/nightly.yml")
+    assert 'cron: "43 9 * * *"' in n                                  # soon after the 09:27 UTC export
     assert "workflow_call:" in n and "workflow_dispatch:" in n and 'cron: "17 12-23,2,5 * * *"' in n
 
 

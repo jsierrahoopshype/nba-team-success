@@ -8,23 +8,27 @@ python scripts/stale_check.py --through 2026-11-25 --now 2026-11-29T03:00:00Z   
 python scripts/stale_check.py --json-out out.json              # also write {state, title, body} for the workflow
 
 A game night D counts once its first game has tipped off and it is after "through". Only regular-season
-game ids (002, NBA Cup group games included) count: they are the games Ramiro's "_regular_" files hold.
+game ids (002, NBA Cup group games included) count: they are the games the box score export holds.
 Nights with no games (Thanksgiving) never count. The site is LATE when some missing night D is past its
-deadline, 21:00 UTC on D+1 (22:00 Madrid the day after; Ramiro usually lands 13:00-14:30 UTC).
+deadline, 21:00 UTC on D+1 (22:00 Madrid the day after; the export is rebuilt around 09:27 UTC).
 
-Whose side is late uses source_stamps.py's HEAD requests (no new fetching code for Ramiro's files):
-  ramiro   his files have not changed since the stamps current.json was built from
-  pipeline his files are newer than current.json: our workflows missed the update
-  unknown  his files could not be read
+Whose side is late (boxscore_export.py's own version check):
+  export   the published export does not have the missing night either
+  refused  it has the night, but our checks refused that version (current.json's "exportRefused")
+  pipeline it has the night and nothing is wrong with it: our workflows missed the update
+  unknown  the export could not be read
 
-Prints one line, OK / LATE / ERROR, then plain-English details. Exits 0 for all three (the workflow
-reads the first line). Every text that reaches the issue body is built from validated dates and parsed
+On-court numbers (Ramiro's files) are checked apart, from current.json's "courtMissing" games. Late ones never
+count as late records. On their own they are reported (COURT) only once a night is still missing 3 days
+after its games: 21:00 UTC on D+3.
+
+Prints one line, OK / LATE / COURT / ERROR, then plain-English details. Exits 0 for all of them (the
+workflow reads the first line). Every text that reaches the issue body is built from validated dates and parsed
 timestamps only, never copied from the CSV or the HTTP headers.
 """
 import argparse
 import csv
 import datetime as dt
-import email.utils
 import io
 import json
 import os
@@ -33,12 +37,13 @@ import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import boxscore_export as BX  # noqa: E402
 import daily_story as DS  # noqa: E402  (SCHEDULE URL, season_slug, nice_md: the same season/date logic)
-import source_stamps as SS  # noqa: E402
 from common import DATA, load_json  # noqa: E402
 
 DEADLINE_HOUR_UTC = 21                    # 21:00 UTC the day after the games
-REGULAR = "002"                           # game_id prefix in Ramiro's "_regular_" files
+COURT_DAYS = 3                            # on-court numbers alone: 21:00 UTC, 3 days after the games
+REGULAR = "002"                           # game_id prefix of regular-season games
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SKIP_STATUS = {"postponed", "cancelled", "canceled"}
 REPO = "https://github.com/jsierrahoopshype/nba-team-success"
@@ -92,9 +97,9 @@ def game_nights(rows):
     return out
 
 
-def deadline(day):
-    """21:00 UTC on the day after the game night."""
-    d = dt.date.fromisoformat(day) + dt.timedelta(days=1)
+def deadline(day, days=1):
+    """21:00 UTC on the day after the game night (or `days` days after it)."""
+    d = dt.date.fromisoformat(day) + dt.timedelta(days=days)
     return dt.datetime(d.year, d.month, d.day, DEADLINE_HOUR_UTC, tzinfo=dt.timezone.utc)
 
 
@@ -115,32 +120,33 @@ def evaluate(through, now, rows):
 
 # ---------- whose side ----------
 
-def whose_side(stored, live):
-    """'ramiro' (his files unchanged since current.json), 'pipeline' (his files are newer) or 'unknown'."""
-    return {"unchanged": "ramiro", "changed": "pipeline"}.get(SS.compare(stored, live), "unknown")
+def whose_side(cur, live, night):
+    """'export', 'refused', 'pipeline' or 'unknown' for a missing game night (see the module notes)."""
+    if not live:
+        return "unknown"
+    if live["through"] < night:
+        return "export"
+    refused = ((cur or {}).get("sources") or {}).get("exportRefused") or {}
+    return "refused" if refused.get("etag") == live["etag"] else "pipeline"
 
 
-def last_changed(stamps):
-    """The newest Last-Modified among the stamps, as an aware datetime (or None)."""
-    best = None
-    for s in (stamps or {}).values():
-        try:
-            d = email.utils.parsedate_to_datetime((s or {}).get("last_modified") or "")
-        except (TypeError, ValueError):
-            continue
-        if d and d.tzinfo and (best is None or d > best):
-            best = d
-    return best
+def court_nights(cur, now):
+    """(nights with games Ramiro's lineups do not have, those past the 3-day limit), from current.json."""
+    dates = {g[0]: g[1] for g in ((cur.get("log") or {}).get("games") or [])}
+    nights = sorted({dates[g] for g in cur.get("courtMissing") or [] if g in dates and DATE_RE.match(dates[g])})
+    return nights, [d for d in nights if now >= deadline(d, COURT_DAYS)]
 
 
 SIDE_TEXT = {
-    "ramiro": ("Ramiro's data is late. Nothing to fix on our side; the site updates within ~10 minutes "
-               "of his files changing."),
-    "pipeline": ("Our pipeline missed his update: Ramiro's files are newer than the data on the site. "
+    "export": ("The Stat Streaks box score export is late: it does not have these games either. Check its nightly "
+               "job (streaks-bdl-nightly.yml in jsierrahoopshype/nba-stat-streaks). The site updates by itself "
+               "once the export has them."),
+    "refused": ("The export has these games, but our update refused it because it looked wrong, so the site keeps "
+                "the last good records. Reason: {why}. Check the Stat Streaks nightly job."),
+    "pipeline": ("Our own update is late: the Stat Streaks box score export already has these games. "
                  "Check the last runs of both workflows:\n" + "\n".join(f"- {u}" for u in RUNS)),
-    "unknown": ("Ramiro's files could not be read right now (the check asks GitHub for their date and got "
-                "no answer), so it is not clear whose side is late. If this stays open, check "
-                "https://github.com/ramirobentes/nba_data/releases by hand."),
+    "unknown": ("The Stat Streaks box score export could not be read right now, so it is not clear whose side is "
+                "late. If this stays open, open " + BX.BASE + "manifest.json by hand."),
 }
 
 
@@ -160,14 +166,20 @@ def join_dates(days):
     return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
-def report(through, now, ev, side, live_changed):
-    """(state, title, body) for a finished evaluation."""
+def report(through, now, ev, side, court=((), ()), why=None, live=None):
+    """(state, title, body) for a finished evaluation. court = court_nights()'s answer."""
+    nights, court_late = court
     if not ev["late"]:
         lines = [f"Games through {DS.nice_md(through)} are on the site."]
         for d, dl, _ in ev["missing"]:
             lines.append(f"Not in yet (normal): {DS.nice_md(d)} games, due by {madrid(dl)}.")
         if not ev["missing"]:
             lines.append("No game night is missing.")
+        if court_late:
+            return court_report(through, now, nights)
+        if nights:
+            lines.append(f"On-court numbers still wait for Ramiro's lineups of {join_dates(nights)} (normal for up "
+                         f"to {COURT_DAYS} days).")
         return "OK", f"Caught up: games through {DS.nice_md(through)} are live ({madrid(now)})", "\n".join(lines)
     title = f"Team Success data is late: games from {join_dates(ev['late'])} not on the site"
     lines = [
@@ -181,9 +193,10 @@ def report(through, now, ev, side, live_changed):
     lines += [
         "",
         "Whose side is late:",
-        SIDE_TEXT[side],
+        SIDE_TEXT[side].format(why=BX.WHY.get(why, "it failed a check")) if side == "refused" else SIDE_TEXT[side],
         "",
-        f"Ramiro's files last changed: {madrid(live_changed)}.",
+        *([f"The export has games through {DS.nice_md(live['through'])}."] if live else []),
+        *([f"On-court numbers also wait for Ramiro's lineups of {join_dates(nights)}."] if nights else []),
         f"Checked at: {madrid(now)}.",
         "",
         f"Live page: {PAGE}",
@@ -192,6 +205,26 @@ def report(through, now, ev, side, live_changed):
         "No more emails are sent while it stays open.",
     ]
     return "LATE", title, "\n".join(lines)
+
+
+def court_report(through, now, nights):
+    """Records are fine; Ramiro's lineups have been missing for 3 days or more."""
+    title = f"Team Success on-court numbers are late: no lineups for the games of {join_dates(nights)}"
+    return "COURT", title, "\n".join([
+        f"Records are fine: games through {DS.nice_md(through)} are on the site.",
+        "",
+        f"On/off, starts, bench and close games are missing the games of {join_dates(nights)}. They come from "
+        "Ramiro's files, which do not have those games yet. The pages say which date those numbers go through.",
+        "",
+        "Nothing to fix on our side: they fill in within ~10 minutes of his files changing. You can check "
+        "https://github.com/ramirobentes/nba_data/releases by hand.",
+        "",
+        f"Checked at: {madrid(now)}.",
+        "",
+        f"Live page: {PAGE}",
+        "",
+        "This issue closes itself with a comment once the numbers are in. No more emails are sent while it stays open.",
+    ])
 
 
 def error_report(now, why):
@@ -210,9 +243,9 @@ def error_report(now, why):
 
 # ---------- main ----------
 
-def run(now, through_override=None, rows=None, live=None):
-    """(state, title, body). rows / live are injectable for tests."""
-    cur = load_json(os.path.join(DATA, "current.json"), {}) or {}
+def run(now, through_override=None, rows=None, live=None, cur=None):
+    """(state, title, body). rows / live (the export's stamp, {} = unreadable) / cur are injectable for tests."""
+    cur = cur or load_json(os.path.join(DATA, "current.json"), {}) or {}
     through = through_override or cur.get("through")
     if not through or not DATE_RE.match(str(through)):
         return error_report(now, "data/current.json has no valid \"through\" date")
@@ -224,12 +257,12 @@ def run(now, through_override=None, rows=None, live=None):
         # never copy fetched text into the body: name the error type only
         return error_report(now, f"the schedule CSV could not be read ({type(e).__name__})")
     ev = evaluate(through, now, rows)
-    side, changed = None, None
+    side = why = None
     if ev["late"]:
-        live = SS.live_stamps() if live is None else live
-        side = whose_side(cur.get("sources"), live)
-        changed = last_changed(live) or last_changed(cur.get("sources"))
-    return report(through, now, ev, side, changed)
+        live = BX.live_stamp() if live is None else live
+        side = whose_side(cur, live, ev["late"][0])
+        why = ((cur.get("sources") or {}).get("exportRefused") or {}).get("why")
+    return report(through, now, ev, side, court_nights(cur, now), why, live or None)
 
 
 def main(argv=None):

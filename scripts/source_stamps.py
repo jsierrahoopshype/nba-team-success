@@ -1,6 +1,7 @@
 # (c) 2026 HoopsMatic. All rights reserved.
-# Team Success: has Ramiro published new current-season files? Fingerprint: hm-ts-7f3a91c2-stamps
-"""HEAD-request Ramiro's current-season Parquet files (the ones update_current.py downloads) and compare
+# Team Success: has either source published new current-season data? Fingerprint: hm-ts-7f3a91c2-stamps
+"""Two sources: HoopsMatic's Stat Streaks box score export (records; boxscore_export.py has its own version
+check) and Ramiro's files (on-court numbers). HEAD-request Ramiro's current-season Parquet files (the ones update_current.py downloads) and compare
 their ETag / Last-Modified with the stamps data/current.json was built from ("sources").
 
 python scripts/source_stamps.py            # print the live stamps as JSON
@@ -16,6 +17,7 @@ import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import boxscore_export as BX  # noqa: E402
 from common import CURRENT_SEASON, DATA, load_json  # noqa: E402
 
 FILES = ("pbp", "lineup_stats", "possessions")      # update_current.py: pbp (games), lineups, possessions
@@ -75,15 +77,21 @@ def merged(stored, live):
     return {t: (live.get(t) or (stored or {}).get(t)) for t in FILES}
 
 
+def combined(*states):
+    """One answer for both sources: 'changed' if either changed, 'unknown' only if neither could be read."""
+    return next((x for x in ("changed", "unchanged") if x in states), "unknown")
+
+
 def main():
-    live = live_stamps()
+    live, export = live_stamps(), BX.live_stamp()
     if "--check" not in sys.argv:
-        print(json.dumps(live, indent=1))
+        print(json.dumps({**live, "export": export}, indent=1))
         return 0
     cur = load_json(os.path.join(DATA, "current.json"), {}) or {}
-    state = compare(cur.get("sources"), live)
+    state = combined(BX.state(cur, export), compare(cur.get("sources"), live))
     for t in FILES:
         print(f"{t}: built from {key((cur.get('sources') or {}).get(t))}, live {key(live[t])}")
+    print(f"export: built from {((cur.get('sources') or {}).get('export') or {}).get('etag')}, live {export}")
     print(state.upper())
     return {"unchanged": 0, "changed": 10}.get(state, 2)
 

@@ -27,8 +27,8 @@ def test_nightly_runs_four_times_and_commits_only_changes():
     y = read(".github/workflows/nightly.yml")
     crons = re.findall(r'cron: "([^"]+)"', y)
     # hourly from 12:17 to 23:17 UTC plus 02:17 and 05:17: Ramiro's update (~13:00-13:30 UTC) is always
-    # followed by several runs, however late GitHub starts them
-    assert crons == ["17 12-23,2,5 * * *"]
+    # followed by several runs, however late GitHub starts them; 09:43 follows the box score export (~09:27 UTC)
+    assert crons == ["43 9 * * *", "17 12-23,2,5 * * *"]
     assert "scripts/fun_facts.py" in y and "git diff --cached --quiet" in y
 
 

@@ -201,6 +201,10 @@ class Site:
         self.d = A.Data(live=True)
         self.through = self.d.through
         self.cur = load_json(os.path.join(DATA, "current.json"), None)
+        # two dates: records (through) and on-court numbers (court: Ramiro's lineups can land days later).
+        # court_late: they differ, so every on-court number says its own date
+        self.court = (self.cur or {}).get("courtThrough", self.through)
+        self.court_late = bool(self.cur) and self.court != self.through
         self.ids = dict(self.d.ids)
         if self.cur:
             for k, v in self.cur.get("newIds", {}).items():
@@ -655,6 +659,16 @@ def season_rows(s, pid, up):
 IN_PROGRESS = '<span class="sub">In progress</span>'
 
 
+def court_date(s):
+    """The date on-court numbers go through, as words ("Dec. 23, 2026")."""
+    return nice_date(s.court) if s.court else "N/A"
+
+
+def has_court(st):
+    """He has at least one game with lineup data in this stint (else his on-court cells are N/A)."""
+    return sum(st["st"]) + sum(st["bn"]) > 0
+
+
 def season_rows_live(s, pid, up):
     """The season in progress as "2026-27 (to date)" rows on top of the season tables: the games-played
     columns from the nightly data (current.json), the final finish and playoffs "In progress"."""
@@ -684,7 +698,7 @@ def season_rows_live(s, pid, up):
                fval(A.pct(st["ow"], st["ol"]))),
             td("Gap", pp(gap), fval(gap), f"mono {cls_gap(gap)}"),
         ]) + "</tr>")
-        if "on" in st:
+        if "on" in st and has_court(st):
             oo = A.onoff({"on": st["on"], "off": st["off"]})
             oc = A.net100(st["on"])
             lineup.append('<tr class="live">' + "".join([
@@ -1332,8 +1346,10 @@ def current_block(s, pid, up):
              ("Team", "His games", "With him", "Without him", "Gap", "On court per 100",
               "On/off per 100", "Started / bench", "Close games")]
     heads, rows = drop_columns(heads, rows, na_columns(heads, rows))
+    court_note = (f" On-court numbers (on court, on/off, started / bench and close games) are through {e(court_date(s))}."
+                  if s.court_late else "")
     return (f"""<section><h2>{season_label(CURRENT_SEASON)} so far</h2>
-<p class="note">Games through {e(nice_date(s.cur['through']))}, the last game in the nightly data. These games are already in his career records above (W{EN}L, win %, W {MINUS} L, with and without, all marked "incl. {season_label(CURRENT_SEASON)}"). Season counts, final finishes and teammate help use completed seasons through {season_label(LAST_COMPLETE)}; {season_label(CURRENT_SEASON)} joins them when the season ends.</p>
+<p class="note">Games through {e(nice_date(s.cur['through']))}, the last game in the nightly data. These games are already in his career records above (W{EN}L, win %, W {MINUS} L, with and without, all marked "incl. {season_label(CURRENT_SEASON)}"). Season counts, final finishes and teammate help use completed seasons through {season_label(LAST_COMPLETE)}; {season_label(CURRENT_SEASON)} joins them when the season ends.{court_note}</p>
 <table class="tt"><thead><tr>""" + "".join(heads) + """</tr></thead><tbody>"""
             + "".join(rows) + "</tbody></table></section>")
 
@@ -2329,6 +2345,7 @@ def player_page(s, pid):
         parts.append(mates_section(s, pid, up))     # first season: right after his own with/without
     if has_hist:
         rows, lineup = season_rows(s, pid, up)
+        live_lineup = bool(s.cur) and any(has_court(x) for x in s.cur["players"].get(pid, []))
         live_note = (f' The {season_label(CURRENT_SEASON)} (to date) row counts games through {e(nice_date(s.through))}; '
                      f'its final finish and playoffs are in progress.' if s.cur and pid in s.cur["players"] else "")
         parts.append(f"""<section><h2 id="cap-seasons">Season by season</h2>
@@ -2336,7 +2353,7 @@ def player_page(s, pid):
 {sortable("cap-seasons", "", SEASON_HEADS, rows, "season")}</section>""")
         if lineup:
             parts.append(f"""<section><h2 id="cap-lineup">On/off, starts and close games</h2>
-<p class="note">From the lineup data, {season_label(RAMIRO_FIRST)} on{(", incl. " + season_label(CURRENT_SEASON) + " through " + e(nice_date(s.through))) if live_note else ""}. On court is the team’s net points per 100 possessions while he is on the floor. On/off is that number minus the team’s net per 100 with him off the floor, a different unit from the win-rate gaps. Started and off the bench are team records in those games; close games are those within 5 points in the last 5 minutes with him on the floor.</p>
+<p class="note">From the lineup data, {season_label(RAMIRO_FIRST)} on{(", incl. " + season_label(CURRENT_SEASON) + " through " + e(court_date(s))) if live_lineup else ""}. On court is the team’s net points per 100 possessions while he is on the floor. On/off is that number minus the team’s net per 100 with him off the floor, a different unit from the win-rate gaps. Started and off the bench are team records in those games; close games are those within 5 points in the last 5 minutes with him on the floor.</p>
 {sortable("cap-lineup", "", LINEUP_HEADS, lineup)}</section>""")
         parts.append(help_table(s, pid, up))
         parts.append(opponents_section(s, pid, up))
@@ -2861,7 +2878,7 @@ def short_day(iso):
 
 def mover_windows(s, baseline):
     """(last-30-days window, baseline label): 'Oct 19-Nov 17' and 'Oct 21-Oct 18' or '2025-26'."""
-    cut, thr, start = s.cur["cutoff30"], s.cur["through"], s.cur["start"]
+    cut, thr, start = s.cur["cutoff30"], s.court or s.through, s.cur["start"]
     first = max(cut, start)
     now = f"{short_day(first)}{EN}{short_day(thr)}"
     if baseline == "earlier":
@@ -2926,7 +2943,9 @@ def board_page(s, key):
         lab = "the rest of the season" if baseline == "earlier" else "2025-26"
         title = f"Last 30 days movers: on/off per 100, {season_label(CURRENT_SEASON)}"
         desc = (f"Biggest change in on/off per 100 possessions over the last 30 days compared with {lab}. "
-                f"From Ramiro's lineup data, updated every morning; games through {nice_date(through) if through else 'N/A'}.")
+                + (f"From Ramiro's lineup data; on-court numbers through {court_date(s)} (records are through {nice_date(through)})."
+                   if s.court_late else
+                   f"From Ramiro's lineup data, updated every morning; games through {nice_date(through) if through else 'N/A'}."))
         note = ("" if baseline == "earlier" else
                 "<p class=\"note\">Early in the season the last 30 days are the whole season, so the comparison is "
                 "with his 2025-26 on/off (any team). It switches to the earlier part of this season once enough "
@@ -3223,7 +3242,7 @@ def hub(s):
 {ww}
 <section><h2>Last 30 days: on/off movers</h2>
 <div class="box"><div class="boxhead">Biggest change in on/off per 100 possessions <a href="lists/on-off-movers.html">full board</a></div><ul class="rows">{''.join(mov)}</ul></div>
-<p class="note">Last 30 days ({mover_windows(s, baseline)[0] if s.cur else ''}) vs {'earlier this season' if baseline == 'earlier' else 'his ' + season_label(LAST_COMPLETE) + ' season'}, with the on-court possessions behind each number. Possession-based: a different unit from the win-rate gaps.</p></section>
+<p class="note">Last 30 days ({mover_windows(s, baseline)[0] if s.cur else ''}) vs {'earlier this season' if baseline == 'earlier' else 'his ' + season_label(LAST_COMPLETE) + ' season'}, with the on-court possessions behind each number.{f" On-court numbers through {e(court_date(s))}." if s.court_late else ""} Possession-based: a different unit from the win-rate gaps.</p></section>
 <section><h2 id="leaderboards">Leaderboards</h2>
 <div class="dgrid three">{board_preview(s, 'career-wins', up)}{board_preview(s, 'wins-minus-losses', up)}{board_preview(s, 'titles', up)}
 {board_preview(s, 'no-allstar-teammate', up)}{list_preview(s, up, 'Bad Luck Index', 'lists/bad-luck.html', bad)}{list_preview(s, up, 'Played for the worst team the most', 'lists/worst-team.html', worst)}
@@ -3283,6 +3302,8 @@ def how_page(s):
     w = au.get("windows", {})
     rk = au.get("rnk", {})
     through = s.cur["through"] if s.cur else None
+    court_note = (f" On-court numbers (on/off, starts, bench and close games) come from another source and are through "
+                  f"{e(court_date(s))}." if s.cur and s.court_late else "")
     sizes = rk.get("league_sizes", {})
     jrows = "".join(
         f"""<tr><td data-l="Season" class="mono">{season_label(r['season'])}</td><td data-l="Team">{e(r['team'])}</td>
@@ -3336,7 +3357,7 @@ def how_page(s):
     body = f"""<header><h1>How we count</h1><p class="subtitle">The rules behind every number in Team Success, traced to the data and code that produce them.</p></header>
 <section class="prose">
 <h2>What each page covers</h2>
-<p><strong>Career records</strong> (W{EN}L, win %, W {MINUS} L, with and without) count every regular season from {season_label(1947)} through {season_label(CURRENT_SEASON)}, with {season_label(CURRENT_SEASON)} games through {e(nice_date(through))}, the last game in the nightly data; the nightly job recomputes them. The same scope applies to every other number counted from games: Best duos, records against each opponent, the "{season_label(CURRENT_SEASON)} (to date)" rows of the season-by-season and on/off tables (final finish and playoffs "In progress"), the winningest player in each franchise, the biggest with/without gaps in a season, and the daily "tonight" items. <strong>Season counts and finishes</strong> (winning seasons, playoff trips, titles, final NBA finish, teammate help) use completed seasons, {season_label(1947)} through {season_label(LAST_COMPLETE)}, because a season in progress has no final finish. The career boards have a "Completed seasons only" option.</p>
+<p><strong>Career records</strong> (W{EN}L, win %, W {MINUS} L, with and without) count every regular season from {season_label(1947)} through {season_label(CURRENT_SEASON)}, with {season_label(CURRENT_SEASON)} games through {e(nice_date(through))}, the last game in the nightly data; the nightly job recomputes them.{court_note} The same scope applies to every other number counted from games: Best duos, records against each opponent, the "{season_label(CURRENT_SEASON)} (to date)" rows of the season-by-season and on/off tables (final finish and playoffs "In progress"), the winningest player in each franchise, the biggest with/without gaps in a season, and the daily "tonight" items. <strong>Season counts and finishes</strong> (winning seasons, playoff trips, titles, final NBA finish, teammate help) use completed seasons, {season_label(1947)} through {season_label(LAST_COMPLETE)}, because a season in progress has no final finish. The career boards have a "Completed seasons only" option.</p>
 <h2 id="ranks">Ranks and scopes</h2>
 <p>Every rank on the site (player cards, boards, the daily list, fun facts, share-card data) comes from the board's own rule: its default view, its qualifying group and standard competition ranking, where equal values share a rank (two players tied for No. 155 both show No. 155, and 155 in a board's rank column) and the next rank skips ahead. Each career number says its scope in a few words: <strong>"{B.SCOPE_LIVE}"</strong> for career records (W{EN}L, win %, W {MINUS} L, with and without), <strong>"{B.SCOPE_DONE}"</strong> for season counts, finishes and teammate help. A link always opens the board in the scope it quotes.</p>
 <h2>Formats</h2>
@@ -3378,11 +3399,11 @@ def how_page(s):
 <li><strong>On/off per 100</strong>: that number minus the team's net points per 100 possessions with him off the floor, in the same games. A different unit from the win-rate gaps.</li>
 <li><strong>Started / bench</strong>: the team's record in games he was in the first five vs games he came off the bench.</li>
 <li><strong>Close games</strong>: games where the margin was 5 points or fewer at some point in the last 5 minutes of the 4th quarter or overtime, and he was on the floor for at least one of those possessions.</li></ul>
-<p>These come from Ramiro Bentes' public lineup and possession data, which starts in {season_label(RAMIRO_FIRST)}. Before that they show N/A.</p>
+<p>These come from Ramiro Bentes' public lineup and possession data, which starts in {season_label(RAMIRO_FIRST)}. Before that they show N/A. This season his files can arrive later than the box scores: a game they do not cover yet counts in the records but is left out of these four numbers (never counted as a zero or as a bench game), and the pages then show the date the on-court numbers go through. The last-30-days window ends on that date.</p>
 <h2>Lists</h2>
 <p>Every list covers regular seasons {season_label(1947)} through {season_label(LAST_COMPLETE)} and has three eras: all-time, since 1976-77 and since 1996-97. "Winning seasons" and "playoff droughts" count the seasons he played, in a row; a season he missed entirely neither breaks nor extends a streak. The Accolade score uses the Teammates Score weights; the formula is on the <a href="lists/bad-luck.html">Bad Luck Index</a> page.</p>
 <h2 id="facts">Fun facts, the daily story and the comparison of the day</h2>
-<p>Every sentence is a template filled from the nightly data, never written by a model. The nightly job runs four times a day; the first run of a date writes that day's fun facts and story, and a later run rewrites them only when newer games arrive. Fun facts (6 to 8 a day) come from six kinds of templates: a player who passed another on the career wins or W {MINUS} L list in the last game date's games; a team's best or worst start through that many games since a given season; a team unbeaten or winless in the games a player played or missed (only with 10+ games played and 8+ missed); tonight's games where an active player has a record of .700+ or .350 or lower against the opponent (20+ games); winning-season streaks and playoff droughts still alive; and title-winning or 60-win-pace teams on this date. Each links to the row that proves it. The same fact never appears two days running, and a streak or on-this-day fact never repeats within 30 days.</p>
+<p>Every sentence is a template filled from the nightly data, never written by a model. The site updates when new box scores or new lineup files are published, with scheduled runs through the day as a backup; the first run of a date writes that day's fun facts and story, and a later run rewrites them only when newer games arrive. Fun facts (6 to 8 a day) come from six kinds of templates: a player who passed another on the career wins or W {MINUS} L list in the last game date's games; a team's best or worst start through that many games since a given season; a team unbeaten or winless in the games a player played or missed (only with 10+ games played and 8+ missed); tonight's games where an active player has a record of .700+ or .350 or lower against the opponent (20+ games); winning-season streaks and playoff droughts still alive; and title-winning or 60-win-pace teams on this date. Each links to the row that proves it. The same fact never appears two days running, and a streak or on-this-day fact never repeats within 30 days.</p>
 <p><strong>Last night in Team Success</strong> lists 4 to 10 noteworthy items from the last game date's games: career wins and W {MINUS} L milestones, a move into the top 25 in career win % (500+ games), passes of notable players (top 100 on that board or a 2+ time All-Star, by players in that board's top 250), franchise-best or worst starts and streaks, with and without splits with 10+ games played and 8+ missed, and notable records against tonight's opponent (15+ games). A night with nothing noteworthy says "Quiet night" and shows three items labeled "From the archive"; when no new games have arrived, the list says which games it covers. The comparison of the day pairs two players from the same era with 300+ games each, at least one of them an All-Star, from a pool of 120 pairs that rotates daily (no pair repeats within 120 days).</p>
 <h2>What is missing or corrected</h2>
 <ul>
@@ -3391,10 +3412,10 @@ def how_page(s):
 <li>Ten neutral-site games (2024-25 and 2025-26) have the missing team and score filled in from the box score.</li>
 <li>2025-26 conference and division finishes are worked out from the records.</li>
 <li>Seasons with no minutes at all: {e(', '.join(season_label(y) for y in groups.get('never', [])))}.</li>
-<li>The current season uses Ramiro's daily lineup data until the box-score archive adds it.</li>
+<li>This season's games, scores and appearances come from the box scores behind HoopsMatic's <a href="https://hoopsmatic.com/streaks-droughts/">Streaks &amp; Droughts</a> pages. If they cannot be read, new games come from the box-score archive or from Ramiro's play-by-play until they are back.</li>
 </ul>
 <h2>Sources</h2>
-<p>Box scores for every game since 1946-47 (Alberto de Roa's nba-boxscores), lineups and possessions since 1996-97 (Ramiro Bentes' nba_data), player names (RS-Stats.csv) and awards (awards.json, through the season in progress) from HoopsMatic's player database, team standings (HoopsMatic). All public.</p>
+<p>Box scores for every game since 1946-47 (Alberto de Roa's nba-boxscores through {season_label(LAST_COMPLETE)}; HoopsMatic's Streaks &amp; Droughts box scores, from Ball Don't Lie, for {season_label(CURRENT_SEASON)}), lineups and possessions since 1996-97 (Ramiro Bentes' nba_data), player names (RS-Stats.csv) and awards (awards.json, through the season in progress) from HoopsMatic's player database, team standings (HoopsMatic). All public.</p>
 </section>"""
     rel = "how-we-count.html"
     return rel, page(rel, "How we count: team records with and without a player | HoopsMatic",
