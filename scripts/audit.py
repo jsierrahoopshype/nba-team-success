@@ -460,8 +460,9 @@ def write_report():
       f"from {c['current_source']}. Shown in its own block and on the daily boards, never added to career totals.")
     P(f"- Why the board said Nov. 16 while Jordan's page said 2025-26: both were right, they describe different scopes. "
       "Jordan's page states the career scope (completed seasons only; 2026-27 is not in any career total until it "
-      "ends). The board is the current season, and its date is the last game in Ramiro's 2026-27 files at the "
-      "last nightly run (games of a US evening land in those files the following day). The copy now names both "
+      "ends). The board is the current season, and its date was the last game in Ramiro's 2026-27 files at the "
+      "last nightly run (games of a US evening land in those files the following day; since Dec. 2026 records come from the "
+      "Stat Streaks box score export and only on-court numbers wait for his files). The copy now names both "
       "scopes on every page: \"Career: 1946-47 to 2025-26 regular seasons. 2026-27: games through <date>, shown "
       "separately.\"")
     P(f"- On/off, starts and close games: {c['ramiro_first']} on. Minutes not kept in "

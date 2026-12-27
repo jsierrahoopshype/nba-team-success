@@ -1,9 +1,11 @@
 # (c) 2026 HoopsMatic. All rights reserved.
 # Team Success late-data warning, hm-ts-7f3a91c2-stale. Every 2 hours, scripts/stale_check.py compares
 # data/current.json's "through" date with the public schedule CSV (the one daily_story.py reads).
-#   LATE  -> one GitHub issue labeled "stale-data" (GitHub emails the repo owner). Never a second issue
-#            or a repeat comment while one is open, so one email per incident.
-#   OK    -> an open "stale-data" issue gets one "Caught up" comment and is closed.
+#   LATE  -> records are late: one GitHub issue labeled "stale-data" (GitHub emails the repo owner). Never a
+#            second issue or a repeat comment while one is open, so one email per incident.
+#   COURT -> records are fine, but on-court numbers (Ramiro's files) have been missing for 3+ days: one issue
+#            labeled "stale-data" + "on-court". An open one never hides a late-records issue.
+#   OK    -> every open "stale-data" issue gets one "Caught up" comment and is closed.
 #   ERROR -> logged only. An issue is opened only when every run for 12+ hours (3 or more in a row)
 #            ended in ERROR, read from this workflow's own run history (the "Record ERROR" step).
 # Read-only on the code; GITHUB_TOKEN only (issues: write, actions: read for the run history).
@@ -89,20 +91,37 @@ jobs:
           title=$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["title"])' "$f")
           # the mention is what makes GitHub email him: nobody watches this repo
           # the POST payload is built as JSON by Python, never by pasting text into a shell command
-          python -c 'import json,os,sys;d=json.load(open(sys.argv[1]));json.dump({"title":d["title"],"body":"@"+os.environ["GITHUB_REPOSITORY_OWNER"]+" "+d["body"],"labels":["stale-data"]},open(sys.argv[2],"w"))' "$f" "$RUNNER_TEMP/issue.json"
+          python -c 'import json,os,sys;d=json.load(open(sys.argv[1]));json.dump({"title":d["title"],"body":"@"+os.environ["GITHUB_REPOSITORY_OWNER"]+" "+d["body"],"labels":["stale-data"]+(["on-court"] if d["state"]=="COURT" else [])},open(sys.argv[2],"w"))' "$f" "$RUNNER_TEMP/issue.json"
 
           if [ "$DRY" = "yes" ]; then
-            open=""
+            open=""; open_court=""
           else
             gh api "repos/$REPO/labels/stale-data" --silent 2>/dev/null || \
               gh api -X POST "repos/$REPO/labels" -f name=stale-data -f color=d93f0b \
                 -f description="Team Success data is late (opened by the late-data check)" --silent
+            gh api "repos/$REPO/labels/on-court" --silent 2>/dev/null || \
+              gh api -X POST "repos/$REPO/labels" -f name=on-court -f color=fbca04 \
+                -f description="Only on-court numbers are late (opened by the late-data check)" --silent
+            # records issues and on-court issues are separate incidents
             open=$(gh api "repos/$REPO/issues?state=open&labels=stale-data&per_page=100" \
+              --jq '.[] | select(.pull_request == null) | select(any(.labels[]; .name == "on-court") | not) | .number')
+            open_court=$(gh api "repos/$REPO/issues?state=open&labels=stale-data,on-court&per_page=100" \
               --jq '.[] | select(.pull_request == null) | .number')
           fi
+          # what is over: everything on OK; a late-records issue once only on-court numbers are late
+          to_close=""
+          if [ "$STATE" = "OK" ]; then to_close="$open $open_court"; fi
+          if [ "$STATE" = "COURT" ]; then to_close="$open"; open="$open_court"; fi
+          for n in $to_close; do
+            done_msg="$title"
+            if [ "$STATE" = "COURT" ]; then done_msg="Caught up: the missing games are on the site. Only on-court numbers are still late (separate issue)."; fi
+            gh api -X POST "repos/$REPO/issues/$n/comments" -f body="$done_msg" --silent
+            gh api -X PATCH "repos/$REPO/issues/$n" -f state=closed --silent
+            echo "Closed issue #$n: $done_msg"
+          done
 
           want_issue=no
-          if [ "$STATE" = "LATE" ]; then
+          if [ "$STATE" = "LATE" ] || [ "$STATE" = "COURT" ]; then
             want_issue=yes
           elif [ "$STATE" = "ERROR" ]; then
             # ERROR runs in a row, newest first, from the completed runs of this workflow and of
@@ -135,13 +154,8 @@ jobs:
               gh api -X POST "repos/$REPO/issues" --input "$RUNNER_TEMP/issue.json" --jq '"Opened issue #\(.number)"'
             fi
           elif [ "$STATE" = "OK" ]; then
-            for n in $open; do
-              gh api -X POST "repos/$REPO/issues/$n/comments" -f body="$title" --silent
-              gh api -X PATCH "repos/$REPO/issues/$n" -f state=closed --silent
-              echo "Closed issue #$n: $title"
-            done
             if [ "$DRY" = "yes" ]; then echo "Dry run: would comment \"$title\" and close any open stale-data issue."; fi
-            [ -n "$open" ] || echo "No open stale-data issue."
+            [ -n "${to_close// /}" ] || echo "No open stale-data issue."
           else
             echo "ERROR logged; no issue yet."
           fi

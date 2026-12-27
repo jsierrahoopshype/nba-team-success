@@ -1,9 +1,10 @@
 # (c) 2026 HoopsMatic. All rights reserved.
 # Team Success watcher, hm-ts-7f3a91c2-watch. GitHub runs scheduled jobs hours late or not at all
-# (Nov 24-25 2026: two runs in ~20 hours), so the site waits for Ramiro's files instead of a clock.
-#   1. watch: every 10 minutes, HEAD-request Ramiro's current-season Parquet files and compare their
-#      ETag / Last-Modified with the stamps data/current.json was built from (scripts/source_stamps.py).
-#      Stops at the first change, or after 5 h 30 min.
+# (Nov 24-25 2026: two runs in ~20 hours), so the site waits for its two sources instead of a clock.
+#   1. watch: every 10 minutes, compare the Stat Streaks box score export (records) and Ramiro's
+#      current-season Parquet files (on-court numbers) with the versions data/current.json was built from
+#      (scripts/source_stamps.py; small files and HEAD requests only). An export that is behind the site, or
+#      a version already refused, is not a change. Stops at the first change, or after 5 h 30 min.
 #   2. update: on a change, the nightly workflow's own steps, once (update, build, tests, commit).
 #   3. again: re-dispatch this workflow with GITHUB_TOKEN (allowed to start workflow_dispatch runs),
 #      so one watcher is always waiting. After 3 failed updates in a row (the new data still did not land)
@@ -44,7 +45,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Poll Ramiro's files every 10 minutes (up to 5 h 30 min)
+      - name: Poll both sources every 10 minutes (up to 5 h 30 min)
         id: poll
         env:
           MINUTES: ${{ inputs.minutes || '330' }}
