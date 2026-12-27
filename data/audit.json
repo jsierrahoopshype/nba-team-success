@@ -4,10 +4,10 @@
    "1946-47",
    "2025-26"
   ],
-  "current_games": 452,
+  "current_games": 465,
   "current_season": "2026-27",
-  "current_source": "Ramiro lineups (nba-boxscores has no 2026-27 data yet)",
-  "current_through": "2026-12-23",
+  "current_source": "Stat Streaks box score export + Ramiro lineups",
+  "current_through": "2026-12-26",
   "minutes_never": [
    1947,
    1948,
@@ -731,10 +731,10 @@
     }
    ]
   },
-  "one_team_games_after_last_appearance": 154161,
-  "one_team_games_before_first_appearance": 127111,
-  "rows_after": 7444,
-  "rows_before": 6734,
+  "one_team_games_after_last_appearance": 154189,
+  "one_team_games_before_first_appearance": 127298,
+  "rows_after": 7447,
+  "rows_before": 6740,
   "rows_traded": 5185,
   "traded_games_between_teams": 48524,
   "zero_missed_careers": 16

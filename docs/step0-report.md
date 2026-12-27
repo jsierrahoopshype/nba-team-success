@@ -6,12 +6,12 @@ Read-only checks on the sources, run before building the pages. Every number bel
 
 | Source | Version used | What we take |
 |---|---|---|
-| aderoa/nba-boxscores | 05efb8f 2026-11-17 | every game and box score, 1946-47 to 2025-26 |
-| jsierrahoopshype/nba-player-data | 0d3d7d7 2026-12-23 | RS-Stats.csv (names), awards.json (honors) |
+| aderoa/nba-boxscores | bdd8472 2026-12-27 | every game and box score, 1946-47 to 2025-26 |
+| jsierrahoopshype/nba-player-data | 456335c 2026-12-27 | RS-Stats.csv (names), awards.json (honors) |
 | jsierrahoopshype/hh-teammates | 2402453 2026-12-01 | accolade weights (`scores`) and the scoring rules |
 | ramirobentes/nbadatar (data in ramirobentes/nba_data releases) | Parquet files of 2026-11-18 | lineups and possessions, 1996-97 on |
-| jsierrahoopshype/nba-headshots | 9d46952d 2026-11-16 | face-fill headshots, team slugs |
-| jsierrahoopshype/nba-career-map | a7f4d78 2026-11-17 | era names cross-check, player slugs |
+| jsierrahoopshype/nba-headshots | 6e1eeb87 2026-12-27 | face-fill headshots, team slugs |
+| jsierrahoopshype/nba-career-map | 23233eb 2026-12-27 | era names cross-check, player slugs |
 | team_standings.csv (attached) | committed as data/team_standings.csv | team records, finish, RNK, playoff finish |
 
 ## team_standings.csv: verified facts
@@ -95,13 +95,13 @@ Also fixed: 10 neutral-site games in 2024-25 and 2025-26 (NBA Cup semifinals, Me
 - Codes we could not map: **none**. Every team-season in the games is in the standings and vice versa.
 - **Bug in nba-boxscores**: its `data/team_codes.json` maps `BOM` to `BAL`. `BOM` (1946-47 to 1949-50) is the St. Louis Bombers (`STB` in the standings), not the Baltimore Bullets. Our map uses STB. Worth fixing upstream; we did not touch that repo.
 - `WAS` means two different franchises: the Washington Capitols (1946-47 to 1950-51, `WSC`) and the Bullets/Wizards (from 1974-75). `DN` (1949-50) is the old Denver Nuggets (`DNN`), not today's.
-- Names checked against nba-career-map `data/nba_team_index.json`: every Career Map era name is used. Names we use that Career Map does not have: Anderson Packers, Chicago Stags, Cleveland Rebels, Detroit Falcons, Indianapolis Jets, Indianapolis Olympians, Los Angeles Clippers, New Orleans/Oklahoma City Hornets, Pittsburgh Ironmen, Providence Steamrollers, Sheboygan Red Skins, St. Louis Bombers, Toronto Huskies, Washington Capitols, Waterloo Hawks. All but two are defunct teams with no Career Map page (their names stay unlinked). "New Orleans/Oklahoma City Hornets" (2005-06, 2006-07) is the name the team used those seasons; Career Map files them under New Orleans Hornets. "Los Angeles Clippers" is used for 1984-85 to 2014-15 and "LA Clippers" from 2015-16 (the team's rebrand); Career Map uses "LA Clippers" throughout. Both still link to the same Career Map team page.
+- Names checked against nba-career-map `data/nba_team_index.json`: every Career Map era name is used. Names we use that Career Map does not have: Anderson Packers, Chicago Stags, Cleveland Rebels, Detroit Falcons, Indianapolis Jets, Indianapolis Olympians, Los Angeles Clippers, Pittsburgh Ironmen, Providence Steamrollers, Sheboygan Red Skins, St. Louis Bombers, Toronto Huskies, Washington Capitols, Waterloo Hawks. All but two are defunct teams with no Career Map page (their names stay unlinked). "New Orleans/Oklahoma City Hornets" (2005-06, 2006-07) is the name the team used those seasons; Career Map files them under New Orleans Hornets. "Los Angeles Clippers" is used for 1984-85 to 2014-15 and "LA Clippers" from 2015-16 (the team's rebrand); Career Map uses "LA Clippers" throughout. Both still link to the same Career Map team page.
 
 ## c. Player identity
 
 Box-score players (personId + name) matched to RS-Stats.csv names per season + franchise, accents and punctuation stripped on both sides. Passes, in order: exact name, name without Jr./Sr./II and birth-year tags, same last name + first initial, the only player on that team-season with that last name (RS-Stats uses nicknames: Johnny Kerr = "Red Kerr", Rod Hundley = "Hot Rod Hundley"), close spelling (similarity 0.85+). A small alias list covers renamed players (Enes Freedom = Enes Kanter, Timothe Luwawu-Cabarrot = Timothe Luwawu).
 
-- Player-team-seasons: **28557 of 28803 matched (99.2%)**.
+- Player-team-seasons: **28570 of 28816 matched (99.2%)**.
 - Players: 5103; with an RS-Stats name: 5056; with a Career Map page under the same slug: 5074.
 - Players with 20+ games and **no RS-Stats name at all: 7**, all 2025-26 rookies missing from RS-Stats (their box-score name is used, and it matches Career Map):
   - Kasparas Jakučionis (53 games, personId 1642857)
@@ -145,7 +145,7 @@ Coverage: lineups for every regular-season game in 30 of 30 seasons. Gaps: 2024-
 
 nba-headshots README (Oct 26 2026): `players/headshots/face-fill/` is "THE HoopsMatic headshot: the face fills the frame, chin just inside the bottom, no neck line, no background. 160x160 transparent WebP, show it in a circle". The newest section, Teammates (hh-teammates `build_teammates.py`), uses exactly those files with this CSS: `.hs{width:72px;height:72px;border-radius:50%;overflow:hidden;object-fit:cover;background:#e8e8ed}` and the player's initials in the same circle when there is no file.
 
-- face-fill files: 1883. Players in Team Success with a photo: **1779 of 5103** (file names are `<NBA personId>-<name>.webp`, and personId is the box-score id, so matching is exact).
+- face-fill files: 1885. Players in Team Success with a photo: **1779 of 5103** (file names are `<NBA personId>-<name>.webp`, and personId is the box-score id, so matching is exact).
 - Teammates loads them from jsierrahoopshype.github.io. The brief forbids third-party requests from the visitor's browser and github.io anywhere, so Team Success **copies the face-fill files it needs into this repo** (`assets/hs/`) and serves them from hoopsmatic.com paths. Same files, same look. Missing photo: an empty circle on light grey (#e8e8ed), never black.
 
 ## Expected results (also in tests/test_step0.py)

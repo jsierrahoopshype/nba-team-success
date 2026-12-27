@@ -1,14 +1,20 @@
 {
  "boards": [
-  "titles",
+  "career-wins",
+  "wins-minus-losses",
+  "winning-seasons",
   "playoff-trips",
   "deepest-run",
+  "average-finish",
+  "no-allstar-teammate",
   "playoff-wins",
-  "combined-wins"
+  "combined-wins",
+  "gap-career"
  ],
- "pending": [],
- "reason": "Dec 2026 rebuild: titles from awards.json and playoff credit only for the team he finished the season with. These boards (and the fun facts' playoff-drought streaks, which read the same playoff rule) changed without any game being played.",
- "types": [
-  "streak"
- ]
+ "pending": [
+  "daily_story",
+  "fun_facts"
+ ],
+ "reason": "Dec 27, 2026 rebuild: nba-boxscores added 700 box score rows it had left out (18 players, 1984-85 to 1995-96: Loy Vaught, Isaac Austin, Ed O'Bannon, Robert Werdann, Marques Johnson, John Coker and single games of 12 others). Ranks on these boards moved without any game being played.",
+ "types": []
 }
