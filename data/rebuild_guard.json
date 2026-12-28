@@ -12,8 +12,7 @@
   "gap-career"
  ],
  "pending": [
-  "daily_story",
-  "fun_facts"
+  "daily_story"
  ],
  "reason": "Dec 27, 2026 rebuild: nba-boxscores added 700 box score rows it had left out (18 players, 1984-85 to 1995-96: Loy Vaught, Isaac Austin, Ed O'Bannon, Robert Werdann, Marques Johnson, John Coker and single games of 12 others). Ranks on these boards moved without any game being played.",
  "types": []

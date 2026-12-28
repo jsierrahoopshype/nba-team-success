@@ -1,207 +1,233 @@
 {
  "against": "2026-12-27|2026-12-26",
  "cutoff": "2026-12-26",
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:29|Team=The Sacramento Kings/k=79/n=29/rec=4–25/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:33|Team=The San Antonio Spurs/n=33/rec=27–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 27–6",
    "parts": [
     [
-     "The Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
      1
     ],
     [
-     " are 4–25 through 29 games, a franchise low in 79 seasons."
+     " keep rolling at 27–6, their best mark after 33 games since "
+    ],
+    [
+     "the 2016-17 San Antonio Spurs",
+     "seasons/2016-17.html#t-SAS",
+     0
+    ],
+    [
+     " (also 27–6)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "SAS",
     2027
    ],
-   "tpl": "start-fr-ever-worst#3",
+   "tpl": "start-fr-since-best#7",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:32|Team=The Milwaukee Bucks/k=59/n=32/rec=5–27/team=the Milwaukee Bucks",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "This is the worst start "
+     "The Milwaukee Bucks are winless in "
     ],
     [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     " have ever had. They're 5–27 through 32 games, the low point in 59 seasons."
+     "' 18 games this season (0–18)."
     ]
    ],
-   "pid": null,
-   "team": [
-    "MIL",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#4",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=cody-williams#p-cody-williams",
-   "key": "split:perfect-with:cody-williams|P=Cody Williams/Tm=The Minnesota Timberwolves/n=14/rec=14–0/tm=the Minnesota Timberwolves",
-   "parts": [
-    [
-     "It's 14–0 for the Minnesota Timberwolves in the games "
-    ],
-    [
-     "Cody Williams",
-     "player/cody-williams.html",
-     1
-    ],
-    [
-     " has played this season, still perfect."
-    ]
-   ],
-   "pid": "1642262",
-   "team": null,
-   "tpl": "split-perfect-with#7",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "parts": [
-    [
-     "The Sacramento Kings are winless in "
-    ],
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
-     1
-    ],
-    [
-     "'s 10 games this season (0–10)."
-    ]
-   ],
-   "pid": "1642284",
+   "pid": "1630579",
    "team": null,
    "tpl": "split-winless-with#5",
    "type": "split"
   },
   {
-   "href": "player/karl-anthony-towns.html?vs=BKN#vs-BKN",
-   "key": "matchup:karl-anthony-towns:BKN|Opp=The Brooklyn Nets/P=Karl-Anthony Towns/a=an/opp=the Brooklyn Nets/pct=85.7%/rec=18–3/tries=only 18 times in 21 tries/won=18 of 21",
+   "href": "player/nikola-jokic.html?vs=IND#vs-IND",
+   "key": "matchup:nikola-jokic:IND|Opp=The Indiana Pacers/P=Nikola Jokic/a=an/opp=the Indiana Pacers/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "parts": [
+    [
+     "Nikola Jokic",
+     "player/nikola-jokic.html",
+     1
+    ],
+    [
+     " has owned the Indiana Pacers, going "
+    ],
+    [
+     "16–4",
+     "player/nikola-jokic.html?vs=IND#vs-IND",
+     0
+    ],
+    [
+     " in his career. They meet again tonight."
+    ]
+   ],
+   "pid": "203999",
+   "team": null,
+   "tpl": "tonight-good#2",
+   "type": "matchup"
+  },
+  {
+   "href": "player/luka-doncic.html?vs=MEM#vs-MEM",
+   "key": "matchup:luka-doncic:MEM|Opp=The Memphis Grizzlies/P=Luka Doncic/a=an/opp=the Memphis Grizzlies/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
    "parts": [
     [
      "History favors "
     ],
     [
-     "Karl-Anthony Towns",
-     "player/karl-anthony-towns.html",
+     "Luka Doncic",
+     "player/luka-doncic.html",
      1
     ],
     [
-     " tonight against the Brooklyn Nets, with his teams at "
+     " tonight against the Memphis Grizzlies, with his teams at "
     ],
     [
-     "18–3",
-     "player/karl-anthony-towns.html?vs=BKN#vs-BKN",
+     "16–4",
+     "player/luka-doncic.html?vs=MEM#vs-MEM",
      0
     ],
     [
      " in the regular season."
     ]
    ],
-   "pid": "1626157",
+   "pid": "1629029",
    "team": null,
    "tpl": "tonight-good#6",
    "type": "matchup"
   },
   {
-   "href": "player/jalen-brunson.html?vs=BKN#vs-BKN",
-   "key": "matchup:jalen-brunson:BKN|Opp=The Brooklyn Nets/P=Jalen Brunson/a=an/opp=the Brooklyn Nets/pct=81.8%/rec=18–4/tries=only 18 times in 22 tries/won=18 of 22",
+   "href": "player/anthony-gill.html#cap-seasons",
+   "key": "streak:drought:anthony-gill|P=Anthony Gill/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "parts": [
     [
-     "Tonight "
+     "No playoffs for "
     ],
     [
-     "Jalen Brunson",
-     "player/jalen-brunson.html",
+     "Anthony Gill",
+     "player/anthony-gill.html",
      1
     ],
     [
-     " sees the Brooklyn Nets again. His teams have won 81.8% of those games ("
-    ],
-    [
-     "18–4",
-     "player/jalen-brunson.html?vs=BKN#vs-BKN",
-     0
-    ],
-    [
-     ")."
-    ]
-   ],
-   "pid": "1628973",
-   "team": null,
-   "tpl": "tonight-good#5",
-   "type": "matchup"
-  },
-  {
-   "href": "player/james-harden.html#cap-seasons",
-   "key": "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
-   "parts": [
-    [
-     "Going back "
-    ],
-    [
-     "10 seasons",
-     "player/james-harden.html#cap-seasons",
-     0
-    ],
-    [
-     " (2016-17 to 2025-26), "
-    ],
-    [
-     "James Harden",
-     "player/james-harden.html",
-     1
-    ],
-    [
-     "'s teams have finished above .500 every time. That's No. 2 among active players."
-    ]
-   ],
-   "pid": "201935",
-   "team": null,
-   "tpl": "career-winning#6",
-   "type": "streak"
-  },
-  {
-   "href": "player/anfernee-simons.html#cap-seasons",
-   "key": "streak:drought:anfernee-simons|P=Anfernee Simons/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
-   "parts": [
-    [
-     "Anfernee Simons",
-     "player/anfernee-simons.html",
-     1
-    ],
-    [
-     " is still waiting for a playoff trip, now "
+     " in his last "
     ],
     [
      "5 seasons",
-     "player/anfernee-simons.html#cap-seasons",
+     "player/anthony-gill.html#cap-seasons",
      0
     ],
     [
-     " without one (2021-22 to 2025-26), No. 7 among active players."
+     " (2021-22 to 2025-26), No. 7 among active players."
     ]
    ],
-   "pid": "1629014",
+   "pid": "1630264",
    "team": null,
-   "tpl": "career-drought#6",
+   "tpl": "career-drought#4",
    "type": "streak"
+  },
+  {
+   "href": "lists/teammate-swings.html#as-draymond-green--stephen-curry",
+   "key": "mates:drop:draymond-green:stephen-curry|P=Draymond Green/Q=Stephen Curry/gap=33.4/o=53–92/op=36.6%/t=565–243/tag=the biggest drop for an active player/tp=69.9%",
+   "parts": [
+    [
+     "Draymond Green",
+     "player/draymond-green.html",
+     1
+    ],
+    [
+     "'s record with "
+    ],
+    [
+     "Stephen Curry",
+     "player/stephen-curry.html",
+     0
+    ],
+    [
+     " is 565–243. Without him it's 53–92, a 33.4-point difference and "
+    ],
+    [
+     "the biggest drop for an active player",
+     "lists/teammate-swings.html#as-draymond-green--stephen-curry",
+     0
+    ],
+    [
+     "."
+    ]
+   ],
+   "pid": "203110",
+   "team": null,
+   "tpl": "mates-drop#6",
+   "type": "mates"
+  },
+  {
+   "href": "player/jayson-tatum.html#mates",
+   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
+   "parts": [
+    [
+     "Jayson Tatum",
+     "player/jayson-tatum.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Sam Hauser",
+     "player/sam-hauser.html",
+     1
+    ],
+    [
+     " have played 273 games together and gone "
+    ],
+    [
+     "205–68 (75.1%)",
+     "player/jayson-tatum.html#mates",
+     0
+    ],
+    [
+     ", No. 3 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "1628369",
+   "team": null,
+   "tpl": "mates-together#0",
+   "type": "mates"
+  },
+  {
+   "href": "seasons/1958-59.html#t-BOS",
+   "key": "onthisday:1959:BOS|AP=A/ap=a/final=52–20/pace=59/rec=22–8/season=1958-59/team=Boston Celtics",
+   "parts": [
+    [
+     "On this date in 1958-59, the eventual champion "
+    ],
+    [
+     "Boston Celtics",
+     "seasons/1958-59.html#t-BOS",
+     1
+    ],
+    [
+     " stood at 22–8. They finished 52–20."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "BOS",
+    1959
+   ],
+   "tpl": "archive-title#4",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -548,6 +574,16 @@
    "matchup:jalen-brunson:BKN|Opp=The Brooklyn Nets/P=Jalen Brunson/a=an/opp=the Brooklyn Nets/pct=81.8%/rec=18–4/tries=only 18 times in 22 tries/won=18 of 22",
    "streak:winning:james-harden|P=James Harden/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
    "streak:drought:anfernee-simons|P=Anfernee Simons/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players"
+  ],
+  "2026-12-28": [
+   "start:best:SAS:33|Team=The San Antonio Spurs/n=33/rec=27–6/team=the San Antonio Spurs/then=the 2016-17 San Antonio Spurs/then_rec=also 27–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=18/rec=0–18/tm=the Milwaukee Bucks",
+   "matchup:nikola-jokic:IND|Opp=The Indiana Pacers/P=Nikola Jokic/a=an/opp=the Indiana Pacers/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "matchup:luka-doncic:MEM|Opp=The Memphis Grizzlies/P=Luka Doncic/a=an/opp=the Memphis Grizzlies/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "streak:drought:anthony-gill|P=Anthony Gill/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "mates:drop:draymond-green:stephen-curry|P=Draymond Green/Q=Stephen Curry/gap=33.4/o=53–92/op=36.6%/t=565–243/tag=the biggest drop for an active player/tp=69.9%",
+   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
+   "onthisday:1959:BOS|AP=A/ap=a/final=52–20/pace=59/rec=22–8/season=1958-59/team=Boston Celtics"
   ]
  }
 }
