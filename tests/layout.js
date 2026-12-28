@@ -262,6 +262,29 @@ server.listen(0, async () => {
       await page.close();
     }
   }
+  // season pages on phones: the first row of every card ("#1 of 11", or the rank to date) stays on one line
+  for (const f of fs.readdirSync(path.join(ROOT, 'seasons')).filter(x => /^\d{4}-\d{2}\.html$/.test(x))) {
+    const page = await browser.newPage({ viewport: { width: 360, height: 900 } });
+    await page.goto(`http://localhost:${port}/seasons/${f}`, { waitUntil: 'load' });
+    for (const w of [360, 390]) {
+      await page.setViewportSize({ width: w, height: 900 });
+      const probs = await page.evaluate(() => {
+        const vs = [...document.querySelectorAll('table.board tbody td:first-child .v')];
+        if (!vs.length) return ['no ranks found'];
+        return vs.filter(v => {
+          const tw = document.createTreeWalker(v, NodeFilter.SHOW_TEXT), tops = new Set();
+          while (tw.nextNode()) {
+            const r = document.createRange(); r.selectNodeContents(tw.currentNode);
+            [...r.getClientRects()].filter(x => x.width).forEach(x => tops.add(Math.round(x.top)));
+          }
+          return tops.size > 1;
+        }).map(v => `"${v.textContent}" splits across lines`);
+      });
+      probs.slice(0, 2).forEach(x => bad.push(`seasons/${f} at ${w}px: ${x}`));
+      n++;
+    }
+    await page.close();
+  }
   // phones (360 and 390): in the teammate section and the swings list no value splits across lines: every number
   // (record, percentage, season, rank, gap) on one line, and a record and its percentage on the same line.
   // In "Playoffs, with and without him" every series and game record ("2–4", "12–6") stays on one line too
