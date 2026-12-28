@@ -58,13 +58,13 @@ No free, allowed source has historical signing, waiver or trade dates, so neithe
 
 ### 2. Games before a one-team player's first appearance count as "without him"
 
-- **Rows affected:** 6,734 player-team-seasons, 127,111 team games. Largest: Jack Haley 1995-96 CHI (81 games); Geert Hammink 1993-94 ORL (81 games); Linton Townes 1984-85 SAS (81 games); Walker Russell Sr 1987-88 DET (81 games); David Wingate 2000-01 OKC (81 games).
+- **Rows affected:** 6,740 player-team-seasons, 127,298 team games. Largest: Jack Haley 1995-96 CHI (81 games); Geert Hammink 1993-94 ORL (81 games); Linton Townes 1984-85 SAS (81 games); Walker Russell Sr 1987-88 DET (81 games); David Wingate 2000-01 OKC (81 games).
 - **Cause:** The proxy window is the whole season for a one-team player. A late signing, a rookie called up in midseason or a return from injury all look the same in box scores.
 - **Fix:** Kept as the labeled proxy (it is the published method). Every row now also carries the appearance-span record (`sw`, `sl`), which excludes these games, and the page shows both with their definitions.
 
 ### 3. Games after a one-team player's last appearance count as "without him" (cuts, season-ending injuries)
 
-- **Rows affected:** 7,444 player-team-seasons, 154,161 team games. Largest: Larry Wright 1981-82 DET (81 games); Walt Wesley 1975-76 LAL (81 games); Stan Washington 1974-75 WAS (81 games); Joao Vianna 1991-92 DAL (81 games); Robert Smith 1980-81 CLE (81 games).
+- **Rows affected:** 7,447 player-team-seasons, 154,189 team games. Largest: Larry Wright 1981-82 DET (81 games); Walt Wesley 1975-76 LAL (81 games); Stan Washington 1974-75 WAS (81 games); Joao Vianna 1991-92 DAL (81 games); Robert Smith 1980-81 CLE (81 games).
 - **Cause:** The window runs to season's end; box scores cannot show the day he was waived.
 - **Fix:** Same as above: proxy kept and labeled, appearance span added.
 
@@ -133,8 +133,8 @@ No free, allowed source has historical signing, waiver or trade dates, so neithe
 ## Coverage, and the Nov. 16 question
 
 - Career numbers: completed seasons, 1946-47 to 2025-26 (box scores + standings).
-- Current season: 2026-27, 452 games through 2026-12-23, from Ramiro lineups (nba-boxscores has no 2026-27 data yet). Shown in its own block and on the daily boards, never added to career totals.
-- Why the board said Nov. 16 while Jordan's page said 2025-26: both were right, they describe different scopes. Jordan's page states the career scope (completed seasons only; 2026-27 is not in any career total until it ends). The board is the current season, and its date is the last game in Ramiro's 2026-27 files at the last nightly run (games of a US evening land in those files the following day). The copy now names both scopes on every page: "Career: 1946-47 to 2025-26 regular seasons. 2026-27: games through <date>, shown separately."
+- Current season: 2026-27, 465 games through 2026-12-26, from Stat Streaks box score export + Ramiro lineups. Shown in its own block and on the daily boards, never added to career totals.
+- Why the board said Nov. 16 while Jordan's page said 2025-26: both were right, they describe different scopes. Jordan's page states the career scope (completed seasons only; 2026-27 is not in any career total until it ends). The board is the current season, and its date was the last game in Ramiro's 2026-27 files at the last nightly run (games of a US evening land in those files the following day; since Dec. 2026 records come from the Stat Streaks box score export and only on-court numbers wait for his files). The copy now names both scopes on every page: "Career: 1946-47 to 2025-26 regular seasons. 2026-27: games through <date>, shown separately."
 - On/off, starts and close games: 1996-97 on. Minutes not kept in 1946-47, 1947-48, 1948-49, 1949-50, 1950-51.
 - Ramiro gaps: 2024-25 regular 1230/1230, playoffs 83/84
 - Play-in games (game type 5) are in neither the regular season nor the playoffs (2020-21: 6, 2021-22: 6, 2022-23: 6, 2023-24: 6, 2024-25: 6, 2025-26: 6).

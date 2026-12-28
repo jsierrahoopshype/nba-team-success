@@ -160,9 +160,11 @@ def test_tonight_uses_the_head_to_head_schedule():
             assert "?vs=" in it["href"] and "#vs-" in it["href"]
             rec = [p for p in it["parts"] if len(p) == 3 and p[1] == it["href"]]
             assert rec, it["key"]
-            w, l = map(int, re.match(r"(\d+)–(\d+)", rec[0][0]).groups())
-            assert w + l >= 15
-            assert it["parts"][0][1].startswith("player/") and it["pid"]
+            # the record reads "17–5", "30 of 37", "only 2 times in 25 tries" or "in none of 25 tries"
+            nums = [int(x) for x in re.findall(r"\d+", rec[0][0])]
+            assert (sum(nums) if "–" in rec[0][0] else nums[-1]) >= 15
+            # his name links to his page, wherever the template puts it in the sentence
+            assert it["pid"] and any(len(p) == 3 and re.fullmatch(r"player/[a-z0-9-]+\.html", p[1]) for p in it["parts"])
 
 
 def test_awards_refresh_runs_only_on_change():

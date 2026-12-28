@@ -469,15 +469,15 @@
   }
  ],
  "headshots": {
-  "face_fill_files": 1883,
+  "face_fill_files": 1885,
   "players": 5103,
   "players_with_photo": 1779
  },
  "identity": {
   "career_map_pages": 5074,
-  "matched": 28557,
+  "matched": 28570,
   "no_rs_name": 47,
-  "player_team_seasons": 28803,
+  "player_team_seasons": 28816,
   "players": 5103,
   "rate": 0.9915,
   "slug_suffixed": [
@@ -2860,7 +2860,6 @@
   "Indianapolis Jets",
   "Indianapolis Olympians",
   "Los Angeles Clippers",
-  "New Orleans/Oklahoma City Hornets",
   "Pittsburgh Ironmen",
   "Providence Steamrollers",
   "Sheboygan Red Skins",
@@ -3352,10 +3351,10 @@
  ],
  "sources": {
   "hh-teammates": "2402453 2026-12-01",
-  "nba-boxscores": "05efb8f 2026-11-17",
-  "nba-career-map": "a7f4d78 2026-11-17",
-  "nba-headshots": "9d46952d 2026-11-16",
-  "nba-player-data": "0d3d7d7 2026-12-23"
+  "nba-boxscores": "bdd8472 2026-12-27",
+  "nba-career-map": "23233eb 2026-12-27",
+  "nba-headshots": "6e1eeb87 2026-12-27",
+  "nba-player-data": "456335c 2026-12-27"
  },
  "standings": {
   "atl_2024_trailing": [

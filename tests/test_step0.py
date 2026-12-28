@@ -178,3 +178,12 @@ def test_traded_player_windows(d):
 def test_season_label():
     assert season_label(1997) == "1996-97"
     assert season_label(2000) == "1999-00"
+
+
+def test_box_rows_added_dec_2026():
+    """nba-boxscores added 700 rows for players it had left out (its PR 3): Loy Vaught's first six seasons."""
+    with open(os.path.join(ROOT, "data", "players.json"), encoding="utf-8") as fh:
+        p = json.load(fh)["919"]["seasons"]
+    got = {x["s"]: (x["f"], x["g"], x["w"], x["l"]) for x in p if x["s"] <= 1996}
+    assert got == {1991: ("LAC", 73, 25, 48), 1992: ("LAC", 79, 44, 35), 1993: ("LAC", 79, 40, 39),
+                   1994: ("LAC", 75, 22, 53), 1995: ("LAC", 80, 16, 64), 1996: ("LAC", 80, 29, 51)}
