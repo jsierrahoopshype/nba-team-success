@@ -345,7 +345,7 @@ details[open]>summary{margin-bottom:.35rem}
 .tt.board td:first-child,.tt.board th:first-child{width:3.2rem}
 /* season pages on phones: that 3.2rem is for the desktop column; in the stacked cards it squeezed "#1 of 11" to
    one character per line, so the first row takes the card's full width like the rows under it */
-@media(max-width:1099px){.tt.board:is([aria-labelledby="cap-season"],[aria-labelledby="cap-live"]) td:first-child{width:auto}}
+@media(max-width:1099px){.tt.board:is([aria-labelledby="cap-season"],[aria-labelledby="cap-live"]) :is(td,th):first-child{width:auto}}
 .tt .tmn .hs{margin-right:.4rem}
 
 /* round 3 (Nov 2026) */
