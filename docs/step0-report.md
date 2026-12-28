@@ -7,7 +7,7 @@ Read-only checks on the sources, run before building the pages. Every number bel
 | Source | Version used | What we take |
 |---|---|---|
 | aderoa/nba-boxscores | bdd8472 2026-12-27 | every game and box score, 1946-47 to 2025-26 |
-| jsierrahoopshype/nba-player-data | 456335c 2026-12-27 | RS-Stats.csv (names), awards.json (honors) |
+| jsierrahoopshype/nba-player-data | 4e5f85e 2026-12-28 | RS-Stats.csv (names), awards.json (honors) |
 | jsierrahoopshype/hh-teammates | 2402453 2026-12-01 | accolade weights (`scores`) and the scoring rules |
 | ramirobentes/nbadatar (data in ramirobentes/nba_data releases) | Parquet files of 2026-11-18 | lineups and possessions, 1996-97 on |
 | jsierrahoopshype/nba-headshots | 6e1eeb87 2026-12-27 | face-fill headshots, team slugs |
