@@ -2,6 +2,328 @@
  "stories": [
   {
    "body": [
+    "The Sacramento Kings are 4–26 through 30 games, a franchise low in 79 seasons.",
+    "In 59 seasons, the Milwaukee Bucks have never been worse through 33 games. They're 5–28.",
+    "The LA Clippers are off to a 6–25 start, the franchise's worst through 31 games since 1998-99 (3–28).",
+    "Big gap for the Minnesota Timberwolves, who are 14–1 with Cody Williams and 7–11 without him (15 played, 18 missed).",
+    "The Minnesota Timberwolves are 2–6 without Joan Beringer and 19–6 with him (25 played, 8 missed).",
+    "The Houston Rockets look like a different team with Bruce Thornton, 15–1 with him and 7–8 without (16 played, 15 missed).",
+    "When Dalton Knecht sits, the New York Knicks are 8–14. When he plays, 8–2 (10 played, 22 missed).",
+    "The Washington Wizards are 10–8 without Tre Mann and 2–13 with him (15 played, 18 missed).",
+    "An odd split for the Indiana Pacers, who are 6–2 without Jarace Walker and 8–16 with him (24 played, 8 missed).",
+    "When Nolan Traore sits, the Brooklyn Nets are 10–8. When he plays, 2–12 (14 played, 18 missed)."
+   ],
+   "cutoff": "2026-12-27",
+   "date": "2026-12-28",
+   "games": 12,
+   "games_date": "2026-12-27",
+   "headline": "Last night in Team Success · Dec. 27 games",
+   "img": "stories/img/2026-12-28.png",
+   "items": [
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:30",
+     "parts": [
+      [
+       "The Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are 4–26 through 30 games, a franchise low in 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#3",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:33",
+     "parts": [
+      [
+       "In 59 seasons, "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have never been worse through 33 games. They're 5–28."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:31",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are off to a 6–25 start, the franchise's worst through 31 games since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–28)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#4",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "Big gap for the Minnesota Timberwolves, who are 14–1 with "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and "
+      ],
+      [
+       "7–11",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without him (15 played, 18 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+     "key": "ww:joan-beringer",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are "
+      ],
+      [
+       "2–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Joan Beringer",
+       "player/joan-beringer.html",
+       1
+      ],
+      [
+       " and 19–6 with him (25 played, 8 missed)."
+      ]
+     ],
+     "pid": "1642866",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+     "key": "ww:bruce-thornton",
+     "parts": [
+      [
+       "The Houston Rockets look like a different team with "
+      ],
+      [
+       "Bruce Thornton",
+       "player/bruce-thornton.html",
+       1
+      ],
+      [
+       ", 15–1 with him and "
+      ],
+      [
+       "7–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+       0
+      ],
+      [
+       " without (16 played, 15 missed)."
+      ]
+     ],
+     "pid": "1643570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=dalton-knecht#p-dalton-knecht",
+     "key": "ww:dalton-knecht",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Dalton Knecht",
+       "player/dalton-knecht.html",
+       1
+      ],
+      [
+       " sits, the New York Knicks are "
+      ],
+      [
+       "8–14",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=dalton-knecht#p-dalton-knecht",
+       0
+      ],
+      [
+       ". When he plays, 8–2 (10 played, 22 missed)."
+      ]
+     ],
+     "pid": "1642261",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#6",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+     "key": "ww:tre-mann",
+     "parts": [
+      [
+       "The Washington Wizards are "
+      ],
+      [
+       "10–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Tre Mann",
+       "player/tre-mann.html",
+       1
+      ],
+      [
+       " and 2–13 with him (15 played, 18 missed)."
+      ]
+     ],
+     "pid": "1630544",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+     "key": "ww:jarace-walker",
+     "parts": [
+      [
+       "An odd split for the Indiana Pacers, who are "
+      ],
+      [
+       "6–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Jarace Walker",
+       "player/jarace-walker.html",
+       1
+      ],
+      [
+       " and 8–16 with him (24 played, 8 missed)."
+      ]
+     ],
+     "pid": "1641716",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#2",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+     "key": "ww:nolan-traore",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Nolan Traore",
+       "player/nolan-traore.html",
+       1
+      ],
+      [
+       " sits, the Brooklyn Nets are "
+      ],
+      [
+       "10–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=nolan-traore#p-nolan-traore",
+       0
+      ],
+      [
+       ". When he plays, 2–12 (14 played, 18 missed)."
+      ]
+     ],
+     "pid": "1642849",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#6",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "cody-williams",
+    "joan-beringer",
+    "bruce-thornton",
+    "dalton-knecht",
+    "tre-mann",
+    "jarace-walker",
+    "nolan-traore"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "The LA Clippers are 6–24 through 30 games. You have to go back to 1998-99 (3–27) to find a start this rough.",
     "Through 30 games, the Atlanta Hawks are 18–12. The last time they started this well was 2015-16 (18–12).",
     "Without Caleb Wilson, the Chicago Bulls are 12–8. With him, 1–10 (11 played, 20 missed).",
