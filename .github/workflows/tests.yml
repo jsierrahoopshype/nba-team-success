@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - run: pip install pytest==8.3.3
+      - run: pip install pytest==9.0.3
       - run: python -m pytest tests/ -q
   layout:
     runs-on: ubuntu-latest
