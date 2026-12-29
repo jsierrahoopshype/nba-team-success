@@ -1,208 +1,124 @@
 {
  "against": "2026-12-28|2026-12-27",
  "cutoff": "2026-12-27",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:31|Team=The Atlanta Hawks/n=31/rec=18–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=19–12",
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "The Sacramento Kings are still looking for a win with "
+    ],
+    [
+     "Alex Karaban",
+     "player/alex-karaban.html",
      1
     ],
     [
-     " keep rolling at 18–13, their best mark after 31 games since "
-    ],
-    [
-     "the 2015-16 Atlanta Hawks",
-     "seasons/2015-16.html#t-ATL",
-     0
-    ],
-    [
-     " (19–12)."
+     " on the floor (0–10)."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#7",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:34|Team=The San Antonio Spurs/n=34/rec=28–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 28–6",
-   "parts": [
-    [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
-     1
-    ],
-    [
-     " are 28–6, their best start through 34 games since "
-    ],
-    [
-     "the 2015-16 San Antonio Spurs",
-     "seasons/2015-16.html#t-SAS",
-     0
-    ],
-    [
-     " (also 28–6)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#0",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=19/rec=0–19/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks are winless in "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     "' 19 games this season (0–19)."
-    ]
-   ],
-   "pid": "1630579",
+   "pid": "1642284",
    "team": null,
-   "tpl": "split-winless-with#5",
+   "tpl": "split-winless-with#4",
    "type": "split"
   },
   {
-   "href": "player/jakob-poeltl.html?vs=NOP#vs-NOP",
-   "key": "matchup:jakob-poeltl:NOP|Opp=The New Orleans Pelicans/P=Jakob Poeltl/a=a/opp=the New Orleans Pelicans/pct=70.8%/rec=17–7/tries=only 17 times in 24 tries/won=17 of 24",
+   "href": "player/derrick-jones.html?vs=MIN#vs-MIN",
+   "key": "matchup:derrick-jones:MIN|Opp=The Minnesota Timberwolves/P=Derrick Jones/a=a/opp=the Minnesota Timberwolves/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
    "parts": [
     [
-     "Jakob Poeltl",
-     "player/jakob-poeltl.html",
+     "Derrick Jones",
+     "player/derrick-jones.html",
      1
     ],
     [
-     " takes on the New Orleans Pelicans tonight, a matchup his teams have won "
+     " faces the Minnesota Timberwolves tonight. His teams are "
     ],
     [
-     "17 of 24",
-     "player/jakob-poeltl.html?vs=NOP#vs-NOP",
+     "7–13",
+     "player/derrick-jones.html?vs=MIN#vs-MIN",
      0
     ],
     [
-     " times."
+     " against them, a 35.0% win rate."
     ]
    ],
-   "pid": "1627751",
+   "pid": "1627884",
    "team": null,
-   "tpl": "tonight-good#4",
+   "tpl": "tonight-bad#0",
    "type": "matchup"
   },
   {
-   "href": "player/deandre-jordan.html?vs=TOR#vs-TOR",
-   "key": "matchup:deandre-jordan:TOR|Opp=The Toronto Raptors/P=DeAndre Jordan/a=a/opp=the Toronto Raptors/pct=32.4%/rec=11–23/tries=only 11 times in 34 tries/won=11 of 34",
+   "href": "player/gabe-vincent.html#cap-seasons",
+   "key": "streak:winning:gabe-vincent|P=Gabe Vincent/n=7 seasons/span=2019-20 to 2025-26/tag=No. 10 among active players",
    "parts": [
     [
-     "Tough matchup for "
+     "Going back "
     ],
     [
-     "DeAndre Jordan",
-     "player/deandre-jordan.html",
-     1
-    ],
-    [
-     " tonight. His teams have gone "
-    ],
-    [
-     "11–23",
-     "player/deandre-jordan.html?vs=TOR#vs-TOR",
+     "7 seasons",
+     "player/gabe-vincent.html#cap-seasons",
      0
     ],
     [
-     " against the Toronto Raptors."
-    ]
-   ],
-   "pid": "201599",
-   "team": null,
-   "tpl": "tonight-bad#1",
-   "type": "matchup"
-  },
-  {
-   "href": "player/nikola-jokic.html#cap-seasons",
-   "key": "streak:winning:nikola-jokic|P=Nikola Jokic/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
-   "parts": [
+     " (2019-20 to 2025-26), "
+    ],
     [
-     "Nikola Jokic",
-     "player/nikola-jokic.html",
+     "Gabe Vincent",
+     "player/gabe-vincent.html",
      1
     ],
     [
-     " has been on a winning team "
-    ],
-    [
-     "9 seasons",
-     "player/nikola-jokic.html#cap-seasons",
-     0
-    ],
-    [
-     " straight (2017-18 to 2025-26), No. 4 among active players."
+     "'s teams have finished above .500 every time. That's No. 10 among active players."
     ]
    ],
-   "pid": "203999",
+   "pid": "1629216",
    "team": null,
-   "tpl": "career-winning#1",
+   "tpl": "career-winning#6",
    "type": "streak"
   },
   {
-   "href": "player/anthony-gill.html#cap-seasons",
-   "key": "streak:drought:anthony-gill|P=Anthony Gill/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "href": "player/micah-potter.html#cap-seasons",
+   "key": "streak:drought:micah-potter|P=Micah Potter/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "parts": [
     [
-     "No playoffs for "
-    ],
-    [
-     "Anthony Gill",
-     "player/anthony-gill.html",
-     1
-    ],
-    [
-     " in his last "
+     "Going back "
     ],
     [
      "5 seasons",
-     "player/anthony-gill.html#cap-seasons",
+     "player/micah-potter.html#cap-seasons",
      0
     ],
     [
-     " (2021-22 to 2025-26), No. 7 among active players."
-    ]
-   ],
-   "pid": "1630264",
-   "team": null,
-   "tpl": "career-drought#4",
-   "type": "streak"
-  },
-  {
-   "href": "lists/teammate-swings.html#as-draymond-green--stephen-curry",
-   "key": "mates:drop:draymond-green:stephen-curry|P=Draymond Green/Q=Stephen Curry/gap=33.4/o=53–92/op=36.6%/t=566–243/tag=the biggest drop for an active player/tp=70.0%",
-   "parts": [
+     " (2021-22 to 2025-26), "
+    ],
     [
-     "Draymond Green",
-     "player/draymond-green.html",
+     "Micah Potter",
+     "player/micah-potter.html",
      1
     ],
     [
-     "'s record with "
+     " hasn't reached the playoffs. That's No. 7 among active players."
+    ]
+   ],
+   "pid": "1630695",
+   "team": null,
+   "tpl": "career-drought#5",
+   "type": "streak"
+  },
+  {
+   "href": "lists/teammate-swings.html#as-jordan-poole--stephen-curry",
+   "key": "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%",
+   "parts": [
+    [
+     "Jordan Poole",
+     "player/jordan-poole.html",
+     1
+    ],
+    [
+     " has won 60.1% of the games he's played alongside "
     ],
     [
      "Stephen Curry",
@@ -210,21 +126,82 @@
      0
     ],
     [
-     " is 566–243. Without him it's 53–92, a 33.4-point difference and "
+     " and 31.5% without him, "
     ],
     [
-     "the biggest drop for an active player",
-     "lists/teammate-swings.html#as-draymond-green--stephen-curry",
+     "the No. 2 drop for an active player",
+     "lists/teammate-swings.html#as-jordan-poole--stephen-curry",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "203110",
+   "pid": "1629673",
    "team": null,
-   "tpl": "mates-drop#6",
+   "tpl": "mates-drop#7",
    "type": "mates"
+  },
+  {
+   "href": "player/jayson-tatum.html#mates",
+   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 273 games side by side, "
+    ],
+    [
+     "Jayson Tatum",
+     "player/jayson-tatum.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Sam Hauser",
+     "player/sam-hauser.html",
+     1
+    ],
+    [
+     " are "
+    ],
+    [
+     "205–68 (75.1%)",
+     "player/jayson-tatum.html#mates",
+     0
+    ],
+    [
+     ". That's No. 3 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "1628369",
+   "team": null,
+   "tpl": "mates-together#2",
+   "type": "mates"
+  },
+  {
+   "href": "seasons/1965-66.html#t-BOS",
+   "key": "onthisday:1966:BOS|AP=A/ap=a/final=54–26/pace=55/rec=23–9/season=1965-66/team=Boston Celtics",
+   "parts": [
+    [
+     "The 1965-66 "
+    ],
+    [
+     "Boston Celtics",
+     "seasons/1965-66.html#t-BOS",
+     1
+    ],
+    [
+     " were 23–9 on this date. They went on to finish 54–26 and win the championship."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "BOS",
+    1966
+   ],
+   "tpl": "archive-title#1",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -581,6 +558,15 @@
    "streak:winning:nikola-jokic|P=Nikola Jokic/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
    "streak:drought:anthony-gill|P=Anthony Gill/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "mates:drop:draymond-green:stephen-curry|P=Draymond Green/Q=Stephen Curry/gap=33.4/o=53–92/op=36.6%/t=566–243/tag=the biggest drop for an active player/tp=70.0%"
+  ],
+  "2026-12-29": [
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
+   "matchup:derrick-jones:MIN|Opp=The Minnesota Timberwolves/P=Derrick Jones/a=a/opp=the Minnesota Timberwolves/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
+   "streak:winning:gabe-vincent|P=Gabe Vincent/n=7 seasons/span=2019-20 to 2025-26/tag=No. 10 among active players",
+   "streak:drought:micah-potter|P=Micah Potter/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%",
+   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
+   "onthisday:1966:BOS|AP=A/ap=a/final=54–26/pace=55/rec=23–9/season=1965-66/team=Boston Celtics"
   ]
  }
 }
