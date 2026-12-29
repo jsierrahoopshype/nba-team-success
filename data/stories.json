@@ -2,6 +2,334 @@
  "stories": [
   {
    "body": [
+    "Derrick White now has a better career win rate than Kevin Johnson (3-time All-Star) at 64.2%, which is No. 52 among players with 500+ games.",
+    "Kyle Anderson moved past Bill Bradley (Hall of Famer), Bill Laimbeer (4-time All-Star), Shai Gilgeous-Alexander (4-time All-Star), Rick Fox and Jim McMillian into No. 219 in career wins minus losses (+135).",
+    "Donte DiVincenzo is up to No. 220 in career wins minus losses at +134, after passing Tim Hardaway (Hall of Famer).",
+    "The Minnesota Timberwolves are 7–11 without Cody Williams and 15–1 with him (16 played, 18 missed).",
+    "Strange but true, the Boston Celtics are 19–2 without Chris Cenac Jr. and 5–6 with him (11 played, 21 missed).",
+    "When Joan Beringer sits, the Minnesota Timberwolves are 3–6. When he plays, 19–6 (25 played, 9 missed).",
+    "Malik Monk's teams have struggled against the Philadelphia 76ers, going 2–16. They play tonight.",
+    "Zach LaVine gets the Philadelphia 76ers tonight. His teams have won only 20.8% of those games (5–19)."
+   ],
+   "cutoff": "2026-12-28",
+   "date": "2026-12-29",
+   "games": 4,
+   "games_date": "2026-12-28",
+   "headline": "Last night in Team Success · Dec. 28 games",
+   "img": "stories/img/2026-12-29.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:kevin-johnson",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Kevin Johnson",
+       "player/kevin-johnson.html",
+       0
+      ],
+      [
+       " (3-time All-Star) at 64.2%, which is "
+      ],
+      [
+       "No. 52",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "kevin-johnson"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=kyle-anderson#p-kyle-anderson",
+     "key": "wl-pass:kyle-anderson:bill-bradley",
+     "parts": [
+      [
+       "Kyle Anderson",
+       "player/kyle-anderson.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Bill Bradley",
+       "player/bill-bradley.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Bill Laimbeer",
+       "player/bill-laimbeer.html",
+       0
+      ],
+      [
+       " (4-time All-Star), "
+      ],
+      [
+       "Shai Gilgeous-Alexander",
+       "player/shai-gilgeous-alexander.html",
+       0
+      ],
+      [
+       " (4-time All-Star), "
+      ],
+      [
+       "Rick Fox",
+       "player/rick-fox.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Jim McMillian",
+       "player/jim-mcmillian.html",
+       0
+      ],
+      [
+       " into "
+      ],
+      [
+       "No. 219",
+       "lists/wins-minus-losses.html?hl=kyle-anderson#p-kyle-anderson",
+       0
+      ],
+      [
+       " in career wins minus losses (+135)."
+      ]
+     ],
+     "passed": [
+      "bill-laimbeer",
+      "rick-fox",
+      "bill-bradley",
+      "jim-mcmillian",
+      "shai-gilgeous-alexander"
+     ],
+     "pid": "203937",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#1",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=donte-divincenzo#p-donte-divincenzo",
+     "key": "wl-pass:donte-divincenzo:tim-hardaway",
+     "parts": [
+      [
+       "Donte DiVincenzo",
+       "player/donte-divincenzo.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 220",
+       "lists/wins-minus-losses.html?hl=donte-divincenzo#p-donte-divincenzo",
+       0
+      ],
+      [
+       " in career wins minus losses at +134, after passing "
+      ],
+      [
+       "Tim Hardaway",
+       "player/tim-hardaway.html",
+       0
+      ],
+      [
+       " (Hall of Famer)."
+      ]
+     ],
+     "passed": [
+      "tim-hardaway"
+     ],
+     "pid": "1628978",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#5",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves are "
+      ],
+      [
+       "7–11",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       " and 15–1 with him (16 played, 18 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "Strange but true, the Boston Celtics are "
+      ],
+      [
+       "19–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       " and 5–6 with him (11 played, 21 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+     "key": "ww:joan-beringer",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Joan Beringer",
+       "player/joan-beringer.html",
+       1
+      ],
+      [
+       " sits, the Minnesota Timberwolves are "
+      ],
+      [
+       "3–6",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+       0
+      ],
+      [
+       ". When he plays, 19–6 (25 played, 9 missed)."
+      ]
+     ],
+     "pid": "1642866",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#6",
+     "type": "ww"
+    },
+    {
+     "href": "player/malik-monk.html?vs=PHI#vs-PHI",
+     "key": "tonight:malik-monk:PHI",
+     "parts": [
+      [
+       "Malik Monk",
+       "player/malik-monk.html",
+       1
+      ],
+      [
+       "'s teams have struggled against the Philadelphia 76ers, going "
+      ],
+      [
+       "2–16",
+       "player/malik-monk.html?vs=PHI#vs-PHI",
+       0
+      ],
+      [
+       ". They play tonight."
+      ]
+     ],
+     "pid": "1628370",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-bad#7",
+     "type": "tonight"
+    },
+    {
+     "href": "player/zach-lavine.html?vs=PHI#vs-PHI",
+     "key": "tonight:zach-lavine:PHI",
+     "parts": [
+      [
+       "Zach LaVine",
+       "player/zach-lavine.html",
+       1
+      ],
+      [
+       " gets the Philadelphia 76ers tonight. His teams have won only 20.8% of those games ("
+      ],
+      [
+       "5–19",
+       "player/zach-lavine.html?vs=PHI#vs-PHI",
+       0
+      ],
+      [
+       ")."
+      ]
+     ],
+     "pid": "203897",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "tonight-bad#4",
+     "type": "tonight"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "derrick-white",
+    "kyle-anderson",
+    "donte-divincenzo",
+    "cody-williams",
+    "chris-cenac-jr",
+    "joan-beringer",
+    "malik-monk",
+    "zach-lavine"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "The Sacramento Kings are 4–26 through 30 games, a franchise low in 79 seasons.",
     "In 59 seasons, the Milwaukee Bucks have never been worse through 33 games. They're 5–28.",
     "The LA Clippers are off to a 6–25 start, the franchise's worst through 31 games since 1998-99 (3–28).",

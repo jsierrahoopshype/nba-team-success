@@ -1,8 +1,56 @@
 {
- "against": "2026-12-28|2026-12-27",
- "cutoff": "2026-12-27",
+ "against": "2026-12-29|2026-12-28",
+ "cutoff": "2026-12-28",
  "date": "2026-12-29",
  "facts": [
+  {
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:30|Team=The Sacramento Kings/k=79/n=30/rec=4–26/team=the Sacramento Kings",
+   "parts": [
+    [
+     "This is the worst start "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
+     1
+    ],
+    [
+     " have ever had. They're 4–26 through 30 games, the low point in 79 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#4",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:33|Team=The Milwaukee Bucks/k=59/n=33/rec=5–28/team=the Milwaukee Bucks",
+   "parts": [
+    [
+     "At 5–28, "
+    ],
+    [
+     "the Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
+     1
+    ],
+    [
+     " are off to the worst 33-game start in franchise history (59 seasons)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#2",
+   "type": "start"
+  },
   {
    "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
    "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
@@ -25,29 +73,61 @@
    "type": "split"
   },
   {
-   "href": "player/derrick-jones.html?vs=MIN#vs-MIN",
-   "key": "matchup:derrick-jones:MIN|Opp=The Minnesota Timberwolves/P=Derrick Jones/a=a/opp=the Minnesota Timberwolves/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
+   "href": "player/norman-powell.html?vs=ATL#vs-ATL",
+   "key": "matchup:norman-powell:ATL|Opp=The Atlanta Hawks/P=Norman Powell/a=a/opp=the Atlanta Hawks/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
    "parts": [
     [
-     "Derrick Jones",
-     "player/derrick-jones.html",
+     "History favors "
+    ],
+    [
+     "Norman Powell",
+     "player/norman-powell.html",
      1
     ],
     [
-     " faces the Minnesota Timberwolves tonight. His teams are "
+     " tonight against the Atlanta Hawks, with his teams at "
     ],
     [
-     "7–13",
-     "player/derrick-jones.html?vs=MIN#vs-MIN",
+     "20–7",
+     "player/norman-powell.html?vs=ATL#vs-ATL",
      0
     ],
     [
-     " against them, a 35.0% win rate."
+     " in the regular season."
     ]
    ],
-   "pid": "1627884",
+   "pid": "1626181",
    "team": null,
-   "tpl": "tonight-bad#0",
+   "tpl": "tonight-good#6",
+   "type": "matchup"
+  },
+  {
+   "href": "player/jrue-holiday.html?vs=BKN#vs-BKN",
+   "key": "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=71.1%/rec=32–13/tries=only 32 times in 45 tries/won=32 of 45",
+   "parts": [
+    [
+     "The Brooklyn Nets have been a good matchup for "
+    ],
+    [
+     "Jrue Holiday",
+     "player/jrue-holiday.html",
+     1
+    ],
+    [
+     ". His teams are "
+    ],
+    [
+     "32–13",
+     "player/jrue-holiday.html?vs=BKN#vs-BKN",
+     0
+    ],
+    [
+     " against them, and they play tonight."
+    ]
+   ],
+   "pid": "201950",
+   "team": null,
+   "tpl": "tonight-good#7",
    "type": "matchup"
   },
   {
@@ -141,67 +221,6 @@
    "team": null,
    "tpl": "mates-drop#7",
    "type": "mates"
-  },
-  {
-   "href": "player/jayson-tatum.html#mates",
-   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
-   "parts": [
-    [
-     "In 273 games side by side, "
-    ],
-    [
-     "Jayson Tatum",
-     "player/jayson-tatum.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " are "
-    ],
-    [
-     "205–68 (75.1%)",
-     "player/jayson-tatum.html#mates",
-     0
-    ],
-    [
-     ". That's No. 3 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628369",
-   "team": null,
-   "tpl": "mates-together#2",
-   "type": "mates"
-  },
-  {
-   "href": "seasons/1965-66.html#t-BOS",
-   "key": "onthisday:1966:BOS|AP=A/ap=a/final=54–26/pace=55/rec=23–9/season=1965-66/team=Boston Celtics",
-   "parts": [
-    [
-     "The 1965-66 "
-    ],
-    [
-     "Boston Celtics",
-     "seasons/1965-66.html#t-BOS",
-     1
-    ],
-    [
-     " were 23–9 on this date. They went on to finish 54–26 and win the championship."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "BOS",
-    1966
-   ],
-   "tpl": "archive-title#1",
-   "type": "onthisday"
   }
  ],
  "history": {
@@ -560,13 +579,14 @@
    "mates:drop:draymond-green:stephen-curry|P=Draymond Green/Q=Stephen Curry/gap=33.4/o=53–92/op=36.6%/t=566–243/tag=the biggest drop for an active player/tp=70.0%"
   ],
   "2026-12-29": [
+   "start:worst:SAC:30|Team=The Sacramento Kings/k=79/n=30/rec=4–26/team=the Sacramento Kings",
+   "start:worst:MIL:33|Team=The Milwaukee Bucks/k=59/n=33/rec=5–28/team=the Milwaukee Bucks",
    "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "matchup:derrick-jones:MIN|Opp=The Minnesota Timberwolves/P=Derrick Jones/a=a/opp=the Minnesota Timberwolves/pct=35.0%/rec=7–13/tries=only 7 times in 20 tries/won=7 of 20",
+   "matchup:norman-powell:ATL|Opp=The Atlanta Hawks/P=Norman Powell/a=a/opp=the Atlanta Hawks/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
+   "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=71.1%/rec=32–13/tries=only 32 times in 45 tries/won=32 of 45",
    "streak:winning:gabe-vincent|P=Gabe Vincent/n=7 seasons/span=2019-20 to 2025-26/tag=No. 10 among active players",
    "streak:drought:micah-potter|P=Micah Potter/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
-   "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%",
-   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=273/rec=205–68 (75.1%)/tag=No. 3 among current teammates with 200+ games",
-   "onthisday:1966:BOS|AP=A/ap=a/final=54–26/pace=55/rec=23–9/season=1965-66/team=Boston Celtics"
+   "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%"
   ]
  }
 }
