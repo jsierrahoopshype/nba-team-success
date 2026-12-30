@@ -2,6 +2,398 @@
  "stories": [
   {
    "body": [
+    "With last night's win, Alex Caruso's teams have 300 wins with him playing. That's No. 863 all-time.",
+    "Joel Embiid now has a better career win rate than Bob Cousy (Hall of Famer) and Jaylen Brown (5-time All-Star) at 65.5%, which is No. 36 among players with 500+ games.",
+    "With a 64.6% career win rate, LeBron James is now ahead of Byron Scott, No. 46 among players with 500+ games.",
+    "Shai Gilgeous-Alexander is up to No. 99 in career win % among players with 500+ games at 62.0%, after passing Will Perdue.",
+    "Tobias Harris climbed past Walter Davis (Hall of Famer), Hersey Hawkins and Taj Gibson on the career wins list. He's now No. 173 with 545.",
+    "The Sacramento Kings are 4–27, the worst start through 31 games in their 79 seasons.",
+    "At 5–29, the Milwaukee Bucks are off to the worst 34-game start in franchise history (59 seasons).",
+    "The LA Clippers are 6–26, their worst start through 32 games since 1998-99 (3–29).",
+    "The Chicago Bulls are 12–8 without Caleb Wilson and 1–11 with him (12 played, 20 missed).",
+    "The Houston Rockets look like a different team with Bruce Thornton, 15–1 with him and 7–9 without (16 played, 16 missed)."
+   ],
+   "cutoff": "2026-12-29",
+   "date": "2026-12-30",
+   "games": 9,
+   "games_date": "2026-12-29",
+   "headline": "Last night in Team Success · Dec. 29 games",
+   "img": "stories/img/2026-12-30.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?hl=alex-caruso#p-alex-caruso",
+     "key": "wins-mark:alex-caruso:300",
+     "parts": [
+      [
+       "With last night's win, "
+      ],
+      [
+       "Alex Caruso",
+       "player/alex-caruso.html",
+       1
+      ],
+      [
+       "'s teams have "
+      ],
+      [
+       "300",
+       "lists/career-wins.html?hl=alex-caruso#p-alex-caruso",
+       0
+      ],
+      [
+       " wins with him playing. That's "
+      ],
+      [
+       "No. 863",
+       "lists/career-wins.html?hl=alex-caruso#p-alex-caruso",
+       0
+      ],
+      [
+       " all-time."
+      ]
+     ],
+     "pid": "1627936",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-mark#3",
+     "type": "wins-mark"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=joel-embiid#p-joel-embiid",
+     "key": "pct-pass:joel-embiid:bob-cousy",
+     "parts": [
+      [
+       "Joel Embiid",
+       "player/joel-embiid.html",
+       1
+      ],
+      [
+       " now has a better career win rate than "
+      ],
+      [
+       "Bob Cousy",
+       "player/bob-cousy.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Jaylen Brown",
+       "player/jaylen-brown.html",
+       0
+      ],
+      [
+       " (5-time All-Star) at 65.5%, which is "
+      ],
+      [
+       "No. 36",
+       "lists/career-wins.html?sort=pct&cg=500&hl=joel-embiid#p-joel-embiid",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "bob-cousy",
+      "jaylen-brown"
+     ],
+     "pid": "203954",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#4",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=lebron-james#p-lebron-james",
+     "key": "pct-pass:lebron-james:byron-scott",
+     "parts": [
+      [
+       "With a 64.6% career win rate, "
+      ],
+      [
+       "LeBron James",
+       "player/lebron-james.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Byron Scott",
+       "player/byron-scott.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "No. 46",
+       "lists/career-wins.html?sort=pct&cg=500&hl=lebron-james#p-lebron-james",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "byron-scott"
+     ],
+     "pid": "2544",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#3",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=shai-gilgeous-alexander#p-shai-gilgeous-alexander",
+     "key": "pct-pass:shai-gilgeous-alexander:will-perdue",
+     "parts": [
+      [
+       "Shai Gilgeous-Alexander",
+       "player/shai-gilgeous-alexander.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 99",
+       "lists/career-wins.html?sort=pct&cg=500&hl=shai-gilgeous-alexander#p-shai-gilgeous-alexander",
+       0
+      ],
+      [
+       " in career win % among players with 500+ games at 62.0%, after passing "
+      ],
+      [
+       "Will Perdue",
+       "player/will-perdue.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "will-perdue"
+     ],
+     "pid": "1628983",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#5",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+     "key": "wins-pass:tobias-harris:walter-davis",
+     "parts": [
+      [
+       "Tobias Harris",
+       "player/tobias-harris.html",
+       1
+      ],
+      [
+       " climbed past "
+      ],
+      [
+       "Walter Davis",
+       "player/walter-davis.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Hersey Hawkins",
+       "player/hersey-hawkins.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Taj Gibson",
+       "player/taj-gibson.html",
+       0
+      ],
+      [
+       " on the career wins list. He's now "
+      ],
+      [
+       "No. 173",
+       "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+       0
+      ],
+      [
+       " with 545."
+      ]
+     ],
+     "passed": [
+      "hersey-hawkins",
+      "taj-gibson",
+      "walter-davis"
+     ],
+     "pid": "202699",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#2",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:31",
+     "parts": [
+      [
+       "The Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " are 4–27, the worst start through 31 games in their 79 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:34",
+     "parts": [
+      [
+       "At 5–29, "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " are off to the worst 34-game start in franchise history (59 seasons)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#2",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:32",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " are 6–26, their worst start through 32 games since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–29)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#0",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "The Chicago Bulls are "
+      ],
+      [
+       "12–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–11 with him (12 played, 20 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+     "key": "ww:bruce-thornton",
+     "parts": [
+      [
+       "The Houston Rockets look like a different team with "
+      ],
+      [
+       "Bruce Thornton",
+       "player/bruce-thornton.html",
+       1
+      ],
+      [
+       ", 15–1 with him and "
+      ],
+      [
+       "7–9",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+       0
+      ],
+      [
+       " without (16 played, 16 missed)."
+      ]
+     ],
+     "pid": "1643570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "alex-caruso",
+    "joel-embiid",
+    "lebron-james",
+    "shai-gilgeous-alexander",
+    "tobias-harris",
+    "caleb-wilson",
+    "bruce-thornton"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Derrick White now has a better career win rate than Kevin Johnson (3-time All-Star) at 64.2%, which is No. 52 among players with 500+ games.",
     "Kyle Anderson moved past Bill Bradley (Hall of Famer), Bill Laimbeer (4-time All-Star), Shai Gilgeous-Alexander (4-time All-Star), Rick Fox and Jim McMillian into No. 219 in career wins minus losses (+135).",
     "Donte DiVincenzo is up to No. 220 in career wins minus losses at +134, after passing Tim Hardaway (Hall of Famer).",

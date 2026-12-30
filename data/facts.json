@@ -1,40 +1,11 @@
 {
- "against": "2026-12-29|2026-12-28",
- "cutoff": "2026-12-28",
+ "against": "2026-12-30|2026-12-29",
+ "cutoff": "2026-12-29",
  "date": "2026-12-30",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:31|Team=The LA Clippers/n=31/rec=6–25/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–28",
-   "parts": [
-    [
-     "The LA Clippers",
-     "seasons/2026-27.html#t-LAC",
-     1
-    ],
-    [
-     " are 6–25, their worst start through 31 games since "
-    ],
-    [
-     "the 1998-99 Los Angeles Clippers",
-     "seasons/1998-99.html#t-LAC",
-     0
-    ],
-    [
-     " (3–28)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAC",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#0",
-   "type": "start"
-  },
-  {
    "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:31|Team=The Atlanta Hawks/n=31/rec=18–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=19–12",
+   "key": "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
    "parts": [
     [
      "The Atlanta Hawks",
@@ -42,7 +13,7 @@
      1
     ],
     [
-     " are 18–13, their best start through 31 games since "
+     " are 19–13, their best start through 32 games since "
     ],
     [
      "the 2015-16 Atlanta Hawks",
@@ -50,7 +21,7 @@
      0
     ],
     [
-     " (19–12)."
+     " (20–12)."
     ]
    ],
    "pid": null,
@@ -62,8 +33,37 @@
    "type": "start"
   },
   {
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:35|Team=The San Antonio Spurs/n=35/rec=29–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 29–6",
+   "parts": [
+    [
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
+     1
+    ],
+    [
+     " are 29–6 through 35 games. You have to go back to "
+    ],
+    [
+     "the 2015-16 San Antonio Spurs",
+     "seasons/2015-16.html#t-SAS",
+     0
+    ],
+    [
+     " (also 29–6) to find a start this good."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#3",
+   "type": "start"
+  },
+  {
    "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=19/rec=0–19/tm=the Milwaukee Bucks",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
    "parts": [
     [
      "The Milwaukee Bucks are winless in "
@@ -74,7 +74,7 @@
      1
     ],
     [
-     "' 19 games this season (0–19)."
+     "' 20 games this season (0–20)."
     ]
    ],
    "pid": "1630579",
@@ -83,61 +83,79 @@
    "type": "split"
   },
   {
-   "href": "player/cj-mccollum.html?vs=CHI#vs-CHI",
-   "key": "matchup:cj-mccollum:CHI|Opp=The Chicago Bulls/P=CJ McCollum/a=a/opp=the Chicago Bulls/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
    "parts": [
     [
-     "Tonight "
-    ],
-    [
-     "CJ McCollum",
-     "player/cj-mccollum.html",
+     "Alex Karaban",
+     "player/alex-karaban.html",
      1
     ],
     [
-     " sees the Chicago Bulls again. His teams have won 70.0% of those games ("
+     " has played 11 games for the Sacramento Kings this season, and they've lost all of them (0–11)."
+    ]
+   ],
+   "pid": "1642284",
+   "team": null,
+   "tpl": "split-winless-with#3",
+   "type": "split"
+  },
+  {
+   "href": "player/miles-bridges.html?vs=PHI#vs-PHI",
+   "key": "matchup:miles-bridges:PHI|Opp=The Philadelphia 76ers/P=Miles Bridges/a=a/opp=the Philadelphia 76ers/pct=9.5%/rec=2–19/tries=only 2 times in 21 tries/won=2 of 21",
+   "parts": [
+    [
+     "History isn't on "
     ],
     [
-     "14–6",
-     "player/cj-mccollum.html?vs=CHI#vs-CHI",
+     "Miles Bridges",
+     "player/miles-bridges.html",
+     1
+    ],
+    [
+     "' side tonight against the Philadelphia 76ers, with his teams at "
+    ],
+    [
+     "2–19",
+     "player/miles-bridges.html?vs=PHI#vs-PHI",
      0
     ],
     [
-     ")."
+     " in the regular season."
     ]
    ],
-   "pid": "203468",
+   "pid": "1628970",
    "team": null,
-   "tpl": "tonight-good#5",
+   "tpl": "tonight-bad#5",
    "type": "matchup"
   },
   {
-   "href": "player/grant-williams.html?vs=ORL#vs-ORL",
-   "key": "matchup:grant-williams:ORL|Opp=The Orlando Magic/P=Grant Williams/a=a/opp=the Orlando Magic/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "href": "player/kawhi-leonard.html?vs=WAS#vs-WAS",
+   "key": "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
    "parts": [
     [
-     "The Orlando Magic have been a good matchup for "
+     "Good sign for "
     ],
     [
-     "Grant Williams",
-     "player/grant-williams.html",
+     "Kawhi Leonard",
+     "player/kawhi-leonard.html",
      1
     ],
     [
-     ". His teams are "
+     " tonight. His teams are "
     ],
     [
-     "14–6",
-     "player/grant-williams.html?vs=ORL#vs-ORL",
+     "18–2",
+     "player/kawhi-leonard.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against them, and they play tonight."
+     " against the Washington Wizards."
     ]
    ],
-   "pid": "1629684",
+   "pid": "202695",
    "team": null,
-   "tpl": "tonight-good#7",
+   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
@@ -201,43 +219,6 @@
    "pid": "1628398",
    "team": null,
    "tpl": "mates-drop#2",
-   "type": "mates"
-  },
-  {
-   "href": "player/jayson-tatum.html#mates",
-   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
-   "parts": [
-    [
-     "In 274 games side by side, "
-    ],
-    [
-     "Jayson Tatum",
-     "player/jayson-tatum.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " are "
-    ],
-    [
-     "206–68 (75.2%)",
-     "player/jayson-tatum.html#mates",
-     0
-    ],
-    [
-     ". That's No. 3 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628369",
-   "team": null,
-   "tpl": "mates-together#2",
    "type": "mates"
   }
  ],
@@ -607,14 +588,14 @@
    "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%"
   ],
   "2026-12-30": [
-   "start:worst:LAC:31|Team=The LA Clippers/n=31/rec=6–25/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–28",
-   "start:best:ATL:31|Team=The Atlanta Hawks/n=31/rec=18–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=19–12",
-   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=19/rec=0–19/tm=the Milwaukee Bucks",
-   "matchup:cj-mccollum:CHI|Opp=The Chicago Bulls/P=CJ McCollum/a=a/opp=the Chicago Bulls/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
-   "matchup:grant-williams:ORL|Opp=The Orlando Magic/P=Grant Williams/a=a/opp=the Orlando Magic/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
+   "start:best:SAS:35|Team=The San Antonio Spurs/n=35/rec=29–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 29–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
+   "matchup:miles-bridges:PHI|Opp=The Philadelphia 76ers/P=Miles Bridges/a=a/opp=the Philadelphia 76ers/pct=9.5%/rec=2–19/tries=only 2 times in 21 tries/won=2 of 21",
+   "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
    "streak:winning:brook-lopez|P=Brook Lopez/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
-   "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%",
-   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games"
+   "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%"
   ]
  }
 }
