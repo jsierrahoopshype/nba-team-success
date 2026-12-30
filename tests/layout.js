@@ -81,8 +81,8 @@ function textProblems(checkWrap) {
       if (lg) {
         const r = document.createRange(); r.selectNodeContents(tn);
         const first = [...r.getClientRects()].filter(x => x.width)[0];
-        const L = lg.getBoundingClientRect();
-        if (first && !same([L.top, L.bottom], [first.top, first.bottom])) bad.push(`logo not on the name's line (${text})`);
+        const L = lg.getBoundingClientRect();   // no box: the closed phone line leaves the logo out
+        if (first && L.width && !same([L.top, L.bottom], [first.top, first.bottom])) bad.push(`logo not on the name's line (${text})`);
       }
     });
   }
@@ -297,6 +297,8 @@ server.listen(0, async () => {
       for (const tab of ['g', 'gap']) {
         const btn = await page.$(`#mates .msort button[data-k="${tab}"]`);
         if (btn) await btn.click();
+        // phones show one line per teammate: open every one, so all its numbers are on screen
+        await page.evaluate(() => document.querySelectorAll('#mates .lnb[aria-expanded="false"]').forEach(b => b.click()));
         const probs = await page.evaluate(() => {
           const out = [], lines = rs => new Set([...rs].filter(x => x.width > 0).map(x => Math.round(x.top))).size;
           const roots = [...document.querySelectorAll('#mates, ol.swl, table[aria-labelledby="cap-po"] span.mono')];
