@@ -1,225 +1,243 @@
 {
  "against": "2026-12-29|2026-12-28",
  "cutoff": "2026-12-28",
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:30|Team=The Sacramento Kings/k=79/n=30/rec=4–26/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:31|Team=The LA Clippers/n=31/rec=6–25/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–28",
    "parts": [
     [
-     "This is the worst start "
-    ],
-    [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "The LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " have ever had. They're 4–26 through 30 games, the low point in 79 seasons."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAC",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#4",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:33|Team=The Milwaukee Bucks/k=59/n=33/rec=5–28/team=the Milwaukee Bucks",
-   "parts": [
-    [
-     "At 5–28, "
+     " are 6–25, their worst start through 31 games since "
     ],
     [
-     "the Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
-     1
-    ],
-    [
-     " are off to the worst 33-game start in franchise history (59 seasons)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "MIL",
-    2027
-   ],
-   "tpl": "start-fr-ever-worst#2",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=10/rec=0–10/tm=the Sacramento Kings",
-   "parts": [
-    [
-     "The Sacramento Kings are still looking for a win with "
-    ],
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
-     1
-    ],
-    [
-     " on the floor (0–10)."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#4",
-   "type": "split"
-  },
-  {
-   "href": "player/norman-powell.html?vs=ATL#vs-ATL",
-   "key": "matchup:norman-powell:ATL|Opp=The Atlanta Hawks/P=Norman Powell/a=a/opp=the Atlanta Hawks/pct=74.1%/rec=20–7/tries=only 20 times in 27 tries/won=20 of 27",
-   "parts": [
-    [
-     "History favors "
-    ],
-    [
-     "Norman Powell",
-     "player/norman-powell.html",
-     1
-    ],
-    [
-     " tonight against the Atlanta Hawks, with his teams at "
-    ],
-    [
-     "20–7",
-     "player/norman-powell.html?vs=ATL#vs-ATL",
+     "the 1998-99 Los Angeles Clippers",
+     "seasons/1998-99.html#t-LAC",
      0
     ],
     [
-     " in the regular season."
+     " (3–28)."
     ]
    ],
-   "pid": "1626181",
+   "pid": null,
+   "team": [
+    "LAC",
+    2027
+   ],
+   "tpl": "start-fr-since-worst#0",
+   "type": "start"
+  },
+  {
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:31|Team=The Atlanta Hawks/n=31/rec=18–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=19–12",
+   "parts": [
+    [
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
+     1
+    ],
+    [
+     " are 18–13, their best start through 31 games since "
+    ],
+    [
+     "the 2015-16 Atlanta Hawks",
+     "seasons/2015-16.html#t-ATL",
+     0
+    ],
+    [
+     " (19–12)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "ATL",
+    2027
+   ],
+   "tpl": "start-fr-since-best#0",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=19/rec=0–19/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "The Milwaukee Bucks are winless in "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     "' 19 games this season (0–19)."
+    ]
+   ],
+   "pid": "1630579",
    "team": null,
-   "tpl": "tonight-good#6",
+   "tpl": "split-winless-with#5",
+   "type": "split"
+  },
+  {
+   "href": "player/cj-mccollum.html?vs=CHI#vs-CHI",
+   "key": "matchup:cj-mccollum:CHI|Opp=The Chicago Bulls/P=CJ McCollum/a=a/opp=the Chicago Bulls/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "parts": [
+    [
+     "Tonight "
+    ],
+    [
+     "CJ McCollum",
+     "player/cj-mccollum.html",
+     1
+    ],
+    [
+     " sees the Chicago Bulls again. His teams have won 70.0% of those games ("
+    ],
+    [
+     "14–6",
+     "player/cj-mccollum.html?vs=CHI#vs-CHI",
+     0
+    ],
+    [
+     ")."
+    ]
+   ],
+   "pid": "203468",
+   "team": null,
+   "tpl": "tonight-good#5",
    "type": "matchup"
   },
   {
-   "href": "player/jrue-holiday.html?vs=BKN#vs-BKN",
-   "key": "matchup:jrue-holiday:BKN|Opp=The Brooklyn Nets/P=Jrue Holiday/a=a/opp=the Brooklyn Nets/pct=71.1%/rec=32–13/tries=only 32 times in 45 tries/won=32 of 45",
+   "href": "player/grant-williams.html?vs=ORL#vs-ORL",
+   "key": "matchup:grant-williams:ORL|Opp=The Orlando Magic/P=Grant Williams/a=a/opp=the Orlando Magic/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
    "parts": [
     [
-     "The Brooklyn Nets have been a good matchup for "
+     "The Orlando Magic have been a good matchup for "
     ],
     [
-     "Jrue Holiday",
-     "player/jrue-holiday.html",
+     "Grant Williams",
+     "player/grant-williams.html",
      1
     ],
     [
      ". His teams are "
     ],
     [
-     "32–13",
-     "player/jrue-holiday.html?vs=BKN#vs-BKN",
+     "14–6",
+     "player/grant-williams.html?vs=ORL#vs-ORL",
      0
     ],
     [
      " against them, and they play tonight."
     ]
    ],
-   "pid": "201950",
+   "pid": "1629684",
    "team": null,
    "tpl": "tonight-good#7",
    "type": "matchup"
   },
   {
-   "href": "player/gabe-vincent.html#cap-seasons",
-   "key": "streak:winning:gabe-vincent|P=Gabe Vincent/n=7 seasons/span=2019-20 to 2025-26/tag=No. 10 among active players",
+   "href": "player/brook-lopez.html#cap-seasons",
+   "key": "streak:winning:brook-lopez|P=Brook Lopez/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
    "parts": [
     [
-     "Going back "
-    ],
-    [
-     "7 seasons",
-     "player/gabe-vincent.html#cap-seasons",
-     0
-    ],
-    [
-     " (2019-20 to 2025-26), "
-    ],
-    [
-     "Gabe Vincent",
-     "player/gabe-vincent.html",
+     "Brook Lopez",
+     "player/brook-lopez.html",
      1
     ],
     [
-     "'s teams have finished above .500 every time. That's No. 10 among active players."
+     " keeps landing on winners, "
+    ],
+    [
+     "8 seasons",
+     "player/brook-lopez.html#cap-seasons",
+     0
+    ],
+    [
+     " in a row (2018-19 to 2025-26), No. 6 among active players."
     ]
    ],
-   "pid": "1629216",
+   "pid": "201572",
    "team": null,
-   "tpl": "career-winning#6",
+   "tpl": "career-winning#7",
    "type": "streak"
   },
   {
-   "href": "player/micah-potter.html#cap-seasons",
-   "key": "streak:drought:micah-potter|P=Micah Potter/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
+   "href": "lists/teammate-swings.html#as-kyle-kuzma--lebron-james",
+   "key": "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%",
    "parts": [
     [
-     "Going back "
+     "With "
     ],
     [
-     "5 seasons",
-     "player/micah-potter.html#cap-seasons",
+     "LeBron James",
+     "player/lebron-james.html",
      0
     ],
     [
-     " (2021-22 to 2025-26), "
+     ", "
     ],
     [
-     "Micah Potter",
-     "player/micah-potter.html",
+     "Kyle Kuzma",
+     "player/kyle-kuzma.html",
      1
     ],
     [
-     " hasn't reached the playoffs. That's No. 7 among active players."
-    ]
-   ],
-   "pid": "1630695",
-   "team": null,
-   "tpl": "career-drought#5",
-   "type": "streak"
-  },
-  {
-   "href": "lists/teammate-swings.html#as-jordan-poole--stephen-curry",
-   "key": "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%",
-   "parts": [
-    [
-     "Jordan Poole",
-     "player/jordan-poole.html",
-     1
+     "'s teams win 66.2% of the time. Without him, 37.8%. That 28.5-point gap is "
     ],
     [
-     " has won 60.1% of the games he's played alongside "
-    ],
-    [
-     "Stephen Curry",
-     "player/stephen-curry.html",
-     0
-    ],
-    [
-     " and 31.5% without him, "
-    ],
-    [
-     "the No. 2 drop for an active player",
-     "lists/teammate-swings.html#as-jordan-poole--stephen-curry",
+     "the No. 3 drop for an active player",
+     "lists/teammate-swings.html#as-kyle-kuzma--lebron-james",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1629673",
+   "pid": "1628398",
    "team": null,
-   "tpl": "mates-drop#7",
+   "tpl": "mates-drop#2",
+   "type": "mates"
+  },
+  {
+   "href": "player/jayson-tatum.html#mates",
+   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 274 games side by side, "
+    ],
+    [
+     "Jayson Tatum",
+     "player/jayson-tatum.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Sam Hauser",
+     "player/sam-hauser.html",
+     1
+    ],
+    [
+     " are "
+    ],
+    [
+     "206–68 (75.2%)",
+     "player/jayson-tatum.html#mates",
+     0
+    ],
+    [
+     ". That's No. 3 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "1628369",
+   "team": null,
+   "tpl": "mates-together#2",
    "type": "mates"
   }
  ],
@@ -587,6 +605,16 @@
    "streak:winning:gabe-vincent|P=Gabe Vincent/n=7 seasons/span=2019-20 to 2025-26/tag=No. 10 among active players",
    "streak:drought:micah-potter|P=Micah Potter/n=5 seasons/span=2021-22 to 2025-26/tag=No. 7 among active players",
    "mates:drop:jordan-poole:stephen-curry|P=Jordan Poole/Q=Stephen Curry/gap=28.7/o=28–61/op=31.5%/t=98–65/tag=the No. 2 drop for an active player/tp=60.1%"
+  ],
+  "2026-12-30": [
+   "start:worst:LAC:31|Team=The LA Clippers/n=31/rec=6–25/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–28",
+   "start:best:ATL:31|Team=The Atlanta Hawks/n=31/rec=18–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=19–12",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=19/rec=0–19/tm=the Milwaukee Bucks",
+   "matchup:cj-mccollum:CHI|Opp=The Chicago Bulls/P=CJ McCollum/a=a/opp=the Chicago Bulls/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "matchup:grant-williams:ORL|Opp=The Orlando Magic/P=Grant Williams/a=a/opp=the Orlando Magic/pct=70.0%/rec=14–6/tries=only 14 times in 20 tries/won=14 of 20",
+   "streak:winning:brook-lopez|P=Brook Lopez/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
+   "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%",
+   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games"
   ]
  }
 }
