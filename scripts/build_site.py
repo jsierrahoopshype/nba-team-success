@@ -1100,8 +1100,27 @@ def mates_section(s, pid, up):
 <p class="note">His {len(rows)} teammates with the most regular-season games together. "Together" is the team's record in the games both played for it; "Without him" is the team's record in the games {e(name)} played for that team while the teammate was on it (between the teammate's first and last game for the team, the appearance span) and the teammate did not play. Fewer than {TM.TOO_FEW_WITHOUT} games without him: no gap. Games through {e(nice_date(s.through))}. <a href="{up}how-we-count.html#teammates">How we count</a>.</p>
 <div class="seg msort" role="group" aria-label="Sort teammates" hidden><button type="button" class="pill" data-k="g" aria-pressed="true">Most games together</button><button type="button" class="pill" data-k="gap" aria-pressed="false">Biggest gap</button></div>
 <ol class="mates">{"".join(rows)}</ol>
-<h2 class="msw"><a href="{up}lists/{SWINGS_KEY}.html">{SWINGS_TITLE}</a></h2>
-<script src="{up}assets/mates.js" defer></script></section>"""
+{player_swings(s, pid, up)}<script src="{up}assets/mates.js" defer></script></section>"""
+
+
+def player_swings(s, pid, up):
+    """Player page: his pairs in the "Biggest teammate swings" list, either way round, biggest drop
+    first. Nothing, heading included, for a player without any. No rank is shown: it moves with other
+    players' games, and the nightly run rebuilds only the pages the season touches."""
+    if getattr(s, "_swings_of", None) is None:
+        s._swings_of = {}
+        for x in swings_rows(s):
+            for who in x[:2]:
+                s._swings_of.setdefault(who, []).append(x)
+    rows = "".join(prow(s, a, up, f'without {s.plink(b, up)} · {pct1(TM.pct(r["t"]))} → {pct1(TM.pct(r["o"]))}',
+                        f'{100 * TM.gap(r):.1f}<small>points lower</small>', None, "down")
+                   for a, b, r, _, _ in s._swings_of.get(pid, []))
+    if not rows:
+        return ""
+    return f"""<h2 class="msw"><a href="{up}lists/{SWINGS_KEY}.html">{SWINGS_TITLE}</a></h2>
+<p class="note">Pairs in the list with {e(s.ids[pid]["name"])}: the team's win % in their games together, and in the games the first one played without the other.</p>
+<div class="box"><ul class="rows msr">{rows}</ul></div>
+"""
 
 
 def mate_rows_json(s, pid, rows):
