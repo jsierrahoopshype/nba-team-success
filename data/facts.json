@@ -1,225 +1,209 @@
 {
  "against": "2026-12-30|2026-12-29",
  "cutoff": "2026-12-29",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
+   "href": "player/derrick-white.html?vs=CHI#vs-CHI",
+   "key": "matchup:derrick-white:CHI|Opp=The Chicago Bulls/P=Derrick White/a=a/opp=the Chicago Bulls/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "Derrick White",
+     "player/derrick-white.html",
      1
     ],
     [
-     " are 19–13, their best start through 32 games since "
+     " takes on the Chicago Bulls tonight, a matchup his teams have won "
     ],
     [
-     "the 2015-16 Atlanta Hawks",
-     "seasons/2015-16.html#t-ATL",
+     "17 of 23",
+     "player/derrick-white.html?vs=CHI#vs-CHI",
      0
     ],
     [
-     " (20–12)."
+     " times."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#0",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:35|Team=The San Antonio Spurs/n=35/rec=29–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 29–6",
-   "parts": [
-    [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
-     1
-    ],
-    [
-     " are 29–6 through 35 games. You have to go back to "
-    ],
-    [
-     "the 2015-16 San Antonio Spurs",
-     "seasons/2015-16.html#t-SAS",
-     0
-    ],
-    [
-     " (also 29–6) to find a start this good."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#3",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks are winless in "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     "' 20 games this season (0–20)."
-    ]
-   ],
-   "pid": "1630579",
+   "pid": "1628401",
    "team": null,
-   "tpl": "split-winless-with#5",
-   "type": "split"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
-   "parts": [
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
-     1
-    ],
-    [
-     " has played 11 games for the Sacramento Kings this season, and they've lost all of them (0–11)."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#3",
-   "type": "split"
-  },
-  {
-   "href": "player/miles-bridges.html?vs=PHI#vs-PHI",
-   "key": "matchup:miles-bridges:PHI|Opp=The Philadelphia 76ers/P=Miles Bridges/a=a/opp=the Philadelphia 76ers/pct=9.5%/rec=2–19/tries=only 2 times in 21 tries/won=2 of 21",
-   "parts": [
-    [
-     "History isn't on "
-    ],
-    [
-     "Miles Bridges",
-     "player/miles-bridges.html",
-     1
-    ],
-    [
-     "' side tonight against the Philadelphia 76ers, with his teams at "
-    ],
-    [
-     "2–19",
-     "player/miles-bridges.html?vs=PHI#vs-PHI",
-     0
-    ],
-    [
-     " in the regular season."
-    ]
-   ],
-   "pid": "1628970",
-   "team": null,
-   "tpl": "tonight-bad#5",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
-   "href": "player/kawhi-leonard.html?vs=WAS#vs-WAS",
-   "key": "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
+   "href": "player/mitchell-robinson.html?vs=CHI#vs-CHI",
+   "key": "matchup:mitchell-robinson:CHI|Opp=The Chicago Bulls/P=Mitchell Robinson/a=a/opp=the Chicago Bulls/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
    "parts": [
     [
-     "Good sign for "
-    ],
-    [
-     "Kawhi Leonard",
-     "player/kawhi-leonard.html",
+     "Mitchell Robinson",
+     "player/mitchell-robinson.html",
      1
     ],
     [
-     " tonight. His teams are "
+     "'s teams are "
     ],
     [
-     "18–2",
-     "player/kawhi-leonard.html?vs=WAS#vs-WAS",
+     "15–6",
+     "player/mitchell-robinson.html?vs=CHI#vs-CHI",
      0
     ],
     [
-     " against the Washington Wizards."
+     " against the Chicago Bulls, who they play tonight."
     ]
    ],
-   "pid": "202695",
+   "pid": "1629011",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-good#1",
    "type": "matchup"
   },
   {
-   "href": "player/brook-lopez.html#cap-seasons",
-   "key": "streak:winning:brook-lopez|P=Brook Lopez/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
+   "href": "player/rudy-gobert.html#cap-seasons",
+   "key": "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
    "parts": [
     [
-     "Brook Lopez",
-     "player/brook-lopez.html",
+     "Rudy Gobert",
+     "player/rudy-gobert.html",
      1
     ],
     [
-     " keeps landing on winners, "
+     " has been on a winning team "
     ],
     [
-     "8 seasons",
-     "player/brook-lopez.html#cap-seasons",
+     "10 seasons",
+     "player/rudy-gobert.html#cap-seasons",
      0
     ],
     [
-     " in a row (2018-19 to 2025-26), No. 6 among active players."
+     " straight (2016-17 to 2025-26), No. 2 among active players."
     ]
    ],
-   "pid": "201572",
+   "pid": "203497",
    "team": null,
-   "tpl": "career-winning#7",
+   "tpl": "career-winning#1",
    "type": "streak"
   },
   {
-   "href": "lists/teammate-swings.html#as-kyle-kuzma--lebron-james",
-   "key": "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%",
+   "href": "player/lauri-markkanen.html#cap-seasons",
+   "key": "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
    "parts": [
     [
-     "With "
+     "Every one of "
     ],
     [
-     "LeBron James",
-     "player/lebron-james.html",
-     0
-    ],
-    [
-     ", "
-    ],
-    [
-     "Kyle Kuzma",
-     "player/kyle-kuzma.html",
+     "Lauri Markkanen",
+     "player/lauri-markkanen.html",
      1
     ],
     [
-     "'s teams win 66.2% of the time. Without him, 37.8%. That 28.5-point gap is "
+     "'s last "
     ],
     [
-     "the No. 3 drop for an active player",
-     "lists/teammate-swings.html#as-kyle-kuzma--lebron-james",
+     "9 seasons",
+     "player/lauri-markkanen.html#cap-seasons",
+     0
+    ],
+    [
+     " has ended without a playoff trip (2017-18 to 2025-26), the longest active drought."
+    ]
+   ],
+   "pid": "1628374",
+   "team": null,
+   "tpl": "career-drought#7",
+   "type": "streak"
+  },
+  {
+   "href": "lists/teammate-swings.html#as-zeke-nnaji--nikola-jokic",
+   "key": "mates:drop:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/gap=28.1/o=19–26/op=42.2%/t=185–78/tag=the No. 4 drop for an active player/tp=70.3%",
+   "parts": [
+    [
+     "Zeke Nnaji",
+     "player/zeke-nnaji.html",
+     1
+    ],
+    [
+     "'s record with "
+    ],
+    [
+     "Nikola Jokic",
+     "player/nikola-jokic.html",
+     0
+    ],
+    [
+     " is 185–78. Without him it's 19–26, a 28.1-point difference and "
+    ],
+    [
+     "the No. 4 drop for an active player",
+     "lists/teammate-swings.html#as-zeke-nnaji--nikola-jokic",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1628398",
+   "pid": "1630192",
    "team": null,
-   "tpl": "mates-drop#2",
+   "tpl": "mates-drop#6",
    "type": "mates"
+  },
+  {
+   "href": "player/jayson-tatum.html#mates",
+   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
+   "parts": [
+    [
+     "In 274 games side by side, "
+    ],
+    [
+     "Jayson Tatum",
+     "player/jayson-tatum.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Sam Hauser",
+     "player/sam-hauser.html",
+     1
+    ],
+    [
+     " are "
+    ],
+    [
+     "206–68 (75.2%)",
+     "player/jayson-tatum.html#mates",
+     0
+    ],
+    [
+     ". That's No. 3 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "1628369",
+   "team": null,
+   "tpl": "mates-together#2",
+   "type": "mates"
+  },
+  {
+   "href": "seasons/1971-72.html#t-LAL",
+   "key": "onthisday:1972:LAL|AP=A/ap=a/final=69–13/pace=69/rec=36–3/season=1971-72/team=Los Angeles Lakers",
+   "parts": [
+    [
+     "On this date in 1971-72, the eventual champion "
+    ],
+    [
+     "Los Angeles Lakers",
+     "seasons/1971-72.html#t-LAL",
+     1
+    ],
+    [
+     " stood at 36–3. They finished 69–13."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "LAL",
+    1972
+   ],
+   "tpl": "archive-title#4",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -596,6 +580,15 @@
    "matchup:kawhi-leonard:WAS|Opp=The Washington Wizards/P=Kawhi Leonard/a=a/opp=the Washington Wizards/pct=90.0%/rec=18–2/tries=only 18 times in 20 tries/won=18 of 20",
    "streak:winning:brook-lopez|P=Brook Lopez/n=8 seasons/span=2018-19 to 2025-26/tag=No. 6 among active players",
    "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%"
+  ],
+  "2026-12-31": [
+   "matchup:derrick-white:CHI|Opp=The Chicago Bulls/P=Derrick White/a=a/opp=the Chicago Bulls/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
+   "matchup:mitchell-robinson:CHI|Opp=The Chicago Bulls/P=Mitchell Robinson/a=a/opp=the Chicago Bulls/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
+   "mates:drop:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/gap=28.1/o=19–26/op=42.2%/t=185–78/tag=the No. 4 drop for an active player/tp=70.3%",
+   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
+   "onthisday:1972:LAL|AP=A/ap=a/final=69–13/pace=69/rec=36–3/season=1971-72/team=Los Angeles Lakers"
   ]
  }
 }
