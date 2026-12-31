@@ -2,6 +2,424 @@
  "stories": [
   {
    "body": [
+    "Last night moved Georges Niang past Karl Malone (Hall of Famer) in career win %. He's at 64.5%, No. 48 among players with 500+ games.",
+    "Derrick White climbed to No. 51 in career win % (64.3%) among players with 500+ games, ahead of Donovan Mitchell (7-time All-Star).",
+    "Sam Hauser now sits No. 142 in career wins minus losses at +169, ahead of Dwyane Wade (Hall of Famer) and Wes Unseld (Hall of Famer).",
+    "Isaiah Joe passed Reggie Miller (Hall of Famer), George Mikan (Hall of Famer), Rashard Lewis, Derrick McKey and Danny Ferry and is now No. 181 in career wins minus losses (+146).",
+    "With Bruce Thornton, the Houston Rockets are 15–1. Without him, 7–10 (16 played, 17 missed).",
+    "Strange but true, the Chicago Bulls are 12–8 without Caleb Wilson and 1–12 with him (13 played, 20 missed).",
+    "An odd split for the Washington Wizards, who are 10–8 without Tre Mann and 2–14 with him (16 played, 18 missed).",
+    "When Zach Collins sits, the Chicago Bulls are 8–4. When he plays, 5–16 (21 played, 12 missed).",
+    "The New York Knicks are 8–2 when Dalton Knecht plays and 9–14 when he doesn't (10 played, 23 missed).",
+    "The Boston Celtics are 6–6 when Chris Cenac Jr. plays and 19–2 when he doesn't (12 played, 21 missed)."
+   ],
+   "cutoff": "2026-12-30",
+   "date": "2026-12-31",
+   "games": 6,
+   "games_date": "2026-12-30",
+   "headline": "Last night in Team Success · Dec. 30 games",
+   "img": "stories/img/2026-12-31.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+     "key": "pct-pass:georges-niang:karl-malone",
+     "parts": [
+      [
+       "Last night moved "
+      ],
+      [
+       "Georges Niang",
+       "player/georges-niang.html",
+       1
+      ],
+      [
+       " past "
+      ],
+      [
+       "Karl Malone",
+       "player/karl-malone.html",
+       0
+      ],
+      [
+       " (Hall of Famer) in career win %. He's at 64.5%, "
+      ],
+      [
+       "No. 48",
+       "lists/career-wins.html?sort=pct&cg=500&hl=georges-niang#p-georges-niang",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "karl-malone"
+     ],
+     "pid": "1627777",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#6",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:donovan-mitchell",
+     "parts": [
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 51",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " in career win % (64.3%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       0
+      ],
+      [
+       " (7-time All-Star)."
+      ]
+     ],
+     "passed": [
+      "donovan-mitchell"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=sam-hauser#p-sam-hauser",
+     "key": "wl-pass:sam-hauser:dwyane-wade",
+     "parts": [
+      [
+       "Sam Hauser",
+       "player/sam-hauser.html",
+       1
+      ],
+      [
+       " now sits "
+      ],
+      [
+       "No. 142",
+       "lists/wins-minus-losses.html?hl=sam-hauser#p-sam-hauser",
+       0
+      ],
+      [
+       " in career wins minus losses at +169, ahead of "
+      ],
+      [
+       "Dwyane Wade",
+       "player/dwyane-wade.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Wes Unseld",
+       "player/wes-unseld.html",
+       0
+      ],
+      [
+       " (Hall of Famer)."
+      ]
+     ],
+     "passed": [
+      "dwyane-wade",
+      "wes-unseld"
+     ],
+     "pid": "1630573",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#7",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=isaiah-joe#p-isaiah-joe",
+     "key": "wl-pass:isaiah-joe:reggie-miller",
+     "parts": [
+      [
+       "Isaiah Joe",
+       "player/isaiah-joe.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Reggie Miller",
+       "player/reggie-miller.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "George Mikan",
+       "player/george-mikan.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Rashard Lewis",
+       "player/rashard-lewis.html",
+       0
+      ],
+      [
+       ", "
+      ],
+      [
+       "Derrick McKey",
+       "player/derrick-mckey.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Danny Ferry",
+       "player/danny-ferry.html",
+       0
+      ],
+      [
+       " and is now "
+      ],
+      [
+       "No. 181",
+       "lists/wins-minus-losses.html?hl=isaiah-joe#p-isaiah-joe",
+       0
+      ],
+      [
+       " in career wins minus losses (+146)."
+      ]
+     ],
+     "passed": [
+      "reggie-miller",
+      "rashard-lewis",
+      "derrick-mckey",
+      "danny-ferry",
+      "george-mikan"
+     ],
+     "pid": "1630198",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#0",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+     "key": "ww:bruce-thornton",
+     "parts": [
+      [
+       "With "
+      ],
+      [
+       "Bruce Thornton",
+       "player/bruce-thornton.html",
+       1
+      ],
+      [
+       ", the Houston Rockets are 15–1. Without him, "
+      ],
+      [
+       "7–10",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+       0
+      ],
+      [
+       " (16 played, 17 missed)."
+      ]
+     ],
+     "pid": "1643570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#3",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+     "key": "ww:caleb-wilson",
+     "parts": [
+      [
+       "Strange but true, the Chicago Bulls are "
+      ],
+      [
+       "12–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=caleb-wilson#p-caleb-wilson",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Caleb Wilson",
+       "player/caleb-wilson.html",
+       1
+      ],
+      [
+       " and 1–12 with him (13 played, 20 missed)."
+      ]
+     ],
+     "pid": "1643410",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#5",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+     "key": "ww:tre-mann",
+     "parts": [
+      [
+       "An odd split for the Washington Wizards, who are "
+      ],
+      [
+       "10–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Tre Mann",
+       "player/tre-mann.html",
+       1
+      ],
+      [
+       " and 2–14 with him (16 played, 18 missed)."
+      ]
+     ],
+     "pid": "1630544",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#2",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+     "key": "ww:zach-collins",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Zach Collins",
+       "player/zach-collins.html",
+       1
+      ],
+      [
+       " sits, the Chicago Bulls are "
+      ],
+      [
+       "8–4",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=zach-collins#p-zach-collins",
+       0
+      ],
+      [
+       ". When he plays, 5–16 (21 played, 12 missed)."
+      ]
+     ],
+     "pid": "1628380",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#6",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=dalton-knecht#p-dalton-knecht",
+     "key": "ww:dalton-knecht",
+     "parts": [
+      [
+       "The New York Knicks are 8–2 when "
+      ],
+      [
+       "Dalton Knecht",
+       "player/dalton-knecht.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "9–14",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=dalton-knecht#p-dalton-knecht",
+       0
+      ],
+      [
+       " when he doesn't (10 played, 23 missed)."
+      ]
+     ],
+     "pid": "1642261",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#1",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+     "key": "ww:chris-cenac-jr",
+     "parts": [
+      [
+       "The Boston Celtics are 6–6 when "
+      ],
+      [
+       "Chris Cenac Jr.",
+       "player/chris-cenac-jr.html",
+       1
+      ],
+      [
+       " plays and "
+      ],
+      [
+       "19–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=chris-cenac-jr#p-chris-cenac-jr",
+       0
+      ],
+      [
+       " when he doesn't (12 played, 21 missed)."
+      ]
+     ],
+     "pid": "1643416",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#1",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "georges-niang",
+    "derrick-white",
+    "sam-hauser",
+    "isaiah-joe",
+    "bruce-thornton",
+    "caleb-wilson",
+    "tre-mann",
+    "zach-collins",
+    "dalton-knecht",
+    "chris-cenac-jr"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "With last night's win, Alex Caruso's teams have 300 wins with him playing. That's No. 863 all-time.",
     "Joel Embiid now has a better career win rate than Bob Cousy (Hall of Famer) and Jaylen Brown (5-time All-Star) at 65.5%, which is No. 36 among players with 500+ games.",
     "With a 64.6% career win rate, LeBron James is now ahead of Byron Scott, No. 46 among players with 500+ games.",

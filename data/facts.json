@@ -1,58 +1,106 @@
 {
- "against": "2026-12-30|2026-12-29",
- "cutoff": "2026-12-29",
+ "against": "2026-12-31|2026-12-30",
+ "cutoff": "2026-12-30",
  "date": "2026-12-31",
  "facts": [
   {
-   "href": "player/derrick-white.html?vs=CHI#vs-CHI",
-   "key": "matchup:derrick-white:CHI|Opp=The Chicago Bulls/P=Derrick White/a=a/opp=the Chicago Bulls/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:31|Team=The Sacramento Kings/k=79/n=31/rec=4–27/team=the Sacramento Kings",
    "parts": [
     [
-     "Derrick White",
-     "player/derrick-white.html",
+     "This is the worst start "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
      1
     ],
     [
-     " takes on the Chicago Bulls tonight, a matchup his teams have won "
-    ],
-    [
-     "17 of 23",
-     "player/derrick-white.html?vs=CHI#vs-CHI",
-     0
-    ],
-    [
-     " times."
+     " have ever had. They're 4–27 through 31 games, the low point in 79 seasons."
     ]
    ],
-   "pid": "1628401",
-   "team": null,
-   "tpl": "tonight-good#4",
-   "type": "matchup"
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#4",
+   "type": "start"
   },
   {
-   "href": "player/mitchell-robinson.html?vs=CHI#vs-CHI",
-   "key": "matchup:mitchell-robinson:CHI|Opp=The Chicago Bulls/P=Mitchell Robinson/a=a/opp=the Chicago Bulls/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "href": "seasons/2026-27.html#t-MIL",
+   "key": "start:worst:MIL:34|Team=The Milwaukee Bucks/k=59/n=34/rec=5–29/team=the Milwaukee Bucks",
    "parts": [
     [
-     "Mitchell Robinson",
-     "player/mitchell-robinson.html",
+     "The Milwaukee Bucks",
+     "seasons/2026-27.html#t-MIL",
+     1
+    ],
+    [
+     " have never been here before. They're 5–29 through 34 games, their worst start in 59 seasons."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "MIL",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#6",
+   "type": "start"
+  },
+  {
+   "href": "player/jarred-vanderbilt.html?vs=NOP#vs-NOP",
+   "key": "matchup:jarred-vanderbilt:NOP|Opp=The New Orleans Pelicans/P=Jarred Vanderbilt/a=a/opp=the New Orleans Pelicans/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "parts": [
+    [
+     "Jarred Vanderbilt",
+     "player/jarred-vanderbilt.html",
      1
     ],
     [
      "'s teams are "
     ],
     [
-     "15–6",
-     "player/mitchell-robinson.html?vs=CHI#vs-CHI",
+     "17–5",
+     "player/jarred-vanderbilt.html?vs=NOP#vs-NOP",
      0
     ],
     [
-     " against the Chicago Bulls, who they play tonight."
+     " against the New Orleans Pelicans, who they play tonight."
     ]
    ],
-   "pid": "1629011",
+   "pid": "1629020",
    "team": null,
    "tpl": "tonight-good#1",
+   "type": "matchup"
+  },
+  {
+   "href": "player/luka-doncic.html?vs=NOP#vs-NOP",
+   "key": "matchup:luka-doncic:NOP|Opp=The New Orleans Pelicans/P=Luka Doncic/a=a/opp=the New Orleans Pelicans/pct=75.0%/rec=21–7/tries=only 21 times in 28 tries/won=21 of 28",
+   "parts": [
+    [
+     "History favors "
+    ],
+    [
+     "Luka Doncic",
+     "player/luka-doncic.html",
+     1
+    ],
+    [
+     " tonight against the New Orleans Pelicans, with his teams at "
+    ],
+    [
+     "21–7",
+     "player/luka-doncic.html?vs=NOP#vs-NOP",
+     0
+    ],
+    [
+     " in the regular season."
+    ]
+   ],
+   "pid": "1629029",
+   "team": null,
+   "tpl": "tonight-good#6",
    "type": "matchup"
   },
   {
@@ -146,10 +194,10 @@
   },
   {
    "href": "player/jayson-tatum.html#mates",
-   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
+   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=275/rec=207–68 (75.3%)/tag=No. 3 among current teammates with 200+ games",
    "parts": [
     [
-     "In 274 games side by side, "
+     "In 275 games side by side, "
     ],
     [
      "Jayson Tatum",
@@ -168,7 +216,7 @@
      " are "
     ],
     [
-     "206–68 (75.2%)",
+     "207–68 (75.3%)",
      "player/jayson-tatum.html#mates",
      0
     ],
@@ -180,30 +228,6 @@
    "team": null,
    "tpl": "mates-together#2",
    "type": "mates"
-  },
-  {
-   "href": "seasons/1971-72.html#t-LAL",
-   "key": "onthisday:1972:LAL|AP=A/ap=a/final=69–13/pace=69/rec=36–3/season=1971-72/team=Los Angeles Lakers",
-   "parts": [
-    [
-     "On this date in 1971-72, the eventual champion "
-    ],
-    [
-     "Los Angeles Lakers",
-     "seasons/1971-72.html#t-LAL",
-     1
-    ],
-    [
-     " stood at 36–3. They finished 69–13."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAL",
-    1972
-   ],
-   "tpl": "archive-title#4",
-   "type": "onthisday"
   }
  ],
  "history": {
@@ -582,13 +606,14 @@
    "mates:drop:kyle-kuzma:lebron-james|P=Kyle Kuzma/Q=LeBron James/gap=28.5/o=17–28/op=37.8%/t=102–52/tag=the No. 3 drop for an active player/tp=66.2%"
   ],
   "2026-12-31": [
-   "matchup:derrick-white:CHI|Opp=The Chicago Bulls/P=Derrick White/a=a/opp=the Chicago Bulls/pct=73.9%/rec=17–6/tries=only 17 times in 23 tries/won=17 of 23",
-   "matchup:mitchell-robinson:CHI|Opp=The Chicago Bulls/P=Mitchell Robinson/a=a/opp=the Chicago Bulls/pct=71.4%/rec=15–6/tries=only 15 times in 21 tries/won=15 of 21",
+   "start:worst:SAC:31|Team=The Sacramento Kings/k=79/n=31/rec=4–27/team=the Sacramento Kings",
+   "start:worst:MIL:34|Team=The Milwaukee Bucks/k=59/n=34/rec=5–29/team=the Milwaukee Bucks",
+   "matchup:jarred-vanderbilt:NOP|Opp=The New Orleans Pelicans/P=Jarred Vanderbilt/a=a/opp=the New Orleans Pelicans/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "matchup:luka-doncic:NOP|Opp=The New Orleans Pelicans/P=Luka Doncic/a=a/opp=the New Orleans Pelicans/pct=75.0%/rec=21–7/tries=only 21 times in 28 tries/won=21 of 28",
    "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
    "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
    "mates:drop:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/gap=28.1/o=19–26/op=42.2%/t=185–78/tag=the No. 4 drop for an active player/tp=70.3%",
-   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=274/rec=206–68 (75.2%)/tag=No. 3 among current teammates with 200+ games",
-   "onthisday:1972:LAL|AP=A/ap=a/final=69–13/pace=69/rec=36–3/season=1971-72/team=Los Angeles Lakers"
+   "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=275/rec=207–68 (75.3%)/tag=No. 3 among current teammates with 200+ games"
   ]
  }
 }
