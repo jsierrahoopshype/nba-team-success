@@ -1,232 +1,230 @@
 {
  "against": "2026-12-31|2026-12-30",
  "cutoff": "2026-12-30",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-SAC",
-   "key": "start:worst:SAC:31|Team=The Sacramento Kings/k=79/n=31/rec=4–27/team=the Sacramento Kings",
+   "href": "seasons/2026-27.html#t-LAC",
+   "key": "start:worst:LAC:32|Team=The LA Clippers/n=32/rec=6–26/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–29",
    "parts": [
     [
-     "This is the worst start "
+     "It's been a rough start for "
     ],
     [
-     "the Sacramento Kings",
-     "seasons/2026-27.html#t-SAC",
+     "the LA Clippers",
+     "seasons/2026-27.html#t-LAC",
      1
     ],
     [
-     " have ever had. They're 4–27 through 31 games, the low point in 79 seasons."
+     ", who are 6–26 through 32 games, their worst since "
+    ],
+    [
+     "the 1998-99 Los Angeles Clippers",
+     "seasons/1998-99.html#t-LAC",
+     0
+    ],
+    [
+     " (3–29)."
     ]
    ],
    "pid": null,
    "team": [
-    "SAC",
+    "LAC",
     2027
    ],
-   "tpl": "start-fr-ever-worst#4",
+   "tpl": "start-fr-since-worst#6",
    "type": "start"
   },
   {
-   "href": "seasons/2026-27.html#t-MIL",
-   "key": "start:worst:MIL:34|Team=The Milwaukee Bucks/k=59/n=34/rec=5–29/team=the Milwaukee Bucks",
+   "href": "seasons/2026-27.html#t-ATL",
+   "key": "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
    "parts": [
     [
-     "The Milwaukee Bucks",
-     "seasons/2026-27.html#t-MIL",
+     "The Atlanta Hawks",
+     "seasons/2026-27.html#t-ATL",
      1
     ],
     [
-     " have never been here before. They're 5–29 through 34 games, their worst start in 59 seasons."
+     " are off to a 19–13 start, the franchise's best through 32 games since "
+    ],
+    [
+     "the 2015-16 Atlanta Hawks",
+     "seasons/2015-16.html#t-ATL",
+     0
+    ],
+    [
+     " (20–12)."
     ]
    ],
    "pid": null,
    "team": [
-    "MIL",
+    "ATL",
     2027
    ],
-   "tpl": "start-fr-ever-worst#6",
+   "tpl": "start-fr-since-best#4",
    "type": "start"
   },
   {
-   "href": "player/jarred-vanderbilt.html?vs=NOP#vs-NOP",
-   "key": "matchup:jarred-vanderbilt:NOP|Opp=The New Orleans Pelicans/P=Jarred Vanderbilt/a=a/opp=the New Orleans Pelicans/pct=77.3%/rec=17–5/tries=only 17 times in 22 tries/won=17 of 22",
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
    "parts": [
     [
-     "Jarred Vanderbilt",
-     "player/jarred-vanderbilt.html",
+     "The Milwaukee Bucks haven't won with "
+    ],
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
      1
     ],
     [
-     "'s teams are "
+     " in the lineup this season, 0–20 in his 20 games."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#1",
+   "type": "split"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
+   "parts": [
+    [
+     "The Sacramento Kings are still looking for a win with "
     ],
     [
-     "17–5",
-     "player/jarred-vanderbilt.html?vs=NOP#vs-NOP",
+     "Alex Karaban",
+     "player/alex-karaban.html",
+     1
+    ],
+    [
+     " on the floor (0–11)."
+    ]
+   ],
+   "pid": "1642284",
+   "team": null,
+   "tpl": "split-winless-with#4",
+   "type": "split"
+  },
+  {
+   "href": "player/kevon-looney.html?vs=NOP#vs-NOP",
+   "key": "matchup:kevon-looney:NOP|Opp=The New Orleans Pelicans/P=Kevon Looney/a=a/opp=the New Orleans Pelicans/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
+   "parts": [
+    [
+     "The New Orleans Pelicans have been a good matchup for "
+    ],
+    [
+     "Kevon Looney",
+     "player/kevon-looney.html",
+     1
+    ],
+    [
+     ". His teams are "
+    ],
+    [
+     "20–8",
+     "player/kevon-looney.html?vs=NOP#vs-NOP",
      0
     ],
     [
-     " against the New Orleans Pelicans, who they play tonight."
+     " against them, and they play tonight."
     ]
    ],
-   "pid": "1629020",
+   "pid": "1626172",
    "team": null,
-   "tpl": "tonight-good#1",
+   "tpl": "tonight-good#7",
    "type": "matchup"
   },
   {
-   "href": "player/luka-doncic.html?vs=NOP#vs-NOP",
-   "key": "matchup:luka-doncic:NOP|Opp=The New Orleans Pelicans/P=Luka Doncic/a=a/opp=the New Orleans Pelicans/pct=75.0%/rec=21–7/tries=only 21 times in 28 tries/won=21 of 28",
+   "href": "player/jordan-clarkson.html?vs=PHX#vs-PHX",
+   "key": "matchup:jordan-clarkson:PHX|Opp=The Phoenix Suns/P=Jordan Clarkson/a=a/opp=the Phoenix Suns/pct=29.7%/rec=11–26/tries=only 11 times in 37 tries/won=11 of 37",
    "parts": [
     [
-     "History favors "
-    ],
-    [
-     "Luka Doncic",
-     "player/luka-doncic.html",
+     "Jordan Clarkson",
+     "player/jordan-clarkson.html",
      1
     ],
     [
-     " tonight against the New Orleans Pelicans, with his teams at "
+     "'s teams are just "
     ],
     [
-     "21–7",
-     "player/luka-doncic.html?vs=NOP#vs-NOP",
+     "11–26",
+     "player/jordan-clarkson.html?vs=PHX#vs-PHX",
      0
     ],
     [
-     " in the regular season."
+     " against the Phoenix Suns, who they play tonight."
     ]
    ],
-   "pid": "1629029",
+   "pid": "203903",
    "team": null,
-   "tpl": "tonight-good#6",
+   "tpl": "tonight-bad#2",
    "type": "matchup"
   },
   {
-   "href": "player/rudy-gobert.html#cap-seasons",
-   "key": "streak:winning:rudy-gobert|P=Rudy Gobert/n=10 seasons/span=2016-17 to 2025-26/tag=No. 2 among active players",
+   "href": "player/donovan-mitchell.html#cap-seasons",
+   "key": "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
    "parts": [
     [
-     "Rudy Gobert",
-     "player/rudy-gobert.html",
-     1
-    ],
-    [
-     " has been on a winning team "
-    ],
-    [
-     "10 seasons",
-     "player/rudy-gobert.html#cap-seasons",
-     0
-    ],
-    [
-     " straight (2016-17 to 2025-26), No. 2 among active players."
-    ]
-   ],
-   "pid": "203497",
-   "team": null,
-   "tpl": "career-winning#1",
-   "type": "streak"
-  },
-  {
-   "href": "player/lauri-markkanen.html#cap-seasons",
-   "key": "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
-   "parts": [
-    [
-     "Every one of "
-    ],
-    [
-     "Lauri Markkanen",
-     "player/lauri-markkanen.html",
-     1
-    ],
-    [
-     "'s last "
+     "Going back "
     ],
     [
      "9 seasons",
-     "player/lauri-markkanen.html#cap-seasons",
+     "player/donovan-mitchell.html#cap-seasons",
      0
     ],
     [
-     " has ended without a playoff trip (2017-18 to 2025-26), the longest active drought."
-    ]
-   ],
-   "pid": "1628374",
-   "team": null,
-   "tpl": "career-drought#7",
-   "type": "streak"
-  },
-  {
-   "href": "lists/teammate-swings.html#as-zeke-nnaji--nikola-jokic",
-   "key": "mates:drop:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/gap=28.1/o=19–26/op=42.2%/t=185–78/tag=the No. 4 drop for an active player/tp=70.3%",
-   "parts": [
+     " (2017-18 to 2025-26), "
+    ],
     [
-     "Zeke Nnaji",
-     "player/zeke-nnaji.html",
+     "Donovan Mitchell",
+     "player/donovan-mitchell.html",
      1
     ],
     [
-     "'s record with "
+     "'s teams have finished above .500 every time. That's No. 4 among active players."
+    ]
+   ],
+   "pid": "1628378",
+   "team": null,
+   "tpl": "career-winning#6",
+   "type": "streak"
+  },
+  {
+   "href": "lists/teammate-swings.html#as-paul-reed--joel-embiid",
+   "key": "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%",
+   "parts": [
+    [
+     "With "
     ],
     [
-     "Nikola Jokic",
-     "player/nikola-jokic.html",
+     "Joel Embiid",
+     "player/joel-embiid.html",
      0
     ],
     [
-     " is 185–78. Without him it's 19–26, a 28.1-point difference and "
+     ", "
     ],
     [
-     "the No. 4 drop for an active player",
-     "lists/teammate-swings.html#as-zeke-nnaji--nikola-jokic",
+     "Paul Reed",
+     "player/paul-reed.html",
+     1
+    ],
+    [
+     "'s teams win 68.6% of the time. Without him, 41.1%. That 27.5-point gap is "
+    ],
+    [
+     "the No. 5 drop for an active player",
+     "lists/teammate-swings.html#as-paul-reed--joel-embiid",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1630192",
+   "pid": "1630194",
    "team": null,
-   "tpl": "mates-drop#6",
-   "type": "mates"
-  },
-  {
-   "href": "player/jayson-tatum.html#mates",
-   "key": "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=275/rec=207–68 (75.3%)/tag=No. 3 among current teammates with 200+ games",
-   "parts": [
-    [
-     "In 275 games side by side, "
-    ],
-    [
-     "Jayson Tatum",
-     "player/jayson-tatum.html",
-     1
-    ],
-    [
-     " and "
-    ],
-    [
-     "Sam Hauser",
-     "player/sam-hauser.html",
-     1
-    ],
-    [
-     " are "
-    ],
-    [
-     "207–68 (75.3%)",
-     "player/jayson-tatum.html#mates",
-     0
-    ],
-    [
-     ". That's No. 3 among current teammates with 200+ games."
-    ]
-   ],
-   "pid": "1628369",
-   "team": null,
-   "tpl": "mates-together#2",
+   "tpl": "mates-drop#2",
    "type": "mates"
   }
  ],
@@ -614,6 +612,16 @@
    "streak:drought:lauri-markkanen|P=Lauri Markkanen/n=9 seasons/span=2017-18 to 2025-26/tag=the longest active drought",
    "mates:drop:zeke-nnaji:nikola-jokic|P=Zeke Nnaji/Q=Nikola Jokic/gap=28.1/o=19–26/op=42.2%/t=185–78/tag=the No. 4 drop for an active player/tp=70.3%",
    "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=275/rec=207–68 (75.3%)/tag=No. 3 among current teammates with 200+ games"
+  ],
+  "2027-01-01": [
+   "start:worst:LAC:32|Team=The LA Clippers/n=32/rec=6–26/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–29",
+   "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
+   "matchup:kevon-looney:NOP|Opp=The New Orleans Pelicans/P=Kevon Looney/a=a/opp=the New Orleans Pelicans/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
+   "matchup:jordan-clarkson:PHX|Opp=The Phoenix Suns/P=Jordan Clarkson/a=a/opp=the Phoenix Suns/pct=29.7%/rec=11–26/tries=only 11 times in 37 tries/won=11 of 37",
+   "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
+   "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%"
   ]
  }
 }
