@@ -1,43 +1,11 @@
 {
- "against": "2026-12-31|2026-12-30",
- "cutoff": "2026-12-30",
+ "against": "2027-01-01|2026-12-31",
+ "cutoff": "2026-12-31",
  "date": "2027-01-01",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-LAC",
-   "key": "start:worst:LAC:32|Team=The LA Clippers/n=32/rec=6–26/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–29",
-   "parts": [
-    [
-     "It's been a rough start for "
-    ],
-    [
-     "the LA Clippers",
-     "seasons/2026-27.html#t-LAC",
-     1
-    ],
-    [
-     ", who are 6–26 through 32 games, their worst since "
-    ],
-    [
-     "the 1998-99 Los Angeles Clippers",
-     "seasons/1998-99.html#t-LAC",
-     0
-    ],
-    [
-     " (3–29)."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "LAC",
-    2027
-   ],
-   "tpl": "start-fr-since-worst#6",
-   "type": "start"
-  },
-  {
    "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
+   "key": "start:best:ATL:33|Team=The Atlanta Hawks/n=33/rec=20–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 20–13",
    "parts": [
     [
      "The Atlanta Hawks",
@@ -45,7 +13,7 @@
      1
     ],
     [
-     " are off to a 19–13 start, the franchise's best through 32 games since "
+     " are off to a 20–13 start, the franchise's best through 33 games since "
     ],
     [
      "the 2015-16 Atlanta Hawks",
@@ -53,7 +21,7 @@
      0
     ],
     [
-     " (20–12)."
+     " (also 20–13)."
     ]
    ],
    "pid": null,
@@ -65,8 +33,37 @@
    "type": "start"
   },
   {
+   "href": "seasons/2026-27.html#t-SAS",
+   "key": "start:best:SAS:36|Team=The San Antonio Spurs/n=36/rec=30–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 30–6",
+   "parts": [
+    [
+     "The San Antonio Spurs",
+     "seasons/2026-27.html#t-SAS",
+     1
+    ],
+    [
+     " haven't started this well since "
+    ],
+    [
+     "the 2015-16 San Antonio Spurs",
+     "seasons/2015-16.html#t-SAS",
+     0
+    ],
+    [
+     ", when they were also 30–6 through 36 games. This year they're 30–6."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAS",
+    2027
+   ],
+   "tpl": "start-fr-since-best#1",
+   "type": "start"
+  },
+  {
    "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=21/rec=0–21/tm=the Milwaukee Bucks",
    "parts": [
     [
      "The Milwaukee Bucks haven't won with "
@@ -77,7 +74,7 @@
      1
     ],
     [
-     " in the lineup this season, 0–20 in his 20 games."
+     " in the lineup this season, 0–21 in his 21 games."
     ]
    ],
    "pid": "1630579",
@@ -87,7 +84,7 @@
   },
   {
    "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
+   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=12/rec=0–12/tm=the Sacramento Kings",
    "parts": [
     [
      "The Sacramento Kings are still looking for a win with "
@@ -98,7 +95,7 @@
      1
     ],
     [
-     " on the floor (0–11)."
+     " on the floor (0–12)."
     ]
    ],
    "pid": "1642284",
@@ -107,88 +104,62 @@
    "type": "split"
   },
   {
-   "href": "player/kevon-looney.html?vs=NOP#vs-NOP",
-   "key": "matchup:kevon-looney:NOP|Opp=The New Orleans Pelicans/P=Kevon Looney/a=a/opp=the New Orleans Pelicans/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
+   "href": "player/harrison-barnes.html?vs=WAS#vs-WAS",
+   "key": "matchup:harrison-barnes:WAS|Opp=The Washington Wizards/P=Harrison Barnes/a=an/opp=the Washington Wizards/pct=82.1%/rec=23–5/tries=only 23 times in 28 tries/won=23 of 28",
    "parts": [
     [
-     "The New Orleans Pelicans have been a good matchup for "
+     "Good sign for "
     ],
     [
-     "Kevon Looney",
-     "player/kevon-looney.html",
+     "Harrison Barnes",
+     "player/harrison-barnes.html",
      1
     ],
     [
-     ". His teams are "
+     " tonight. His teams are "
     ],
     [
-     "20–8",
-     "player/kevon-looney.html?vs=NOP#vs-NOP",
+     "23–5",
+     "player/harrison-barnes.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against them, and they play tonight."
+     " against the Washington Wizards."
     ]
    ],
-   "pid": "1626172",
+   "pid": "203084",
    "team": null,
-   "tpl": "tonight-good#7",
+   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
-   "href": "player/jordan-clarkson.html?vs=PHX#vs-PHX",
-   "key": "matchup:jordan-clarkson:PHX|Opp=The Phoenix Suns/P=Jordan Clarkson/a=a/opp=the Phoenix Suns/pct=29.7%/rec=11–26/tries=only 11 times in 37 tries/won=11 of 37",
+   "href": "player/luke-kornet.html?vs=WAS#vs-WAS",
+   "key": "matchup:luke-kornet:WAS|Opp=The Washington Wizards/P=Luke Kornet/a=an/opp=the Washington Wizards/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
    "parts": [
     [
-     "Jordan Clarkson",
-     "player/jordan-clarkson.html",
+     "Tonight "
+    ],
+    [
+     "Luke Kornet",
+     "player/luke-kornet.html",
      1
     ],
     [
-     "'s teams are just "
+     " sees the Washington Wizards again. His teams have won 80.0% of those games ("
     ],
     [
-     "11–26",
-     "player/jordan-clarkson.html?vs=PHX#vs-PHX",
+     "16–4",
+     "player/luke-kornet.html?vs=WAS#vs-WAS",
      0
     ],
     [
-     " against the Phoenix Suns, who they play tonight."
+     ")."
     ]
    ],
-   "pid": "203903",
+   "pid": "1628436",
    "team": null,
-   "tpl": "tonight-bad#2",
+   "tpl": "tonight-good#5",
    "type": "matchup"
-  },
-  {
-   "href": "player/donovan-mitchell.html#cap-seasons",
-   "key": "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
-   "parts": [
-    [
-     "Going back "
-    ],
-    [
-     "9 seasons",
-     "player/donovan-mitchell.html#cap-seasons",
-     0
-    ],
-    [
-     " (2017-18 to 2025-26), "
-    ],
-    [
-     "Donovan Mitchell",
-     "player/donovan-mitchell.html",
-     1
-    ],
-    [
-     "'s teams have finished above .500 every time. That's No. 4 among active players."
-    ]
-   ],
-   "pid": "1628378",
-   "team": null,
-   "tpl": "career-winning#6",
-   "type": "streak"
   },
   {
    "href": "lists/teammate-swings.html#as-paul-reed--joel-embiid",
@@ -226,6 +197,30 @@
    "team": null,
    "tpl": "mates-drop#2",
    "type": "mates"
+  },
+  {
+   "href": "seasons/2011-12.html#t-CHI",
+   "key": "onthisday:2012:CHI|AP=A/ap=a/final=50–16/pace=62/rec=4–1/season=2011-12/team=Chicago Bulls",
+   "parts": [
+    [
+     "A 62-win pace team, the 2011-12 "
+    ],
+    [
+     "Chicago Bulls",
+     "seasons/2011-12.html#t-CHI",
+     1
+    ],
+    [
+     " were 4–1 on this date and finished 50–16."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "CHI",
+    2012
+   ],
+   "tpl": "archive-pace#7",
+   "type": "onthisday"
   }
  ],
  "history": {
@@ -614,14 +609,14 @@
    "mates:together:jayson-tatum:sam-hauser|P=Jayson Tatum/Q=Sam Hauser/n=275/rec=207–68 (75.3%)/tag=No. 3 among current teammates with 200+ games"
   ],
   "2027-01-01": [
-   "start:worst:LAC:32|Team=The LA Clippers/n=32/rec=6–26/team=the LA Clippers/then=the 1998-99 Los Angeles Clippers/then_rec=3–29",
-   "start:best:ATL:32|Team=The Atlanta Hawks/n=32/rec=19–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=20–12",
-   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=20/rec=0–20/tm=the Milwaukee Bucks",
-   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=11/rec=0–11/tm=the Sacramento Kings",
-   "matchup:kevon-looney:NOP|Opp=The New Orleans Pelicans/P=Kevon Looney/a=a/opp=the New Orleans Pelicans/pct=71.4%/rec=20–8/tries=only 20 times in 28 tries/won=20 of 28",
-   "matchup:jordan-clarkson:PHX|Opp=The Phoenix Suns/P=Jordan Clarkson/a=a/opp=the Phoenix Suns/pct=29.7%/rec=11–26/tries=only 11 times in 37 tries/won=11 of 37",
-   "streak:winning:donovan-mitchell|P=Donovan Mitchell/n=9 seasons/span=2017-18 to 2025-26/tag=No. 4 among active players",
-   "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%"
+   "start:best:ATL:33|Team=The Atlanta Hawks/n=33/rec=20–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 20–13",
+   "start:best:SAS:36|Team=The San Antonio Spurs/n=36/rec=30–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 30–6",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=21/rec=0–21/tm=the Milwaukee Bucks",
+   "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=12/rec=0–12/tm=the Sacramento Kings",
+   "matchup:harrison-barnes:WAS|Opp=The Washington Wizards/P=Harrison Barnes/a=an/opp=the Washington Wizards/pct=82.1%/rec=23–5/tries=only 23 times in 28 tries/won=23 of 28",
+   "matchup:luke-kornet:WAS|Opp=The Washington Wizards/P=Luke Kornet/a=an/opp=the Washington Wizards/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%",
+   "onthisday:2012:CHI|AP=A/ap=a/final=50–16/pace=62/rec=4–1/season=2011-12/team=Chicago Bulls"
   ]
  }
 }

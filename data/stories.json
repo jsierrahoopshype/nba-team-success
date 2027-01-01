@@ -2,6 +2,417 @@
  "stories": [
   {
    "body": [
+    "Donovan Mitchell's 64.3% career win rate now tops Wilt Chamberlain (Hall of Famer) and Derrick White. He's No. 50 among players with 500+ games.",
+    "Jamal Murray passed Kobe Bryant (Hall of Famer), Don Nelson (Hall of Famer as a coach), Marc Iavaroni and Kurt Rambis in career win % and is now at 62.1%, No. 92 among players with 500+ games.",
+    "Shai Gilgeous-Alexander moved past Paul Silas and Fred VanVleet in career win %. At 62.1%, he's No. 97 among players with 500+ games.",
+    "Nikola Jokic now sits No. 112 in career wins minus losses at +186, ahead of Bill Sharman (Hall of Famer) and Jimmy Butler (6-time All-Star).",
+    "In 79 seasons, the Sacramento Kings have never been worse through 32 games. They're 4–28.",
+    "The Milwaukee Bucks have never been here before. They're 5–30 through 35 games, their worst start in 59 seasons.",
+    "It's been a rough start for the LA Clippers, who are 6–27 through 33 games, their worst since 1998-99 (3–30).",
+    "The Minnesota Timberwolves look like a different team with Cody Williams, 15–2 with him and 7–11 without (17 played, 18 missed).",
+    "With Joan Beringer, the Minnesota Timberwolves are 19–6. Without him, 3–7 (25 played, 10 missed).",
+    "Without Jarace Walker, the Indiana Pacers are 7–2. With him, 8–17 (25 played, 9 missed)."
+   ],
+   "cutoff": "2026-12-31",
+   "date": "2027-01-01",
+   "games": 9,
+   "games_date": "2026-12-31",
+   "headline": "Last night in Team Success · Dec. 31 games",
+   "img": "stories/img/2027-01-01.png",
+   "items": [
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+     "key": "pct-pass:donovan-mitchell:wilt-chamberlain",
+     "parts": [
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       1
+      ],
+      [
+       "'s 64.3% career win rate now tops "
+      ],
+      [
+       "Wilt Chamberlain",
+       "player/wilt-chamberlain.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       0
+      ],
+      [
+       ". He's "
+      ],
+      [
+       "No. 50",
+       "lists/career-wins.html?sort=pct&cg=500&hl=donovan-mitchell#p-donovan-mitchell",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "wilt-chamberlain",
+      "derrick-white"
+     ],
+     "pid": "1628378",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#0",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+     "key": "pct-pass:jamal-murray:kobe-bryant",
+     "parts": [
+      [
+       "Jamal Murray",
+       "player/jamal-murray.html",
+       1
+      ],
+      [
+       " passed "
+      ],
+      [
+       "Kobe Bryant",
+       "player/kobe-bryant.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Don Nelson",
+       "player/don-nelson.html",
+       0
+      ],
+      [
+       " (Hall of Famer as a coach), "
+      ],
+      [
+       "Marc Iavaroni",
+       "player/marc-iavaroni.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       " in career win % and is now at 62.1%, "
+      ],
+      [
+       "No. 92",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jamal-murray#p-jamal-murray",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "marc-iavaroni",
+      "don-nelson",
+      "kurt-rambis",
+      "kobe-bryant"
+     ],
+     "pid": "1627750",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#1",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=shai-gilgeous-alexander#p-shai-gilgeous-alexander",
+     "key": "pct-pass:shai-gilgeous-alexander:paul-silas",
+     "parts": [
+      [
+       "Shai Gilgeous-Alexander",
+       "player/shai-gilgeous-alexander.html",
+       1
+      ],
+      [
+       " moved past "
+      ],
+      [
+       "Paul Silas",
+       "player/paul-silas.html",
+       0
+      ],
+      [
+       " and "
+      ],
+      [
+       "Fred VanVleet",
+       "player/fred-vanvleet.html",
+       0
+      ],
+      [
+       " in career win %. At 62.1%, he's "
+      ],
+      [
+       "No. 97",
+       "lists/career-wins.html?sort=pct&cg=500&hl=shai-gilgeous-alexander#p-shai-gilgeous-alexander",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "fred-vanvleet",
+      "paul-silas"
+     ],
+     "pid": "1628983",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#2",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+     "key": "wl-pass:nikola-jokic:bill-sharman",
+     "parts": [
+      [
+       "Nikola Jokic",
+       "player/nikola-jokic.html",
+       1
+      ],
+      [
+       " now sits "
+      ],
+      [
+       "No. 112",
+       "lists/wins-minus-losses.html?hl=nikola-jokic#p-nikola-jokic",
+       0
+      ],
+      [
+       " in career wins minus losses at +186, ahead of "
+      ],
+      [
+       "Bill Sharman",
+       "player/bill-sharman.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Jimmy Butler",
+       "player/jimmy-butler.html",
+       0
+      ],
+      [
+       " (6-time All-Star)."
+      ]
+     ],
+     "passed": [
+      "jimmy-butler",
+      "bill-sharman"
+     ],
+     "pid": "203999",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#7",
+     "type": "wl-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAC",
+     "key": "start:worst:SAC:32",
+     "parts": [
+      [
+       "In 79 seasons, "
+      ],
+      [
+       "the Sacramento Kings",
+       "seasons/2026-27.html#t-SAC",
+       1
+      ],
+      [
+       " have never been worse through 32 games. They're 4–28."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAC",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#1",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:35",
+     "parts": [
+      [
+       "The Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have never been here before. They're 5–30 through 35 games, their worst start in 59 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#6",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:33",
+     "parts": [
+      [
+       "It's been a rough start for "
+      ],
+      [
+       "the LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       ", who are 6–27 through 33 games, their worst since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (3–30)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#6",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+     "key": "ww:cody-williams",
+     "parts": [
+      [
+       "The Minnesota Timberwolves look like a different team with "
+      ],
+      [
+       "Cody Williams",
+       "player/cody-williams.html",
+       1
+      ],
+      [
+       ", 15–2 with him and "
+      ],
+      [
+       "7–11",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=cody-williams#p-cody-williams",
+       0
+      ],
+      [
+       " without (17 played, 18 missed)."
+      ]
+     ],
+     "pid": "1642262",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#7",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+     "key": "ww:joan-beringer",
+     "parts": [
+      [
+       "With "
+      ],
+      [
+       "Joan Beringer",
+       "player/joan-beringer.html",
+       1
+      ],
+      [
+       ", the Minnesota Timberwolves are 19–6. Without him, "
+      ],
+      [
+       "3–7",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=joan-beringer#p-joan-beringer",
+       0
+      ],
+      [
+       " (25 played, 10 missed)."
+      ]
+     ],
+     "pid": "1642866",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#3",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+     "key": "ww:jarace-walker",
+     "parts": [
+      [
+       "Without "
+      ],
+      [
+       "Jarace Walker",
+       "player/jarace-walker.html",
+       1
+      ],
+      [
+       ", the Indiana Pacers are "
+      ],
+      [
+       "7–2",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=jarace-walker#p-jarace-walker",
+       0
+      ],
+      [
+       ". With him, 8–17 (25 played, 9 missed)."
+      ]
+     ],
+     "pid": "1641716",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#3",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "donovan-mitchell",
+    "jamal-murray",
+    "shai-gilgeous-alexander",
+    "nikola-jokic",
+    "cody-williams",
+    "joan-beringer",
+    "jarace-walker"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Last night moved Georges Niang past Karl Malone (Hall of Famer) in career win %. He's at 64.5%, No. 48 among players with 500+ games.",
     "Derrick White climbed to No. 51 in career win % (64.3%) among players with 500+ games, ahead of Donovan Mitchell (7-time All-Star).",
     "Sam Hauser now sits No. 142 in career wins minus losses at +169, ahead of Dwyane Wade (Hall of Famer) and Wes Unseld (Hall of Famer).",
