@@ -2004,16 +2004,11 @@ def scoreboard(s, a, b, ca, cb, up):
 SB_NOTE = "Lower is better for finish and help. With vs without: the bigger gap between with him and without him leads. Team results, not who was better."
 
 
-def compare_page(s, a, b, dist):
-    """Static comparison for a suggested pair: noindex, not in the sitemap, own share card."""
-    up = "../"
-    sa, sb = s.ids[a]["slug"], s.ids[b]["slug"]
-    if sb < sa:
-        a, b, sa, sb = b, a, sb, sa
-    rel = compare_rel(sa, sb)
+def season_section(s, a, b, up):
+    """'Season by season': the two careers aligned by career season. On every pair page and, for the pair it
+    opens with, on compare/ (assets/compare.js seasonTable() draws the same for any other pair)."""
     ra, rb = career_rows(s, a), career_rows(s, b)
-    ca, cb = compare_summary(s, a), compare_summary(s, b)
-    na, nb = ca["name"], cb["name"]
+    na, nb = s.ids[a]["name"], s.ids[b]["name"]
     sna, snb = short_name(na, nb), short_name(nb, na)
     n = max(len(ra), len(rb))
 
@@ -2060,14 +2055,26 @@ def compare_page(s, a, b, dist):
              f'<th scope="colgroup" colspan="5" class="gb">{e(nb)}</th><th scope="col" rowspan="2">Better finish<br>{e(sna)}{EN}{e(snb)}</th></tr>'
              f'<tr>{sub}{sub}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>'
              f'<ol class="cmpcards">{"".join(cards)}</ol>')
+    return f"""<section><h2 id="cap-cmp">Season by season</h2>
+<p class="note">Career season 1 next to career season 1. Each player's season is the team he played the most games for; W–L is his teams' record in his games that season. The tinted finish is the team that finished higher that season, on the league-size-adjusted scale; the last column keeps the running count. Help counts honors won that season by teammates who shared a game with him. <a href="../comparison-rules.html">Comparison rules</a>.</p>
+{table}</section>"""
+
+
+def compare_page(s, a, b, dist):
+    """Static comparison for a suggested pair: noindex, not in the sitemap, own share card."""
+    up = "../"
+    sa, sb = s.ids[a]["slug"], s.ids[b]["slug"]
+    if sb < sa:
+        a, b, sa, sb = b, a, sb, sa
+    rel = compare_rel(sa, sb)
+    ca, cb = compare_summary(s, a), compare_summary(s, b)
+    na, nb = ca["name"], cb["name"]
     body = f"""<header class="ent">{s.pic(a, up, 'md')}{s.pic(b, up, 'md')}<div><h1>{e(na)} vs {e(nb)}</h1>
 <p class="subtitle">Team success, aligned by career season: final NBA finish, record in his games, playoffs and teammate help.</p></div></header>
 {scoreboard(s, a, b, ca, cb, up)}
 <p>{download_link(f"{OG}compare/{sa}--{sb}.png", f"{sa}-vs-{sb}.png")} <a class="more-btn" href="./?a={e(sa)}&amp;b={e(sb)}">Swap in another player</a></p>
 {teammates_compare_block(s, a, b, up)}
-<section><h2 id="cap-cmp">Season by season</h2>
-<p class="note">Career season 1 next to career season 1. Each player's season is the team he played the most games for; W–L is his teams' record in his games that season. The tinted finish is the team that finished higher that season, on the league-size-adjusted scale; the last column keeps the running count. Help counts honors won that season by teammates who shared a game with him. <a href="../comparison-rules.html">Comparison rules</a>.</p>
-{table}</section>
+{season_section(s, a, b, up)}
 <p class="note">Why these two: {e(peer_reason(s, a, b, dist))}</p>
 <p class="more">{s.plink(a, up)} · {s.plink(b, up)} · <a href="./">Compare any two players</a> · <a href="../lists/same-help-different-results.html">Same help, different results</a></p>"""
     desc = (f"{na} and {nb} compared: {wl(ca['w'], ca['l'])} vs {wl(cb['w'], cb['l'])} in their games, average final finish "
@@ -2117,7 +2124,8 @@ def matchup_list(s, pairs, up):
 
 def compare_any_page(s):
     """compare/index.html: any player vs any player, ?a=<slug>&b=<slug>. It opens with a pair already
-    compared (the comparison of the day, drawn here), so there is a result before anything is typed.
+    compared (the comparison of the day, drawn here with its season table), so there is a result before
+    anything is typed.
     assets/compare.js renders any other pair: the same scoreboard, tally and season table as the
     pre-built pages, from assets/board.json and both assets/pg/<slug>.json files. The canonical is
     compare/ and the script points it at the pre-built page when that pair has one."""
@@ -2145,12 +2153,16 @@ def compare_any_page(s):
         return f"""<form class="finder side {k_}" role="search" data-mode="side" data-side="{k_}" data-up="{up}" data-index="{up}assets/players.json" action="./">
 <label for="cmp-{k_}">{label}</label><div class="pick"><span class="pface" id="face-{k_}">{face}</span><input id="cmp-{k_}" type="search" autocomplete="off" placeholder="Type a name" value="{e(c['name'])}"></div>
 <ul class="results"></ul><p class="picked" id="picked-{k_}" aria-live="polite">{e(c["span"])}</p></form>"""
+    lo, hi = sorted((ca["slug"], cb["slug"]))
     pairs = e(json.dumps([[s.ids[x]["slug"], s.ids[y]["slug"]] for x, y in classic + pool], separators=(",", ":")))
     body = f"""<header><h1>Compare any two players</h1>
 <p class="subtitle">Whose teams won more? Type over either name to change him.</p></header>
 <div class="cmppick">{side("a", "First player", ca)}{side("b", "Second player", cb)}<button type="button" class="more-btn" id="cmp-any" data-pairs="{pairs}" hidden>Another pair</button></div>
 <div id="cmp" data-up="{up}" data-page="1" data-a="{e(ca['slug'])}" data-b="{e(cb['slug'])}" data-scope-live="{e(B.SCOPE_LIVE)}" data-scope-done="{e(B.SCOPE_DONE)}">{scoreboard(s, a, b, ca, cb, up)}
-<p><a class="next" href="{up}{compare_rel(ca['slug'], cb['slug'])}">{e(short_name(ca['name'], cb['name']))} vs {e(short_name(cb['name'], ca['name']))}, season by season</a></p></div>
+<p>{download_link(f"{OG}compare/{lo}--{hi}.png", f"{lo}-vs-{hi}.png")}</p>
+{teammates_compare_block(s, a, b, up)}
+{season_section(s, a, b, up)}
+<p class="more">{s.plink(a, up)} · {s.plink(b, up)}</p></div>
 <noscript><p class="note">Choosing other players needs JavaScript. The pairs below open without it.</p></noscript>
 <details class="mubox" open><summary><h2>Classic matchups</h2></summary>{matchup_list(s, classic, up)}</details>
 <details class="mubox" open><summary><h2>Today's other matchups</h2></summary>{matchup_list(s, fresh, up)}</details>
