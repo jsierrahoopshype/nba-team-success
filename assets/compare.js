@@ -332,7 +332,14 @@
   function showPicked(k, txt, nm) {
     var p = document.getElementById("picked-" + k), inp = document.getElementById("cmp-" + k);
     if (p) p.textContent = txt;
-    if (inp && nm && !inp.value) inp.value = nm;       // opened from a link: show who is on each side
+    if (inp && nm) inp.value = nm;       // the box always shows who is on that side
+  }
+  // the face next to each box
+  function showFace(k, sum) {
+    var f = document.getElementById("face-" + k);
+    if (!f) return;
+    while (f.firstChild) f.removeChild(f.firstChild);
+    if (sum) f.appendChild(face(sum));
   }
   function load() {
     var q = new URLSearchParams();
@@ -346,7 +353,10 @@
         board = x[0]; names = x[1];
         var pa = sides.a ? x[2] : null, pb = sides.b ? x[sides.a ? 3 : 2] : null;
         if (sides.a) showPicked("a", pa ? pa.sum.span : "No completed season yet for that player.", pa && pa.sum.name);
+        if (sides.a) showFace("a", pa && pa.sum);
         if (sides.b) showPicked("b", pb ? pb.sum.span : "No completed season yet for that player.", pb && pb.sum.name);
+        if (sides.b) showFace("b", pb && pb.sum);
+        fold();
         if (pa && pb && sides.a !== sides.b) { A = sides.a; render(sides.b, pa, pb); }
         else {
           while (box.firstChild) box.removeChild(box.firstChild);
@@ -359,7 +369,30 @@
         box.appendChild(el("p", "That comparison could not be loaded.", "note"));
       });
   }
-  window.TSCompare = { set: function (k, slug) { sides[k] = slug; load(); } };
+  // once a reader has his own pair, the suggested ones fold into one line each (they stay in the page)
+  function fold() {
+    Array.prototype.forEach.call(document.querySelectorAll(".mubox"), function (d) { d.open = false; });
+  }
+  // the page arrives with a pair already compared (data-a, data-b): changing one side keeps the other
+  var first = { a: box.getAttribute("data-a"), b: box.getAttribute("data-b") };
+  function set(k, slug) {
+    if (!sides.a && !sides.b) { sides.a = first.a; sides.b = first.b; }
+    sides[k] = slug; load();
+  }
+  window.TSCompare = { set: set };
+  ["a", "b"].forEach(function (k) {       // typing replaces the name instead of adding to it
+    var inp = document.getElementById("cmp-" + k);
+    if (inp) inp.addEventListener("focus", function () { inp.select(); });
+  });
+  var any = document.getElementById("cmp-any");
+  if (any) {
+    var pairs = JSON.parse(any.getAttribute("data-pairs")), at = Math.floor(Math.random() * pairs.length);
+    any.hidden = false;
+    any.addEventListener("click", function () {
+      at = (at + 1) % pairs.length;
+      sides.a = pairs[at][0]; sides.b = pairs[at][1]; load();
+    });
+  }
   var q0 = new URLSearchParams(location.search);
   sides.a = q0.get("a"); sides.b = q0.get("b");
   if (sides.a || sides.b) load();

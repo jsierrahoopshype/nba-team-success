@@ -25,12 +25,17 @@
 </head>
 <body>
 <div class="wrap">
-<nav class="bc" aria-label="Breadcrumb"><a class="back" href="#" hidden data-back>&larr; Back</a><ol><li><a href="../index.html">Team Success</a></li><li><a href="../players/a.html">Players</a></li><li><a href="../players/x.html" aria-current="page">Players: X</a></li></ol></nav>
+<nav class="bc" aria-label="Breadcrumb"><a class="back" href="#" hidden data-back>&larr; Back</a><ol><li><a href="../index.html">Team Success</a></li><li><a href="../players/a.html">Players</a></li><li><a href="../players/x.html" aria-current="page">NBA players: X</a></li></ol></nav>
 <form class="finder top" role="search" data-mode="go" data-up="../" data-index="../assets/players.json" action="../players/a.html">
 <label for="pf" class="vh">Find a player</label><input id="pf" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
 <ul class="results"></ul></form>
-<header><h1>Players: X</h1><p class="subtitle">0 players whose last name starts with X.</p></header>
-<p class="az"><a href="a.html">A</a> <a href="b.html">B</a> <a href="c.html">C</a> <a href="d.html">D</a> <a href="e.html">E</a> <a href="f.html">F</a> <a href="g.html">G</a> <a href="h.html">H</a> <a href="i.html">I</a> <a href="j.html">J</a> <a href="k.html">K</a> <a href="l.html">L</a> <a href="m.html">M</a> <a href="n.html">N</a> <a href="o.html">O</a> <a href="p.html">P</a> <a href="q.html">Q</a> <a href="r.html">R</a> <a href="s.html">S</a> <a href="t.html">T</a> <a href="u.html">U</a> <a href="v.html">V</a> <a href="w.html">W</a> <a href="x.html">X</a> <a href="y.html">Y</a> <a href="z.html">Z</a></p><ul class="azl"></ul>
+<header><h1>NBA players: X</h1><p class="subtitle">His team's record in the games he played, for all 0 players whose last name starts with X.</p></header>
+<nav class="letters" aria-label="Last name"><a href="a.html">A</a><a href="b.html">B</a><a href="c.html">C</a><a href="d.html">D</a><a href="e.html">E</a><a href="f.html">F</a><a href="g.html">G</a><a href="h.html">H</a><a href="i.html">I</a><a href="j.html">J</a><a href="k.html">K</a><a href="l.html">L</a><a href="m.html">M</a><a href="n.html">N</a><a href="o.html">O</a><a href="p.html">P</a><a href="q.html">Q</a><a href="r.html">R</a><a href="s.html">S</a><a href="t.html">T</a><a href="u.html">U</a><a href="v.html">V</a><a href="w.html">W</a><a href="y.html">Y</a><a href="z.html">Z</a></nav>
+<div class="seg tall msort" role="group" aria-label="Sort" id="psort" hidden><button type="button" class="pill" data-s="w" aria-pressed="true">Wins</button><button type="button" class="pill" data-s="p" aria-pressed="false">Win %</button><button type="button" class="pill" data-s="t" aria-pressed="false">Titles</button><button type="button" class="pill" data-s="n" aria-pressed="false">A to Z</button></div>
+<ol class="rows plist cut" id="plist" data-cut="30" data-what="players"></ol>
+<p class="note" id="pnote">Regular season, incl. 2026-27 to date. Win % sorts players with 200 or more games first.</p>
+<nav class="onward" aria-label="More in Team Success"><a class="next" href="../lists/career-wins.html">Most career wins, every player</a><a class="next" href="../compare/">Compare two players</a></nav>
+<script src="../assets/browse.js" defer></script>
 <form class="finder bottom" role="search" data-mode="go" data-up="../" data-index="../assets/players.json" action="../players/a.html">
 <label for="pf2">Find a player</label><input id="pf2" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
 <ul class="results"></ul></form>

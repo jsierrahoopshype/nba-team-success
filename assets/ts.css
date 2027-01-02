@@ -329,9 +329,6 @@ details[open]>summary{margin-bottom:.35rem}
 .duos li{display:flex;align-items:center;gap:.55rem;padding:.45rem .75rem;border-bottom:1px solid var(--border);font-size:.82rem}
 .duos li:last-child{border-bottom:0}
 .duos .who{flex:1;min-width:0;font-weight:600}
-.azl{list-style:none;columns:1;font-size:.84rem}
-.azl li{padding:.15rem 0;break-inside:avoid}
-@media(min-width:700px){.azl{columns:2}}@media(min-width:1000px){.azl{columns:3}}
 .prose table.tt{margin:.5rem 0}
 .helprows .hbar i{flex:none}
 .next{white-space:normal;text-align:left}
@@ -544,6 +541,95 @@ details > summary{min-height:44px;padding:.7rem 0;box-sizing:border-box;cursor:p
 #tsw-as:checked~.panels .p-as,#tsw-both:checked~.panels .p-both,#tsw-all:checked~.panels .p-all{display:block}
 /* "full board" / "full list" in a box header: 44 px tap area through padding, same look and layout */
 .boxhead a{display:inline-block;padding:.75rem 0;margin:-.75rem 0}
+
+/* browse pages: seasons, stories, compare, players (assets/browse.js) */
+.hs.blank{background:none}
+@media (scripting:enabled){.cut:not(.open)[data-cut="10"]>li:nth-child(n+11),.cut:not(.open)[data-cut="12"]>li:nth-child(n+13),.cut:not(.open)[data-cut="30"]>li:nth-child(n+31){display:none}}
+.cut-btn{margin:.6rem 0}.cut-btn[hidden]{display:none}
+.box>.cut-btn{display:flex;width:100%;margin:0;border:0;border-top:1px solid var(--border);border-radius:0}.box>.cut-btn[hidden]{display:none}
+/* who won when: a line per franchise across 80 years */
+.tc ol{list-style:none}
+.tcn a,.tcn .tn{white-space:nowrap}
+.tc li,.tcx{display:grid;grid-template-columns:7.1rem minmax(0,1fr) 1.5rem;gap:.6rem;align-items:center;padding:0 .75rem}
+.tc li{min-height:2.1rem;border-top:1px solid var(--line);font-size:.8rem;font-weight:600}
+.tc li>b{font-family:var(--mono);text-align:right}
+.tcl{position:relative;height:100%;min-height:1.2rem;margin:0 6px;display:block}
+.tc li .tcl::before{content:"";position:absolute;left:-6px;right:-6px;top:50%;border-top:1px solid var(--line)}
+.tcl>*{position:absolute;top:50%;transform:translate(-50%,-50%)}
+.tcl>a{width:9px;height:9px;border-radius:50%;background:var(--c,var(--text));box-shadow:0 0 0 1.5px var(--surface)}
+.tcl>a:hover{transform:translate(-50%,-50%) scale(1.5)}
+.tcl>i{width:5px;height:5px;border-radius:50%;background:#a1a1a8}
+.tcx .tcl{grid-column:2;height:1.6rem}.tcx span span{white-space:nowrap;font-family:var(--mono);font-size:.62rem;color:var(--text-secondary)}
+.note i.k1,.note i.k2{display:inline-block;border-radius:50%;vertical-align:middle;margin:0 .15rem 0 0}
+.note i.k1{width:9px;height:9px;background:var(--text)}.note i.k2{width:5px;height:5px;background:#a1a1a8;margin-left:.6rem}
+@media(max-width:480px){.tcl>a{width:7px;height:7px;box-shadow:0 0 0 1px var(--surface)}.tcl>i{width:3px;height:3px}.tcx span span:nth-child(even){display:none}}
+@media(min-width:900px){.tc li,.tcx{grid-template-columns:9rem minmax(0,1fr) 2rem;gap:1rem}.tcl>a{width:12px;height:12px}.tcl>i{width:6px;height:6px}}
+.snow{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;font-size:.8rem}
+.snotes{list-style:none;display:grid;gap:.5rem;margin:1rem 0;font-size:.86rem;line-height:1.4}
+.snotes li{display:flex;gap:.5rem;align-items:flex-start}.snotes .lg{width:26px;height:26px;margin:0}
+.snotes a{white-space:nowrap;text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:2px}
+@media(min-width:900px){.snotes{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem}}
+.jumps,.letters{display:flex;flex-wrap:wrap;gap:.35rem;margin:.8rem 0}
+.jumps a,.letters a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 .7rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:.8rem;font-weight:600}
+.jumps a:hover,.letters a:hover{border-color:var(--text);text-decoration:none}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(34px,1fr));gap:.3rem}
+.letters a{min-width:0;padding:0}
+.letters a[aria-current]{background:var(--text);border-color:var(--text);color:#fff}
+/* a champion per row: his star, the season, the team, whom it beat */
+.srows{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.srows>li{position:relative;display:flex;gap:.65rem;align-items:center;padding:.4rem .75rem;box-shadow:0 1px 0 var(--line)}
+.srows>li:hover{background:var(--surface-hover)}
+.srows>li>div{min-width:0;flex:1}
+.sr1{display:flex;align-items:center;gap:.4rem;font-size:.86rem}
+.sr1 .lg{margin:0}.sr1 b{min-width:0}.sr1>.mono{margin-left:auto;font-size:.78rem;font-weight:600}
+.srl{font-family:var(--mono);font-size:.78rem;font-weight:600;white-space:nowrap}
+.srl::after{content:"";position:absolute;inset:0}
+.sr2{font-size:.76rem;color:var(--text-secondary);line-height:1.35}
+.sr2 a{position:relative;z-index:1;color:var(--text);font-weight:600}
+@media(min-width:900px){.srows{grid-template-columns:repeat(2,minmax(0,1fr))}.srows>li{padding:.55rem .9rem}.srows>li:nth-child(odd){border-right:1px solid var(--line)}}
+section[id^=d]{scroll-margin-top:7.5rem}
+/* earlier nights: the news first, everybody else as faces */
+.nights{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:0 2rem}
+.nights>li{display:flex;gap:.7rem;padding:.75rem 0;border-bottom:1px solid var(--border)}
+.nights>li>div{min-width:0}
+.nights h3{margin:0;font-size:.8rem}
+.nights p{font-size:.86rem;line-height:1.4;margin:.1rem 0 .35rem}
+.nights p a:hover,.nights h3 a:hover{text-decoration:underline}
+.nights .tlogo{background:var(--surface)}.nights .tlogo .lg{position:static;width:70%;height:70%;margin:0;object-fit:contain}
+.nmore{display:inline-flex;align-items:center;gap:.25rem;min-height:32px;font-size:.76rem;font-weight:600}
+.nmore span:last-child{margin-left:.25rem}
+@media(min-width:900px){.nights{grid-template-columns:repeat(2,minmax(0,1fr))}.often{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.often>li{border-right:1px solid var(--line)}.often>li:nth-child(n+4){border-bottom:0}}
+/* compare: both players with their faces, and pairs to open */
+.pick{display:flex;align-items:center;gap:.5rem}.pick input{min-width:0;flex:1;font-weight:700}
+.pface{display:inline-flex;width:50px;height:50px;flex:none;align-items:center;justify-content:center}
+.cmppick .a .hs{box-shadow:0 0 0 3px var(--a)}.cmppick .b .hs{box-shadow:0 0 0 3px var(--b)}
+@media(min-width:760px){.cmppick{grid-template-columns:1fr 1fr auto;gap:1rem;align-items:start}.cmppick>.more-btn{margin-top:1.6rem}}
+.mubox{margin-top:1.2rem}.mubox>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid var(--text);margin-bottom:.6rem;list-style:none}
+.mubox>summary::-webkit-details-marker{display:none}
+.mubox>summary h2{font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:700}
+.mubox>summary::after{content:"Hide";font-family:var(--mono);font-size:.68rem;color:var(--text-secondary)}.mubox:not([open])>summary::after{content:"Show"}
+.mus{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem}
+.mus a{display:flex;align-items:center;gap:.6rem;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.5rem .7rem}
+.mus a:hover{border-color:var(--text);text-decoration:none}
+.mus .hs{width:44px;height:44px}
+.mus a>.hs:first-child{box-shadow:0 0 0 2px var(--a)}.mus a>.hs:last-child{box-shadow:0 0 0 2px var(--b)}
+.mu{flex:1;min-width:0;text-align:center;font-size:.86rem;line-height:1.35}
+.mu b,.mu small{display:block}
+.mu small{font-size:.76rem;color:var(--text-secondary)}
+@media(min-width:700px){.mus{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.mus{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* players: two columns on a computer */
+.seg.msort[hidden]{display:none}
+.plist .who small{line-height:1.3;font-family:'DM Sans',sans-serif;font-size:.7rem}
+@media(min-width:900px){.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.plist>li:nth-child(odd){border-right:1px solid var(--line)}}
+@media(max-width:700px){.fm{display:none}.srows>li{padding:.3rem .75rem}section[id^=d]>h2{margin-top:1.1rem}.seg.msort{gap:.3rem}.seg.msort .pill{padding:.32rem .5rem}}
+.after{margin-top:.7rem}
+.onward{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 0}
+.onward .next{min-height:44px;display:inline-flex;align-items:center}
+/* the compare page's two boxes already show both faces */
+#cmp[data-page] .sbhead{display:none}#cmp[data-page] .sbt{border-top:1px solid var(--border);border-radius:12px}
+.cmppick .picked{margin:.2rem 0 0 calc(50px + .5rem);min-height:0}
+
 /* Biggest teammate swings: two lines per pair on wide screens. Line 1: rank, face, "Player without
    Teammate", the gap; line 2: team and seasons, both records, a small Compare link. Phones: player /
    "without Teammate" / team, the two win %s and Compare (3 short lines); exact records from 700 px.
