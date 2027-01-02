@@ -383,11 +383,20 @@ def crumbs(rel, body, up):
             f'<ol>{"".join(f"<li>{x}</li>" for x in parts)}</ol></nav>')
 
 
-def page(rel, title, desc, body, up, robots=None, og=None, canonical=None):
+def page(rel, title, desc, body, up, robots=None, og=None, canonical=None, finders=True):
     bc = crumbs(rel, body, up)
     # one wrapper per card cell so phones show "label .... value" cleanly
     body = TD_RE.sub(lambda m: f'{m.group(1)}<span class="v">{m.group(2)}</span>{m.group(3)}', body)
     url = canonical or (BASE + ("" if rel == "index.html" else rel))
+    # the "Find a player" box, top and bottom; the compare page has its own two boxes
+    top = f"""<form class="finder top" role="search" data-mode="go" data-up="{up}" data-index="{up}assets/players.json" action="{up}players/a.html">
+<label for="pf" class="vh">Find a player</label><input id="pf" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
+<ul class="results"></ul></form>
+""" if finders else ""
+    bottom = f"""<form class="finder bottom" role="search" data-mode="go" data-up="{up}" data-index="{up}assets/players.json" action="{up}players/a.html">
+<label for="pf2">Find a player</label><input id="pf2" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
+<ul class="results"></ul></form>
+""" if finders else ""
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -416,14 +425,8 @@ def page(rel, title, desc, body, up, robots=None, og=None, canonical=None):
 <body>
 <div class="wrap">
 {bc}
-<form class="finder top" role="search" data-mode="go" data-up="{up}" data-index="{up}assets/players.json" action="{up}players/a.html">
-<label for="pf" class="vh">Find a player</label><input id="pf" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
-<ul class="results"></ul></form>
-{body}
-<form class="finder bottom" role="search" data-mode="go" data-up="{up}" data-index="{up}assets/players.json" action="{up}players/a.html">
-<label for="pf2">Find a player</label><input id="pf2" type="search" autocomplete="off" placeholder="Find a player, e.g. Bill Russell">
-<ul class="results"></ul></form>
-<nav class="crumbs" aria-label="Team Success"><a href="{up}index.html">Team Success home</a> <a href="{up}compare/">Compare two players</a> <a href="{up}how-we-count.html">How we count</a> <a href="{up}players/a.html">Players A-Z</a></nav>
+{top}{body}
+{bottom}<nav class="crumbs" aria-label="Team Success"><a href="{up}index.html">Team Success home</a> <a href="{up}compare/">Compare two players</a> <a href="{up}how-we-count.html">How we count</a> <a href="{up}players/a.html">Players A-Z</a></nav>
 <p class="terms"><a href="{TERMS}">Terms</a></p>
 </div>
 <script src="{up}assets/ts.js" defer></script>
@@ -2084,28 +2087,79 @@ def redirect_stub(to, canonical):
 """
 
 
+# the pairs people argue about, always on the compare page; the rest of its list changes every day
+CLASSIC_PAIRS = [("lebron-james", "michael-jordan"), ("larry-bird", "magic-johnson"), ("bill-russell", "wilt-chamberlain"),
+                 ("kobe-bryant", "tim-duncan"), ("lebron-james", "stephen-curry"), ("dirk-nowitzki", "kevin-garnett")]
+
+
+def pair_tally(s, a, b):
+    """'Duncan leads 7–2': the pair's scoreboard, categories led."""
+    txt = re.search(r'<p class="tally">(.*?)</p>', scoreboard(s, a, b, compare_summary(s, a), compare_summary(s, b), "../")).group(1)
+    (na, x), (nb, y) = [(n, int(k)) for n, k in re.findall(r"(?:^| · )(.+?) leads (\d+) of \d+", txt)]
+    if x == y:
+        return f"Level, {x}{EN}{y}"
+    return f"{na} leads {x}{EN}{y}" if x > y else f"{nb} leads {y}{EN}{x}"
+
+
+def matchup_list(s, pairs, up):
+    """Two faces, two names and who leads: one link per pair, to its own page when it has one."""
+    out = []
+    for a, b in pairs:
+        sa, sb = s.ids[a]["slug"], s.ids[b]["slug"]
+        rel = compare_rel(sa, sb)
+        own = rel in s.compare_pages
+        href = up + rel if own else f"./?a={sa}&amp;b={sb}"
+        na, nb = s.ids[a]["name"], s.ids[b]["name"]
+        out.append(f'<li><a href="{href}"{"" if own else " rel=nofollow"}>{s.pic(a, up)}<span class="mu"><b>{e(short_name(na, nb))} vs {e(short_name(nb, na))}</b>'
+                   f'<small>{pair_tally(s, a, b)}</small></span>{s.pic(b, up)}</a></li>')
+    return f'<ul class="mus">{"".join(out)}</ul>'
+
+
 def compare_any_page(s):
-    """compare/index.html: any player vs any player, ?a=<slug>&b=<slug>. assets/compare.js renders the
-    same scoreboard, tally and season table as the pre-built pages from assets/board.json and both
-    assets/pg/<slug>.json files. noindex, follow; the canonical is compare/ and the script points it
-    at the pre-built page when that pair has one."""
+    """compare/index.html: any player vs any player, ?a=<slug>&b=<slug>. It opens with a pair already
+    compared (the comparison of the day, drawn here), so there is a result before anything is typed.
+    assets/compare.js renders any other pair: the same scoreboard, tally and season table as the
+    pre-built pages, from assets/board.json and both assets/pg/<slug>.json files. The canonical is
+    compare/ and the script points it at the pre-built page when that pair has one."""
     up = "../"
     rel = "compare/index.html"
+    day = (stories(s) or [{"date": s.through}])[0]["date"]
+    pool = picks.pair_pool(s.d, s.help)
+    a, b = picks.pair_of_day(pool, day)
+    ca, cb = compare_summary(s, a), compare_summary(s, b)
+    by = {v["slug"]: pid for pid, v in s.ids.items()}
+    classic = [(by[x], by[y]) for x, y in CLASSIC_PAIRS if x in by and y in by]
+    k = pool.index((a, b))
+    fresh, seen = [], {a, b}
+    for i in range(1, len(pool)):                         # tomorrow's pairs first, nobody twice
+        x, y = pool[(k + i) % len(pool)]
+        if x in seen or y in seen or not (s.pic(x, up) and s.pic(y, up)):
+            continue
+        fresh.append((x, y))
+        seen |= {x, y}
+        if len(fresh) == 6:
+            break
 
-    def side(k, label, ph):
-        return f"""<form class="finder side" role="search" data-mode="side" data-side="{k}" data-up="{up}" data-index="{up}assets/players.json" action="./">
-<label for="cmp-{k}">{label}</label><input id="cmp-{k}" type="search" autocomplete="off" placeholder="{ph}">
-<ul class="results"></ul><p class="picked" id="picked-{k}" aria-live="polite"></p></form>"""
+    def side(k_, label, c):
+        face = s.pic(a if k_ == "a" else b, up, "md")
+        return f"""<form class="finder side {k_}" role="search" data-mode="side" data-side="{k_}" data-up="{up}" data-index="{up}assets/players.json" action="./">
+<label for="cmp-{k_}">{label}</label><div class="pick"><span class="pface" id="face-{k_}">{face}</span><input id="cmp-{k_}" type="search" autocomplete="off" placeholder="Type a name" value="{e(c['name'])}"></div>
+<ul class="results"></ul><p class="picked" id="picked-{k_}" aria-live="polite">{e(c["span"])}</p></form>"""
+    pairs = e(json.dumps([[s.ids[x]["slug"], s.ids[y]["slug"]] for x, y in classic + pool], separators=(",", ":")))
     body = f"""<header><h1>Compare any two players</h1>
-<p class="subtitle">Team success head to head: record in his games, titles, playoff runs, final NBA finish and teammate help, then the two careers season by season.</p></header>
-<div class="cmppick">{side("a", "First player", "e.g. Michael Jordan")}<span class="vs">vs</span>{side("b", "Second player", "e.g. LeBron James")}</div>
-<div id="cmp" data-up="{up}" data-page="1" data-scope-live="{e(B.SCOPE_LIVE)}" data-scope-done="{e(B.SCOPE_DONE)}"><p class="note">Pick two players. Players need one completed season ({season_label(LAST_COMPLETE)} or earlier).</p></div>
-<noscript><p class="note">This page needs JavaScript. Every player's suggested comparisons are on his page.</p></noscript>
+<p class="subtitle">Whose teams won more? Type over either name to change him.</p></header>
+<div class="cmppick">{side("a", "First player", ca)}{side("b", "Second player", cb)}<button type="button" class="more-btn" id="cmp-any" data-pairs="{pairs}" hidden>Another pair</button></div>
+<div id="cmp" data-up="{up}" data-page="1" data-a="{e(ca['slug'])}" data-b="{e(cb['slug'])}" data-scope-live="{e(B.SCOPE_LIVE)}" data-scope-done="{e(B.SCOPE_DONE)}">{scoreboard(s, a, b, ca, cb, up)}
+<p><a class="next" href="{up}{compare_rel(ca['slug'], cb['slug'])}">{e(short_name(ca['name'], cb['name']))} vs {e(short_name(cb['name'], ca['name']))}, season by season</a></p></div>
+<noscript><p class="note">Choosing other players needs JavaScript. The pairs below open without it.</p></noscript>
+<details class="mubox" open><summary><h2>Classic matchups</h2></summary>{matchup_list(s, classic, up)}</details>
+<details class="mubox" open><summary><h2>Today's other matchups</h2></summary>{matchup_list(s, fresh, up)}</details>
+<p class="note">Players need one completed season ({season_label(LAST_COMPLETE)} or earlier). The score is categories led in the table above. It is about team results, not who was better.</p>
 <script src="{up}assets/compare.js" defer></script>"""
     desc = ("Compare any two NBA players' team success: record in their games, titles, playoff trips, final finish "
             "adjusted for league size and teammate help, season by season.")
     return rel, page(rel, "Compare any two NBA players: team success head to head | HoopsMatic", desc, body, up,
-                     robots="noindex, follow", canonical=BASE + "compare/")
+                     robots="noindex, follow", canonical=BASE + "compare/", finders=False)
 
 
 def comparison_rules_page(s):
@@ -2629,20 +2683,115 @@ def season_page(s, sy):
                      og=f"{OG}season/{lab}.png")
 
 
+# an empty spot the size of a face, so names line up when a player has no photo
+BLANK_MD = '<span class="hs md blank" aria-hidden="true"></span>'
+BLANK = '<span class="hs blank" aria-hidden="true"></span>'
+
+
+def season_star(s, f, sy):
+    """(pid, 'Finals MVP' or '') for a champion: its Finals MVP; before 1969, or when he played for the
+    other team, its most decorated player that season (Accolade score), then the one with most games."""
+    men = [(g, pid) for g, pid in s.roster.get((f, sy), []) if pid in s.ids]
+    for g, pid in men:
+        if "Finals MVP" in (s.d.players[pid].get("awY") or {}).get(str(sy), []):
+            return pid, "Finals MVP"
+    if not men:
+        return None, ""
+    return max(men, key=lambda x: ((s.d.players[x[1]].get("accY") or {}).get(str(sy), 0), x[0], s.ids[x[1]]["name"]))[1], ""
+
+
+# one colour per franchise that has won a title, for its dots in the chart
+TITLE_COLOR = {"BOS": "#007a33", "LAL": "#552583", "GSW": "#1d428a", "CHI": "#ce1141", "SAS": "#3b4248", "NYK": "#f58426",
+               "MIA": "#98002e", "DET": "#1d42ba", "PHI": "#006bb6", "OKC": "#007ac1", "HOU": "#ba0c2f", "MIL": "#00471b",
+               "CLE": "#860038", "SAC": "#5a2d81", "ATL": "#c8102e", "WAS": "#002b5c", "POR": "#e03a3e", "DAL": "#00538c",
+               "TOR": "#b4975a", "DEN": "#0e2240"}
+
+
+def more_links(up, links):
+    """Where to go from the end of a browse page."""
+    return ('<nav class="onward" aria-label="More in Team Success">'
+            + "".join(f'<a class="next" href="{up}{href}">{e(t)}</a>' for href, t in links) + "</nav>")
+
+
+def title_chart(s, up):
+    """Who won when: one line per franchise, a dot per title and a small one per lost Finals."""
+    won, lost = defaultdict(list), defaultdict(list)
+    for t in s.d.teams.values():
+        if t["s"] <= LAST_COMPLETE and t["po"] in ("Champion", "Finalist"):
+            (won if t["po"] == "Champion" else lost)[t["f"]].append(t["s"])
+    first, last = 1947, LAST_COMPLETE
+    x = lambda sy: f"{100 * (sy - first) / (last - first):.2f}%"
+    rows = []
+    for f in sorted(won, key=lambda f: (-len(won[f]), -max(won[f]))):
+        end = max(t["s"] for t in s.d.teams.values() if t["f"] == f)
+        dots = "".join(f'<i style="left:{x(y)}"></i>' for y in sorted(lost[f]))
+        dots += "".join(f'<a href="{season_label(y)}.html" style="left:{x(y)}" title="{season_label(y)}: {e(s.d.team(f, y)["name"])}" tabindex="-1" aria-hidden="true"></a>'
+                        for y in sorted(won[f]))
+        col = f' style="--c:{TITLE_COLOR[f]}"' if f in TITLE_COLOR else ""
+        rows.append(f'<li{col}><span class="tcn">{s.tlink(f, end)}</span><span class="tcl" aria-hidden="true">{dots}</span>'
+                    f'<b>{len(won[f])}<span class="vh"> titles: {", ".join(season_label(y) for y in sorted(won[f]))}</span></b></li>')
+    axis = "".join(f'<span style="left:{x(y)}">{y}</span>' for y in range(1950, last + 1, 10) if y <= last - 2)
+    return f"""<section class="tc"><h2>Who won when</h2>
+<div class="box"><p class="tcx" aria-hidden="true"><span class="tcl">{axis}</span></p><ol class="cut" data-cut="10" data-what="franchises">{''.join(rows)}</ol></div>
+<p class="note"><i class="k1"></i> won the title <i class="k2"></i> lost the Finals. Titles won in another city count for the franchise, under the name it has now.</p></section>"""
+
+
+def season_notes(s, up, champs):
+    """Three lines about the champions, worked out from the same standings."""
+    done = [t for t in s.d.teams.values() if t["s"] <= LAST_COMPLETE]
+    top = {sy: max(t["pct"] for t in done if t["s"] == sy) for sy in champs}
+    best = sum(1 for sy, t in champs.items() if t["pct"] == top[sy])
+    low = min(champs.values(), key=lambda t: (t["pct"], t["s"]))
+    miss = max((t for t in done if t["po"] != "Champion"), key=lambda t: (t["pct"], t["s"]))
+    how = {"Finalist": "lost in the Finals", "Conf Finalist": "lost in the conference finals"}.get(miss["po"], "did not win the title")
+
+    def line(t, txt):
+        lab = season_label(t["s"])
+        return f'<li>{s.logo(t["f"], t["s"], up)}<span>{txt} <a href="{lab}.html#t-{e(t["f"])}">{lab}</a></span></li>'
+    peak = max(champs.values(), key=lambda t: (t["pct"], t["s"]))
+    return ('<ul class="snotes">'
+            + line(peak, f'<b>{100 * best / len(champs):.0f}% of champions</b> also had the best record in the league. None was better than {e(s.city(peak["f"], peak["s"]))} ({peak["w"]}{EN}{peak["l"]}),')
+            + line(low, f'<b>Worst record to win it all:</b> {e(s.city(low["f"], low["s"]))}, {low["w"]}{EN}{low["l"]},')
+            + line(miss, f'<b>Best record without a title:</b> {e(s.city(miss["f"], miss["s"]))}, {miss["w"]}{EN}{miss["l"]}, {how},')
+            + "</ul>")
+
+
 def seasons_index(s):
     up = "../"
     rel = "seasons/index.html"
-    items = []
+    s._up = up
+    champs, decades = {}, defaultdict(list)
     for sy in range(LAST_COMPLETE, 1946, -1):
         ts = [t for t in s.d.teams.values() if t["s"] == sy]
         if not ts:
             continue
-        champ = min(ts, key=lambda t: t["rnk"])
-        items.append(f'<li><a href="{season_label(sy)}.html"><strong class="mono">{season_label(sy)}</strong></a> '
-                     f'<span class="det">{len(ts)} teams. #1 {e(s.city(champ["f"], sy))} ({champ["w"]}{EN}{champ["l"]})</span></li>')
-    body = f"""<header><h1>NBA final standings, every season</h1>
-<p class="subtitle">Every season from {season_label(1947)} to {season_label(LAST_COMPLETE)}, all teams ranked by final NBA finish (champion first, then playoff round, then win %).</p></header>
-<ul class="lists seasons">{''.join(items)}</ul>"""
+        t = champs[sy] = min(ts, key=lambda t: t["rnk"])
+        pid, mvp = season_star(s, t["f"], sy)
+        fin = t["series"][-1] if t["series"] else None
+        beat = f'beat {e(s.city(fin["opp"], sy))} {fin["w"]}{EN}{fin["l"]}' if fin else ""
+        who = (s.plink(pid, up) + (f'<span class="fm">, {mvp}</span>' if mvp else "")) if pid else ""
+        face = (s.pic(pid, up, "md") if pid else "") or BLANK_MD
+        lab = season_label(sy)
+        decades[sy // 10 * 10].append(
+            f'<li>{face}<div><p class="sr1"><a class="srl" href="{lab}.html">{lab}</a>{s.logo(t["f"], sy, up)}<b>{e(s.city(t["f"], sy))}</b>'
+            f'<span class="mono">{t["w"]}{EN}{t["l"]}</span></p><p class="sr2">{" · ".join(x for x in (who, beat) if x)}</p></div></li>')
+    live = sorted((t for t in s.d.teams.values() if t["s"] == CURRENT_SEASON), key=lambda t: (-t["pct"], -t["w"], t["name"]))
+    now = ""
+    if live:
+        lab = season_label(CURRENT_SEASON)
+        now = (f'<p class="snow"><a class="next" href="{lab}.html">{lab} so far</a> <span>Best records: '
+               + ", ".join(f'{s.logo(t["f"], CURRENT_SEASON, up)}{e(s.city(t["f"], CURRENT_SEASON))} <span class="mono">{t["w"]}{EN}{t["l"]}</span>' for t in live[:3]) + "</span></p>")
+    jump = "".join(f'<a href="#d{d}">{d}s</a>' for d in decades)
+    secs = "".join(f'<section id="d{d}"><h2>{d}s</h2><ol class="srows">{"".join(rows)}</ol></section>' for d, rows in decades.items())
+    body = f"""<header><h1>Every NBA champion, every season</h1>
+<p class="subtitle">Open a season to see where all its teams finished, from the champion to last place.</p></header>
+{now}{title_chart(s, up)}
+{season_notes(s, up, champs)}
+<nav class="jumps" aria-label="Decades">{jump}</nav>
+{secs}
+<p class="note">The player shown is the Finals MVP. Before the award existed, and in 1968-69, when Jerry West won it on the losing team, he is the champion's most decorated player that season. A decade groups seasons by the year they ended.</p>
+{more_links(up, [("lists/titles.html", "Players with the most titles"), ("lists/franchise-winningest.html", "Winningest player of every franchise"), ("lists/sixty-win-pace.html", "Players on the most 60-win teams")])}
+<script src="{up}assets/browse.js" defer></script>"""
     return rel, page(rel, "NBA final standings by season, 1946-47 to 2025-26 | HoopsMatic",
                      "Every NBA season since 1946-47 with all teams ranked by final finish: champion, runner-up, "
                      "playoff rounds and win %, with each team's records and most-used players.", body, up)
@@ -3035,6 +3184,73 @@ def story_html(s, st, up, heading_level=2, permalink=True):
 {('<ul class="takes">' + sup + '</ul>') if sup else ''}"""
 
 
+def fact_text(f, up):
+    return "".join((f'<a href="{up}{e(x[1])}">' + (f"<b>{e(x[0])}</b>" if x[2] else e(x[0])) + "</a>") if len(x) > 1 else e(x[0])
+                   for x in f["parts"])
+
+
+def stories_body(s, all_st, up):
+    """stories/index.html: the latest night's first items, who is on these lists most often, then one
+    block per earlier night with its news (not only its date) and the faces of everybody else on it."""
+    nights = [x for x in all_st if x.get("items")]
+    if not nights:
+        return "<header><h1>Last night in Team Success</h1></header><p class=\"empty\">No lists yet.</p>"
+
+    def day(st, full=False):
+        d = dt.date.fromisoformat(st["games_date"] if st.get("items") else st["date"])
+        return f'{d.strftime("%A")}, {nice_date(d.isoformat()).rsplit(",", 1)[0]}' + (f", {d.year}" if full else "")
+
+    def face(f, cls):
+        if f.get("pid") in s.ids:
+            return s.pic(f["pid"], up, cls)
+        lg = s.logo(f["team"][0], f["team"][1], up) if f.get("team") else ""
+        return f'<span class="hs {cls} tlogo">{lg}</span>' if lg else ""
+    cnt, last = defaultdict(int), {}
+    for st in nights:
+        for pid in {f["pid"] for f in st["items"] if f.get("pid") in s.ids and not f.get("archive")}:
+            cnt[pid] += 1
+            last.setdefault(pid, st)
+    often = sorted(cnt, key=lambda p: (-cnt[p], s.ids[p]["name"]))[:6]
+    board = "".join(prow(s, p, up, f'Last on <a href="{last[p]["date"]}.html">{e(nice_date(last[p]["games_date"]).rsplit(",", 1)[0])}</a>', f"{100 * cnt[p] / len(nights):.0f}%") for p in often)
+    top = nights[0]
+    n0 = len(top["items"])
+    rest, recent = [], [top["items"][0].get("pid") or str(top["items"][0].get("team"))]
+    for st in all_st:
+        if st is top:
+            continue
+        href = f'{st["date"]}.html'
+        if not st.get("items"):                            # before Nov. 19, 2026: one story a day
+            pic = next((s.pic(p, up, "md") for p, v in s.ids.items() if v["slug"] in st.get("players", [])[:1]), "")
+            rest.append(f'<li>{pic or BLANK_MD}<div><h3><a href="{href}">{e(day(st))}</a></h3><p>{e(st["headline"])}</p></div></li>')
+            continue
+        # the night's lead: its first item about somebody who did not lead the last three nights
+        key = lambda f: f.get("pid") or str(f.get("team"))
+        pool = [f for f in st["items"] if not f.get("archive")] or st["items"]
+        lead = next((f for f in pool if key(f) not in recent[-3:] and face(f, "md")), pool[0])
+        recent.append(key(lead))
+        faces, seen = [], {key(lead)}
+        for f in st["items"]:
+            if key(f) not in seen and face(f, "sm"):
+                seen.add(key(f))
+                faces.append(face(f, "sm"))
+        more = len(st["items"]) - 1
+        g = st.get("games", 0)
+        rest.append(f'<li>{face(lead, "md") or BLANK_MD}<div><h3><a href="{href}">{e(day(st))}</a> <span class="sub">{g} game{"" if g == 1 else "s"}</span></h3>'
+                    f'<p>{fact_text(lead, up)}</p>'
+                    + (f'<a class="nmore" href="{href}">{"".join(faces[:6])}<span>{more} more</span></a>' if more else "") + "</div></li>")
+    return f"""<header><h1>Last night in Team Success</h1>
+<p class="subtitle">Who passed whom, which teams are off to record starts and who wins without their star, every morning after games.</p></header>
+<section><h2>{e(day(top, True))}</h2>
+{fact_rows(s, top["items"][:6], up)}
+{f'<p class="after"><a class="next" href="{top["date"]}.html">All {n0} from {e(day(top))}</a></p>' if n0 > 6 else ""}</section>
+<section><h2>On the list most often</h2><ul class="rows often">{board}</ul>
+<p class="note">Share of nights since {e(nice_date(nights[-1]["games_date"]))} with at least one item about him.</p></section>
+<section><h2>Earlier nights</h2><ol class="nights cut" data-cut="12" data-what="nights">{''.join(rest)}</ol></section>
+<p class="note">Built every morning from the night's results, and each line links to the numbers behind it. <a href="{up}how-we-count.html#facts">The rules</a></p>
+{more_links(up, [("lists/winning-without-him.html", "Teams winning without him"), ("lists/teammate-swings.html", "Biggest teammate swings"), ("lists/career-wins.html", "Most career wins")])}
+<script src="{up}assets/browse.js" defer></script>"""
+
+
 def story_pages(s):
     out = []
     all_st = stories(s)
@@ -3057,15 +3273,10 @@ def story_pages(s):
         out.append((rel, page(rel, f"{st['headline']} ({nice_date(st['date'])}) | HoopsMatic",
                               (f"{nice_date(st['date'])}: " + " ".join(st["body"]))[:300], body, up,
                               robots="noindex, follow", og=og)))
-    items = "".join(f'<li><a href="{x["date"]}.html"><strong>{e(x["headline"])}</strong></a>'
-                    f'<span class="det">{e(nice_date(x["date"]))}. Data through {e(nice_date(x["cutoff"]))}.</span></li>'
-                    for x in all_st)
-    body = f"""<header><h1>Last night in Team Success: every list</h1>
-<p class="subtitle">One dated list each morning from the nightly data, newest first (before Nov. 19, 2026: one story a day). Each item is built from templates; the rules are published with the methodology.</p></header>
-<ul class="lists seasons">{items or '<li>No stories yet.</li>'}</ul>"""
     out.append(("stories/index.html", page("stories/index.html", "Last night in Team Success: archive | HoopsMatic",
                                            "Every daily Team Success story: career milestones, tonight's matchups, team "
-                                           "records during absences and historical comparisons, with the data cutoff.", body, "../")))
+                                           "records during absences and historical comparisons, with the data cutoff.",
+                                           stories_body(s, all_st, "../"), "../")))
     return out
 
 
@@ -3292,20 +3503,35 @@ def az_pages(s):
         if s.has_page(pid):
             groups[last_name_key(v["name"])[0]].append(pid)
     out = []
-    nav = " ".join(f'<a href="{c}.html">{c.upper()}</a>' for c in "abcdefghijklmnopqrstuvwxyz")
+    letters = [c for c in "abcdefghijklmnopqrstuvwxyz" if groups.get(c)]
+    now = set(s.cur["players"]) if s.cur else set()
     for c in "abcdefghijklmnopqrstuvwxyz":
         pids = sorted(groups.get(c, []), key=lambda p: last_name_key(s.ids[p]["name"])[1:])
-        items = []
-        for pid in pids:
+        nav = "".join(f'<a href="{x}.html"{" aria-current=page" if x == c else ""}>{x.upper()}</a>' for x in letters)
+        rows = []
+        for n, pid in enumerate(pids):
             st = s.d.players.get(pid, {"seasons": []})["seasons"]
             ys = sorted({x["s"] for x in st if x["g"]})
-            if s.cur and pid in s.cur["players"]:
+            if pid in now:
                 ys.append(CURRENT_SEASON)
-            span = f"{season_label(ys[0])} to {season_label(ys[-1])}" if ys else ""
-            items.append(f'<li>{s.plink(pid, "../")} <span class="sub">{e(span)}</span></li>')
+            span = (season_label(ys[0]) + (f" to {season_label(ys[-1])}" if ys[-1] != ys[0] else "")) if ys else ""
+            sm = A.summary(s.d, pid) if pid in s.d.players else {"w": 0, "l": 0, "titles": 0}
+            w, l, t = sm["w"], sm["l"], sm["titles"]
+            sub = span + (f" · {t} title{'' if t == 1 else 's'}" if t else "")
+            num = f'{w:,}{EN}{l:,}<small>{pct1(A.pct(w, l))}</small>' if w + l else "<small>No games yet</small>"
+            rows.append((-w, n, f'<li data-n="{n}" data-w="{w}" data-g="{w + l}" data-t="{t}"{" data-now" if pid in now else ""}>{s.pic(pid, "../") or BLANK}'
+                         f'<span class="who">{s.plink(pid, "../")}<small>{e(sub)}</small></span><span class="num">{num}</span></li>'))
+        rows.sort(key=lambda x: x[:2])
         rel = f"players/{c}.html"
-        body = f"""<header><h1>Players: {c.upper()}</h1><p class="subtitle">{len(pids)} players whose last name starts with {c.upper()}.</p></header>
-<p class="az">{nav}</p><ul class="azl">{''.join(items)}</ul>"""
+        k = letters.index(c) if c in letters else len(letters)
+        nn = sum(1 for p in pids if p in now)
+        body = f"""<header><h1>NBA players: {c.upper()}</h1><p class="subtitle">His team's record in the games he played, for all {len(pids)} players whose last name starts with {c.upper()}.</p></header>
+<nav class="letters" aria-label="Last name">{nav}</nav>
+<div class="seg tall msort" role="group" aria-label="Sort" id="psort" hidden><button type="button" class="pill" data-s="w" aria-pressed="true">Wins</button><button type="button" class="pill" data-s="p" aria-pressed="false">Win %</button><button type="button" class="pill" data-s="t" aria-pressed="false">Titles</button><button type="button" class="pill" data-s="n" aria-pressed="false">A to Z</button>{'<button type="button" class="pill" id="pnow" aria-pressed="false">Active</button>' if nn else ''}</div>
+<ol class="rows plist cut" id="plist" data-cut="30" data-what="players">{''.join(x[2] for x in rows)}</ol>
+<p class="note" id="pnote">Regular season, {B.SCOPE_LIVE}. Win % sorts players with 200 or more games first.</p>
+{more_links("../", ([(f"players/{letters[k + 1]}.html", f"Players: {letters[k + 1].upper()}")] if k + 1 < len(letters) else []) + [("lists/career-wins.html", "Most career wins, every player"), ("compare/", "Compare two players")])}
+<script src="../assets/browse.js" defer></script>"""
         out.append((rel, page(rel, f"NBA players {c.upper()}: team records with and without them | HoopsMatic",
                               f"Team Success pages for the {len(pids)} NBA players whose last name starts with {c.upper()}: "
                               "team record with and without each of them, every season.", body, "../")))
