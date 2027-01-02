@@ -1,8 +1,50 @@
 {
- "against": "2027-01-01|2026-12-31",
- "cutoff": "2026-12-31",
+ "against": "2027-01-02|2027-01-01",
+ "cutoff": "2027-01-01",
  "date": "2027-01-02",
  "facts": [
+  {
+   "href": "seasons/2026-27.html#t-SAC",
+   "key": "start:worst:SAC:32|Team=The Sacramento Kings/k=79/n=32/rec=4–28/team=the Sacramento Kings",
+   "parts": [
+    [
+     "At 4–28, "
+    ],
+    [
+     "the Sacramento Kings",
+     "seasons/2026-27.html#t-SAC",
+     1
+    ],
+    [
+     " are off to the worst 32-game start in franchise history (79 seasons)."
+    ]
+   ],
+   "pid": null,
+   "team": [
+    "SAC",
+    2027
+   ],
+   "tpl": "start-fr-ever-worst#2",
+   "type": "start"
+  },
+  {
+   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
+   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=22/rec=0–22/tm=the Milwaukee Bucks",
+   "parts": [
+    [
+     "Jericho Sims",
+     "player/jericho-sims.html",
+     1
+    ],
+    [
+     " has played 22 games for the Milwaukee Bucks this season, and they've lost all of them (0–22)."
+    ]
+   ],
+   "pid": "1630579",
+   "team": null,
+   "tpl": "split-winless-with#3",
+   "type": "split"
+  },
   {
    "href": "lists/winning-without-him.html?hl=leaky-black#p-leaky-black",
    "key": "split:winless-without:leaky-black|P=Leaky Black/Tm=The Sacramento Kings/n=8/rec=0–8/tm=the Sacramento Kings",
@@ -25,55 +67,58 @@
    "type": "split"
   },
   {
-   "href": "player/jusuf-nurkic.html?vs=BOS#vs-BOS",
-   "key": "matchup:jusuf-nurkic:BOS|Opp=The Boston Celtics/P=Jusuf Nurkic/a=a/opp=the Boston Celtics/pct=26.1%/rec=6–17/tries=only 6 times in 23 tries/won=6 of 23",
+   "href": "player/james-harden.html?vs=CHA#vs-CHA",
+   "key": "matchup:james-harden:CHA|Opp=The Charlotte Hornets/P=James Harden/a=an/opp=the Charlotte Hornets/pct=87.5%/rec=28–4/tries=only 28 times in 32 tries/won=28 of 32",
    "parts": [
     [
-     "Jusuf Nurkic",
-     "player/jusuf-nurkic.html",
+     "Good sign for "
+    ],
+    [
+     "James Harden",
+     "player/james-harden.html",
      1
     ],
     [
-     "'s teams are just "
+     " tonight. His teams are "
     ],
     [
-     "6–17",
-     "player/jusuf-nurkic.html?vs=BOS#vs-BOS",
+     "28–4",
+     "player/james-harden.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " against the Boston Celtics, who they play tonight."
+     " against the Charlotte Hornets."
     ]
    ],
-   "pid": "203994",
+   "pid": "201935",
    "team": null,
-   "tpl": "tonight-bad#2",
+   "tpl": "tonight-good#3",
    "type": "matchup"
   },
   {
-   "href": "player/jakob-poeltl.html?vs=LAC#vs-LAC",
-   "key": "matchup:jakob-poeltl:LAC|Opp=The LA Clippers/P=Jakob Poeltl/a=a/opp=the LA Clippers/pct=30.4%/rec=7–16/tries=only 7 times in 23 tries/won=7 of 23",
+   "href": "player/donovan-mitchell.html?vs=CHA#vs-CHA",
+   "key": "matchup:donovan-mitchell:CHA|Opp=The Charlotte Hornets/P=Donovan Mitchell/a=an/opp=the Charlotte Hornets/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
    "parts": [
     [
-     "Jakob Poeltl",
-     "player/jakob-poeltl.html",
+     "Donovan Mitchell",
+     "player/donovan-mitchell.html",
      1
     ],
     [
-     " faces the LA Clippers tonight. His teams are "
+     " takes on the Charlotte Hornets tonight, a matchup his teams have won "
     ],
     [
-     "7–16",
-     "player/jakob-poeltl.html?vs=LAC#vs-LAC",
+     "16 of 20",
+     "player/donovan-mitchell.html?vs=CHA#vs-CHA",
      0
     ],
     [
-     " against them, a 30.4% win rate."
+     " times."
     ]
    ],
-   "pid": "1627751",
+   "pid": "1628378",
    "team": null,
-   "tpl": "tonight-bad#0",
+   "tpl": "tonight-good#4",
    "type": "matchup"
   },
   {
@@ -111,6 +156,40 @@
    "type": "mates"
   },
   {
+   "href": "player/shai-gilgeous-alexander.html#mates",
+   "key": "mates:together:shai-gilgeous-alexander:jaylin-williams|P=Shai Gilgeous-Alexander/Q=Jaylin Williams/n=207/rec=155–52 (74.9%)/tag=No. 4 among current teammates with 200+ games",
+   "parts": [
+    [
+     "Shai Gilgeous-Alexander",
+     "player/shai-gilgeous-alexander.html",
+     1
+    ],
+    [
+     " and "
+    ],
+    [
+     "Jaylin Williams",
+     "player/jaylin-williams.html",
+     1
+    ],
+    [
+     " make a winning pair, "
+    ],
+    [
+     "155–52 (74.9%)",
+     "player/shai-gilgeous-alexander.html#mates",
+     0
+    ],
+    [
+     " in 207 games together, No. 4 among current teammates with 200+ games."
+    ]
+   ],
+   "pid": "1628983",
+   "team": null,
+   "tpl": "mates-together#4",
+   "type": "mates"
+  },
+  {
    "href": "seasons/1949-50.html#t-SAC",
    "key": "onthisday:1950:SAC|AP=A/ap=a/final=51–17/pace=62/rec=19–8/season=1949-50/team=Rochester Royals",
    "parts": [
@@ -133,48 +212,6 @@
    ],
    "tpl": "archive-pace#5",
    "type": "onthisday"
-  },
-  {
-   "href": "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
-   "key": "pass:career-wins:tobias-harris:ricky-pierce|P=Tobias Harris/names=Ricky Pierce and Zaza Pachulia/rank=No. 171/val=546",
-   "parts": [
-    [
-     "Tobias Harris",
-     "player/tobias-harris.html",
-     1
-    ],
-    [
-     " now has more career wins than "
-    ],
-    [
-     "Ricky Pierce",
-     "player/ricky-pierce.html",
-     0
-    ],
-    [
-     " and "
-    ],
-    [
-     "Zaza Pachulia",
-     "player/zaza-pachulia.html",
-     0
-    ],
-    [
-     ", 546 in all, good for "
-    ],
-    [
-     "No. 171",
-     "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
-     0
-    ],
-    [
-     "."
-    ]
-   ],
-   "pid": "202699",
-   "team": null,
-   "tpl": "wins-pass#6",
-   "type": "pass"
   }
  ],
  "history": {
@@ -573,12 +610,14 @@
    "onthisday:2012:CHI|AP=A/ap=a/final=50–16/pace=62/rec=4–1/season=2011-12/team=Chicago Bulls"
   ],
   "2027-01-02": [
+   "start:worst:SAC:32|Team=The Sacramento Kings/k=79/n=32/rec=4–28/team=the Sacramento Kings",
+   "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=22/rec=0–22/tm=the Milwaukee Bucks",
    "split:winless-without:leaky-black|P=Leaky Black/Tm=The Sacramento Kings/n=8/rec=0–8/tm=the Sacramento Kings",
-   "matchup:jusuf-nurkic:BOS|Opp=The Boston Celtics/P=Jusuf Nurkic/a=a/opp=the Boston Celtics/pct=26.1%/rec=6–17/tries=only 6 times in 23 tries/won=6 of 23",
-   "matchup:jakob-poeltl:LAC|Opp=The LA Clippers/P=Jakob Poeltl/a=a/opp=the LA Clippers/pct=30.4%/rec=7–16/tries=only 7 times in 23 tries/won=7 of 23",
+   "matchup:james-harden:CHA|Opp=The Charlotte Hornets/P=James Harden/a=an/opp=the Charlotte Hornets/pct=87.5%/rec=28–4/tries=only 28 times in 32 tries/won=28 of 32",
+   "matchup:donovan-mitchell:CHA|Opp=The Charlotte Hornets/P=Donovan Mitchell/a=an/opp=the Charlotte Hornets/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
    "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=27.3/o=21–38/op=35.6%/t=73–43/tag=the No. 6 drop for an active player/tp=62.9%",
-   "onthisday:1950:SAC|AP=A/ap=a/final=51–17/pace=62/rec=19–8/season=1949-50/team=Rochester Royals",
-   "pass:career-wins:tobias-harris:ricky-pierce|P=Tobias Harris/names=Ricky Pierce and Zaza Pachulia/rank=No. 171/val=546"
+   "mates:together:shai-gilgeous-alexander:jaylin-williams|P=Shai Gilgeous-Alexander/Q=Jaylin Williams/n=207/rec=155–52 (74.9%)/tag=No. 4 among current teammates with 200+ games",
+   "onthisday:1950:SAC|AP=A/ap=a/final=51–17/pace=62/rec=19–8/season=1949-50/team=Rochester Royals"
   ]
  }
 }

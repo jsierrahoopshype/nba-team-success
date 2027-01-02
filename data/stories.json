@@ -2,6 +2,404 @@
  "stories": [
   {
    "body": [
+    "Keyonte George's career record with him on the floor has slipped to 100 games under .500.",
+    "Jaylen Brown climbed to No. 38 in career win % (65.4%) among players with 500+ games, ahead of Serge Ibaka.",
+    "With a 64.3% career win rate, Derrick White is now ahead of Wilt Chamberlain (Hall of Famer) and Donovan Mitchell (7-time All-Star), No. 50 among players with 500+ games.",
+    "Joel Embiid is up to No. 157 in career wins minus losses at +160, after passing Paul Westphal (Hall of Famer), Dick Barnett (Hall of Famer) and Steve Smith.",
+    "Tobias Harris now has more career wins than Jimmy Butler (6-time All-Star) and Kurt Rambis, 547 in all, good for No. 171.",
+    "This is the worst start the Milwaukee Bucks have ever had. They're 5–31 through 36 games, the low point in 59 seasons.",
+    "The LA Clippers sit at 6–28, a start they haven't seen through 34 games since 1998-99 (4–30).",
+    "The San Antonio Spurs are off to a 31–6 start, the franchise's best through 37 games since 2015-16 (31–6).",
+    "When Bruce Thornton sits, the Houston Rockets are 7–11. When he plays, 15–1 (16 played, 18 missed).",
+    "The Washington Wizards are 10–8 without Tre Mann and 2–15 with him (17 played, 18 missed)."
+   ],
+   "cutoff": "2027-01-01",
+   "date": "2027-01-02",
+   "games": 6,
+   "games_date": "2027-01-01",
+   "headline": "Last night in Team Success · Jan. 1 games",
+   "img": "stories/img/2027-01-02.png",
+   "items": [
+    {
+     "href": "lists/wins-minus-losses.html?hl=keyonte-george#p-keyonte-george",
+     "key": "wl-mark:keyonte-george:-100",
+     "parts": [
+      [
+       "Keyonte George",
+       "player/keyonte-george.html",
+       1
+      ],
+      [
+       "'s career record with him on the floor has slipped to "
+      ],
+      [
+       "100",
+       "lists/wins-minus-losses.html?hl=keyonte-george#p-keyonte-george",
+       0
+      ],
+      [
+       " games under .500."
+      ]
+     ],
+     "pid": "1641718",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-mark-down#1",
+     "type": "wl-mark"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=jaylen-brown#p-jaylen-brown",
+     "key": "pct-pass:jaylen-brown:serge-ibaka",
+     "parts": [
+      [
+       "Jaylen Brown",
+       "player/jaylen-brown.html",
+       1
+      ],
+      [
+       " climbed to "
+      ],
+      [
+       "No. 38",
+       "lists/career-wins.html?sort=pct&cg=500&hl=jaylen-brown#p-jaylen-brown",
+       0
+      ],
+      [
+       " in career win % (65.4%) among players with 500+ games, ahead of "
+      ],
+      [
+       "Serge Ibaka",
+       "player/serge-ibaka.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "serge-ibaka"
+     ],
+     "pid": "1627759",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#7",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+     "key": "pct-pass:derrick-white:wilt-chamberlain",
+     "parts": [
+      [
+       "With a 64.3% career win rate, "
+      ],
+      [
+       "Derrick White",
+       "player/derrick-white.html",
+       1
+      ],
+      [
+       " is now ahead of "
+      ],
+      [
+       "Wilt Chamberlain",
+       "player/wilt-chamberlain.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Donovan Mitchell",
+       "player/donovan-mitchell.html",
+       0
+      ],
+      [
+       " (7-time All-Star), "
+      ],
+      [
+       "No. 50",
+       "lists/career-wins.html?sort=pct&cg=500&hl=derrick-white#p-derrick-white",
+       0
+      ],
+      [
+       " among players with 500+ games."
+      ]
+     ],
+     "passed": [
+      "donovan-mitchell",
+      "wilt-chamberlain"
+     ],
+     "pid": "1628401",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "pct-pass#3",
+     "type": "pct-pass"
+    },
+    {
+     "href": "lists/wins-minus-losses.html?hl=joel-embiid#p-joel-embiid",
+     "key": "wl-pass:joel-embiid:paul-westphal",
+     "parts": [
+      [
+       "Joel Embiid",
+       "player/joel-embiid.html",
+       1
+      ],
+      [
+       " is up to "
+      ],
+      [
+       "No. 157",
+       "lists/wins-minus-losses.html?hl=joel-embiid#p-joel-embiid",
+       0
+      ],
+      [
+       " in career wins minus losses at +160, after passing "
+      ],
+      [
+       "Paul Westphal",
+       "player/paul-westphal.html",
+       0
+      ],
+      [
+       " (Hall of Famer), "
+      ],
+      [
+       "Dick Barnett",
+       "player/dick-barnett.html",
+       0
+      ],
+      [
+       " (Hall of Famer) and "
+      ],
+      [
+       "Steve Smith",
+       "player/steve-smith.html",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "dick-barnett",
+      "steve-smith",
+      "paul-westphal"
+     ],
+     "pid": "203954",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wl-pass#5",
+     "type": "wl-pass"
+    },
+    {
+     "href": "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+     "key": "wins-pass:tobias-harris:jimmy-butler",
+     "parts": [
+      [
+       "Tobias Harris",
+       "player/tobias-harris.html",
+       1
+      ],
+      [
+       " now has more career wins than "
+      ],
+      [
+       "Jimmy Butler",
+       "player/jimmy-butler.html",
+       0
+      ],
+      [
+       " (6-time All-Star) and "
+      ],
+      [
+       "Kurt Rambis",
+       "player/kurt-rambis.html",
+       0
+      ],
+      [
+       ", 547 in all, good for "
+      ],
+      [
+       "No. 171",
+       "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+       0
+      ],
+      [
+       "."
+      ]
+     ],
+     "passed": [
+      "kurt-rambis",
+      "jimmy-butler"
+     ],
+     "pid": "202699",
+     "scope": "incl. 2026-27 to date",
+     "team": null,
+     "tpl": "wins-pass#6",
+     "type": "wins-pass"
+    },
+    {
+     "href": "seasons/2026-27.html#t-MIL",
+     "key": "start:worst:MIL:36",
+     "parts": [
+      [
+       "This is the worst start "
+      ],
+      [
+       "the Milwaukee Bucks",
+       "seasons/2026-27.html#t-MIL",
+       1
+      ],
+      [
+       " have ever had. They're 5–31 through 36 games, the low point in 59 seasons."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "MIL",
+      2027
+     ],
+     "tpl": "start-fr-ever-worst#4",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-LAC",
+     "key": "start:worst:LAC:34",
+     "parts": [
+      [
+       "The LA Clippers",
+       "seasons/2026-27.html#t-LAC",
+       1
+      ],
+      [
+       " sit at 6–28, a start they haven't seen through 34 games since "
+      ],
+      [
+       "1998-99",
+       "seasons/1998-99.html#t-LAC",
+       0
+      ],
+      [
+       " (4–30)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "LAC",
+      2027
+     ],
+     "tpl": "start-fr-since-worst#7",
+     "type": "start"
+    },
+    {
+     "href": "seasons/2026-27.html#t-SAS",
+     "key": "start:best:SAS:37",
+     "parts": [
+      [
+       "The San Antonio Spurs",
+       "seasons/2026-27.html#t-SAS",
+       1
+      ],
+      [
+       " are off to a 31–6 start, the franchise's best through 37 games since "
+      ],
+      [
+       "2015-16",
+       "seasons/2015-16.html#t-SAS",
+       0
+      ],
+      [
+       " (31–6)."
+      ]
+     ],
+     "pid": null,
+     "scope": "2026-27 to date",
+     "team": [
+      "SAS",
+      2027
+     ],
+     "tpl": "start-fr-since-best#4",
+     "type": "start"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+     "key": "ww:bruce-thornton",
+     "parts": [
+      [
+       "When "
+      ],
+      [
+       "Bruce Thornton",
+       "player/bruce-thornton.html",
+       1
+      ],
+      [
+       " sits, the Houston Rockets are "
+      ],
+      [
+       "7–11",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=bruce-thornton#p-bruce-thornton",
+       0
+      ],
+      [
+       ". When he plays, 15–1 (16 played, 18 missed)."
+      ]
+     ],
+     "pid": "1643570",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-with#6",
+     "type": "ww"
+    },
+    {
+     "href": "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+     "key": "ww:tre-mann",
+     "parts": [
+      [
+       "The Washington Wizards are "
+      ],
+      [
+       "10–8",
+       "lists/winning-without-him.html?mp=10&mm=8&hl=tre-mann#p-tre-mann",
+       0
+      ],
+      [
+       " without "
+      ],
+      [
+       "Tre Mann",
+       "player/tre-mann.html",
+       1
+      ],
+      [
+       " and 2–15 with him (17 played, 18 missed)."
+      ]
+     ],
+     "pid": "1630544",
+     "scope": "2026-27 to date",
+     "team": null,
+     "tpl": "ww-without#0",
+     "type": "ww"
+    }
+   ],
+   "kind": "night",
+   "players": [
+    "keyonte-george",
+    "jaylen-brown",
+    "derrick-white",
+    "joel-embiid",
+    "tobias-harris",
+    "bruce-thornton",
+    "tre-mann"
+   ],
+   "quiet": 0,
+   "rule": "night",
+   "stale": 0
+  },
+  {
+   "body": [
     "Donovan Mitchell's 64.3% career win rate now tops Wilt Chamberlain (Hall of Famer) and Derrick White. He's No. 50 among players with 500+ games.",
     "Jamal Murray passed Kobe Bryant (Hall of Famer), Don Nelson (Hall of Famer as a coach), Marc Iavaroni and Kurt Rambis in career win % and is now at 62.1%, No. 92 among players with 500+ games.",
     "Shai Gilgeous-Alexander moved past Paul Silas and Fred VanVleet in career win %. At 62.1%, he's No. 97 among players with 500+ games.",
