@@ -55,6 +55,19 @@ def test_compare_opens_with_a_result():
     assert 'class="finder top"' not in t and 'class="finder bottom"' not in t
 
 
+def test_compare_opens_with_the_season_table():
+    """The pair it opens with has its season table in the page, the same one as on the pair's own page."""
+    t = read("compare/index.html")
+    a, b = re.search(r'data-a="([^"]+)" data-b="([^"]+)"', t).groups()
+    sec = t[t.index('<section><h2 id="cap-cmp">'):t.index('<p class="more">')]
+    assert t.index('class="tally"') < t.index('id="cap-cmp"') < t.index('class="mubox"')
+    assert sec.count("<tr><td") == sec.count('<div class="cc-h">') > 0
+    lo, hi = sorted((a, b))
+    if (a, b) == (lo, hi) and f"{lo}--{hi}" in json.loads(read("assets/compare-pairs.json")):
+        assert sec.strip() in read(f"compare/{lo}--{hi}.html")
+    assert "season by season</a>" not in t                          # nothing left to open
+
+
 def test_players_rows_have_numbers_and_keep_everybody():
     total = 0
     for c in "abcdefghijklmnopqrstuvwxyz":
