@@ -1,226 +1,180 @@
 {
  "against": "2027-01-01|2026-12-31",
  "cutoff": "2026-12-31",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "facts": [
   {
-   "href": "seasons/2026-27.html#t-ATL",
-   "key": "start:best:ATL:33|Team=The Atlanta Hawks/n=33/rec=20–13/team=the Atlanta Hawks/then=the 2015-16 Atlanta Hawks/then_rec=also 20–13",
+   "href": "lists/winning-without-him.html?hl=leaky-black#p-leaky-black",
+   "key": "split:winless-without:leaky-black|P=Leaky Black/Tm=The Sacramento Kings/n=8/rec=0–8/tm=the Sacramento Kings",
    "parts": [
     [
-     "The Atlanta Hawks",
-     "seasons/2026-27.html#t-ATL",
+     "The Sacramento Kings are 0–8 in the games "
+    ],
+    [
+     "Leaky Black",
+     "player/leaky-black.html",
      1
     ],
     [
-     " are off to a 20–13 start, the franchise's best through 33 games since "
-    ],
-    [
-     "the 2015-16 Atlanta Hawks",
-     "seasons/2015-16.html#t-ATL",
-     0
-    ],
-    [
-     " (also 20–13)."
+     " has missed this season."
     ]
    ],
-   "pid": null,
-   "team": [
-    "ATL",
-    2027
-   ],
-   "tpl": "start-fr-since-best#4",
-   "type": "start"
-  },
-  {
-   "href": "seasons/2026-27.html#t-SAS",
-   "key": "start:best:SAS:36|Team=The San Antonio Spurs/n=36/rec=30–6/team=the San Antonio Spurs/then=the 2015-16 San Antonio Spurs/then_rec=also 30–6",
-   "parts": [
-    [
-     "The San Antonio Spurs",
-     "seasons/2026-27.html#t-SAS",
-     1
-    ],
-    [
-     " haven't started this well since "
-    ],
-    [
-     "the 2015-16 San Antonio Spurs",
-     "seasons/2015-16.html#t-SAS",
-     0
-    ],
-    [
-     ", when they were also 30–6 through 36 games. This year they're 30–6."
-    ]
-   ],
-   "pid": null,
-   "team": [
-    "SAS",
-    2027
-   ],
-   "tpl": "start-fr-since-best#1",
-   "type": "start"
-  },
-  {
-   "href": "lists/winning-without-him.html?hl=jericho-sims#p-jericho-sims",
-   "key": "split:winless-with:jericho-sims|P=Jericho Sims/Tm=The Milwaukee Bucks/n=21/rec=0–21/tm=the Milwaukee Bucks",
-   "parts": [
-    [
-     "The Milwaukee Bucks haven't won with "
-    ],
-    [
-     "Jericho Sims",
-     "player/jericho-sims.html",
-     1
-    ],
-    [
-     " in the lineup this season, 0–21 in his 21 games."
-    ]
-   ],
-   "pid": "1630579",
+   "pid": "1641778",
    "team": null,
-   "tpl": "split-winless-with#1",
+   "tpl": "split-winless-without#0",
    "type": "split"
   },
   {
-   "href": "lists/winning-without-him.html?hl=alex-karaban#p-alex-karaban",
-   "key": "split:winless-with:alex-karaban|P=Alex Karaban/Tm=The Sacramento Kings/n=12/rec=0–12/tm=the Sacramento Kings",
+   "href": "player/jusuf-nurkic.html?vs=BOS#vs-BOS",
+   "key": "matchup:jusuf-nurkic:BOS|Opp=The Boston Celtics/P=Jusuf Nurkic/a=a/opp=the Boston Celtics/pct=26.1%/rec=6–17/tries=only 6 times in 23 tries/won=6 of 23",
    "parts": [
     [
-     "The Sacramento Kings are still looking for a win with "
-    ],
-    [
-     "Alex Karaban",
-     "player/alex-karaban.html",
+     "Jusuf Nurkic",
+     "player/jusuf-nurkic.html",
      1
     ],
     [
-     " on the floor (0–12)."
-    ]
-   ],
-   "pid": "1642284",
-   "team": null,
-   "tpl": "split-winless-with#4",
-   "type": "split"
-  },
-  {
-   "href": "player/harrison-barnes.html?vs=WAS#vs-WAS",
-   "key": "matchup:harrison-barnes:WAS|Opp=The Washington Wizards/P=Harrison Barnes/a=an/opp=the Washington Wizards/pct=82.1%/rec=23–5/tries=only 23 times in 28 tries/won=23 of 28",
-   "parts": [
-    [
-     "Good sign for "
+     "'s teams are just "
     ],
     [
-     "Harrison Barnes",
-     "player/harrison-barnes.html",
-     1
-    ],
-    [
-     " tonight. His teams are "
-    ],
-    [
-     "23–5",
-     "player/harrison-barnes.html?vs=WAS#vs-WAS",
+     "6–17",
+     "player/jusuf-nurkic.html?vs=BOS#vs-BOS",
      0
     ],
     [
-     " against the Washington Wizards."
+     " against the Boston Celtics, who they play tonight."
     ]
    ],
-   "pid": "203084",
+   "pid": "203994",
    "team": null,
-   "tpl": "tonight-good#3",
+   "tpl": "tonight-bad#2",
    "type": "matchup"
   },
   {
-   "href": "player/luke-kornet.html?vs=WAS#vs-WAS",
-   "key": "matchup:luke-kornet:WAS|Opp=The Washington Wizards/P=Luke Kornet/a=an/opp=the Washington Wizards/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
+   "href": "player/jakob-poeltl.html?vs=LAC#vs-LAC",
+   "key": "matchup:jakob-poeltl:LAC|Opp=The LA Clippers/P=Jakob Poeltl/a=a/opp=the LA Clippers/pct=30.4%/rec=7–16/tries=only 7 times in 23 tries/won=7 of 23",
    "parts": [
     [
-     "Tonight "
-    ],
-    [
-     "Luke Kornet",
-     "player/luke-kornet.html",
+     "Jakob Poeltl",
+     "player/jakob-poeltl.html",
      1
     ],
     [
-     " sees the Washington Wizards again. His teams have won 80.0% of those games ("
+     " faces the LA Clippers tonight. His teams are "
     ],
     [
-     "16–4",
-     "player/luke-kornet.html?vs=WAS#vs-WAS",
+     "7–16",
+     "player/jakob-poeltl.html?vs=LAC#vs-LAC",
      0
     ],
     [
-     ")."
+     " against them, a 30.4% win rate."
     ]
    ],
-   "pid": "1628436",
+   "pid": "1627751",
    "team": null,
-   "tpl": "tonight-good#5",
+   "tpl": "tonight-bad#0",
    "type": "matchup"
   },
   {
-   "href": "lists/teammate-swings.html#as-paul-reed--joel-embiid",
-   "key": "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%",
+   "href": "lists/teammate-swings.html#as-gui-santos--stephen-curry",
+   "key": "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=27.3/o=21–38/op=35.6%/t=73–43/tag=the No. 6 drop for an active player/tp=62.9%",
    "parts": [
     [
-     "With "
-    ],
-    [
-     "Joel Embiid",
-     "player/joel-embiid.html",
-     0
-    ],
-    [
-     ", "
-    ],
-    [
-     "Paul Reed",
-     "player/paul-reed.html",
+     "Gui Santos",
+     "player/gui-santos.html",
      1
     ],
     [
-     "'s teams win 68.6% of the time. Without him, 41.1%. That 27.5-point gap is "
+     " has won 62.9% of the games he's played alongside "
     ],
     [
-     "the No. 5 drop for an active player",
-     "lists/teammate-swings.html#as-paul-reed--joel-embiid",
+     "Stephen Curry",
+     "player/stephen-curry.html",
+     0
+    ],
+    [
+     " and 35.6% without him, "
+    ],
+    [
+     "the No. 6 drop for an active player",
+     "lists/teammate-swings.html#as-gui-santos--stephen-curry",
      0
     ],
     [
      "."
     ]
    ],
-   "pid": "1630194",
+   "pid": "1630611",
    "team": null,
-   "tpl": "mates-drop#2",
+   "tpl": "mates-drop#7",
    "type": "mates"
   },
   {
-   "href": "seasons/2011-12.html#t-CHI",
-   "key": "onthisday:2012:CHI|AP=A/ap=a/final=50–16/pace=62/rec=4–1/season=2011-12/team=Chicago Bulls",
+   "href": "seasons/1949-50.html#t-SAC",
+   "key": "onthisday:1950:SAC|AP=A/ap=a/final=51–17/pace=62/rec=19–8/season=1949-50/team=Rochester Royals",
    "parts": [
     [
-     "A 62-win pace team, the 2011-12 "
+     "The "
     ],
     [
-     "Chicago Bulls",
-     "seasons/2011-12.html#t-CHI",
+     "Rochester Royals",
+     "seasons/1949-50.html#t-SAC",
      1
     ],
     [
-     " were 4–1 on this date and finished 50–16."
+     " were 19–8 on this date in 1949-50 and finished 51–17, a 62-win pace."
     ]
    ],
    "pid": null,
    "team": [
-    "CHI",
-    2012
+    "SAC",
+    1950
    ],
-   "tpl": "archive-pace#7",
+   "tpl": "archive-pace#5",
    "type": "onthisday"
+  },
+  {
+   "href": "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+   "key": "pass:career-wins:tobias-harris:ricky-pierce|P=Tobias Harris/names=Ricky Pierce and Zaza Pachulia/rank=No. 171/val=546",
+   "parts": [
+    [
+     "Tobias Harris",
+     "player/tobias-harris.html",
+     1
+    ],
+    [
+     " now has more career wins than "
+    ],
+    [
+     "Ricky Pierce",
+     "player/ricky-pierce.html",
+     0
+    ],
+    [
+     " and "
+    ],
+    [
+     "Zaza Pachulia",
+     "player/zaza-pachulia.html",
+     0
+    ],
+    [
+     ", 546 in all, good for "
+    ],
+    [
+     "No. 171",
+     "lists/career-wins.html?hl=tobias-harris#p-tobias-harris",
+     0
+    ],
+    [
+     "."
+    ]
+   ],
+   "pid": "202699",
+   "team": null,
+   "tpl": "wins-pass#6",
+   "type": "pass"
   }
  ],
  "history": {
@@ -617,6 +571,14 @@
    "matchup:luke-kornet:WAS|Opp=The Washington Wizards/P=Luke Kornet/a=an/opp=the Washington Wizards/pct=80.0%/rec=16–4/tries=only 16 times in 20 tries/won=16 of 20",
    "mates:drop:paul-reed:joel-embiid|P=Paul Reed/Q=Joel Embiid/gap=27.5/o=30–43/op=41.1%/t=94–43/tag=the No. 5 drop for an active player/tp=68.6%",
    "onthisday:2012:CHI|AP=A/ap=a/final=50–16/pace=62/rec=4–1/season=2011-12/team=Chicago Bulls"
+  ],
+  "2027-01-02": [
+   "split:winless-without:leaky-black|P=Leaky Black/Tm=The Sacramento Kings/n=8/rec=0–8/tm=the Sacramento Kings",
+   "matchup:jusuf-nurkic:BOS|Opp=The Boston Celtics/P=Jusuf Nurkic/a=a/opp=the Boston Celtics/pct=26.1%/rec=6–17/tries=only 6 times in 23 tries/won=6 of 23",
+   "matchup:jakob-poeltl:LAC|Opp=The LA Clippers/P=Jakob Poeltl/a=a/opp=the LA Clippers/pct=30.4%/rec=7–16/tries=only 7 times in 23 tries/won=7 of 23",
+   "mates:drop:gui-santos:stephen-curry|P=Gui Santos/Q=Stephen Curry/gap=27.3/o=21–38/op=35.6%/t=73–43/tag=the No. 6 drop for an active player/tp=62.9%",
+   "onthisday:1950:SAC|AP=A/ap=a/final=51–17/pace=62/rec=19–8/season=1949-50/team=Rochester Royals",
+   "pass:career-wins:tobias-harris:ricky-pierce|P=Tobias Harris/names=Ricky Pierce and Zaza Pachulia/rank=No. 171/val=546"
   ]
  }
 }
